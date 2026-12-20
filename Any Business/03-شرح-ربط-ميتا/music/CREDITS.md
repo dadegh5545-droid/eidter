@@ -1,0 +1,5 @@
+- «Inspiring Corporate» — Soundrider/Dope — CC BY 3.0 — https://www.jamendo.com/track/1670484  ← Inspiring_Corporate_394ae39d.mp3
+- «Ruslan Latypov - Corporate Music» — Ruslan Latypov — CC BY 3.0 — https://www.jamendo.com/track/1693123  ← Ruslan_Latypov_-_Corporate_Music_27bbb433.mp3
+- «Lofy» — macouno — CC BY 3.0 — https://www.jamendo.com/track/317391  ← Lofy_b386828e.mp3
+- «A world of technology» — Torley on Piano — CC BY-SA 3.0 — https://www.jamendo.com/track/151095  ← A_world_of_technology_9ba0c527.mp3
+- «Chill Out» — BrunoXe — CC BY 2.5 — https://www.jamendo.com/track/9460  ← Chill_Out_20c0faeb.mp3
