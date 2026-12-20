@@ -1,0 +1,1 @@
+window.HUD={"credits": [[0, 2.6, "Antje Bendrich · CC BY"], [2.6, 15.1, "Antje Bendrich · CC BY"], [15.1, 21.6, "Ulla Haapanen · CC BY"], [21.6, 26.0, "Antje Bendrich · CC BY"], [26.0, 30.0, "Ulla Haapanen · CC BY"]], "items": [{"type": "quiz", "s": 2.7, "e": 8.5, "rev": 6.6, "y": 330, "q": "من وين يبدأ الثلج؟", "opts": ["من فوق", "من تحت"], "ans": 1}]};
