@@ -1,0 +1,151 @@
+<!doctype html><html dir="rtl"><head><meta charset="utf-8"><style>
+@font-face{font-family:Kufi;src:url('../assets/fonts/NotoKufiArabic.ttf')}
+@font-face{font-family:Messiri;src:url('../assets/fonts/ElMessiri.ttf')}
+@font-face{font-family:Readex;src:url('../assets/fonts/ReadexPro-VF.ttf')}
+@font-face{font-family:Almarai;src:url('../assets/fonts/Almarai-Regular.ttf');font-weight:400}
+@font-face{font-family:Almarai;src:url('../assets/fonts/Almarai-Bold.ttf');font-weight:700}
+html,body{margin:0;background:#000}
+canvas{display:block}
+</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script>
+const c = document.getElementById('c'), g = c.getContext('2d');
+const W = 1920, H = 1080;
+function wave(x0, y0, x1, y1, lam, amp, col, lw, phase = 0) {
+  const dx = x1 - x0, dy = y1 - y0, L = Math.hypot(dx, dy), ux = dx / L, uy = dy / L, nx = -uy, ny = ux;
+  g.beginPath();
+  for (let s = 0; s <= L; s += 2) {
+    const k = Math.min(1, s / 40, (L - s) / 40);
+    const o = Math.sin((s / lam) * Math.PI * 2 + phase) * amp * k;
+    const x = x0 + ux * s + nx * o, y = y0 + uy * s + ny * o;
+    s ? g.lineTo(x, y) : g.moveTo(x, y);
+  }
+  g.strokeStyle = col; g.lineWidth = lw; g.lineCap = 'round'; g.stroke();
+}
+function arrowHead(x, y, ang, size, col) {
+  g.save(); g.translate(x, y); g.rotate(ang); g.beginPath();
+  g.moveTo(0, 0); g.lineTo(-size, -size * .45); g.lineTo(-size, size * .45); g.closePath();
+  g.fillStyle = col; g.fill(); g.restore();
+}
+function text(str, x, y, font, col, align = 'right', shadow) {
+  g.font = font; g.fillStyle = col; g.textAlign = align; g.textBaseline = 'alphabetic';
+  if (shadow) { g.shadowColor = shadow; g.shadowBlur = 18; g.shadowOffsetY = 3; }
+  g.fillText(str, x, y); g.shadowColor = 'transparent'; g.shadowBlur = 0; g.shadowOffsetY = 0;
+}
+// شبكة جزيئات ثابتة
+function rng(seed) { return () => (seed = (seed * 16807) % 2147483647) / 2147483647; }
+function molecules(cx, cy, rx, ry, n, r, fill, stroke, seed = 7) {
+  const R = rng(seed);
+  for (let i = 0; i < n; i++) {
+    const a = R() * Math.PI * 2, d = Math.sqrt(R());
+    const x = cx + Math.cos(a) * rx * d, y = cy + Math.sin(a) * ry * d;
+    g.beginPath(); g.arc(x, y, r * (0.7 + R() * 0.6), 0, Math.PI * 2);
+    if (fill) { g.fillStyle = fill; g.fill(); }
+    if (stroke) { g.strokeStyle = stroke; g.lineWidth = 2; g.stroke(); }
+  }
+}
+
+const STYLES = {
+  // 1 — مختبر الضوء: كحلي غامق، خطوط دقيقة، الضوء هو الوحيد الملوّن
+  lab() {
+    g.fillStyle = '#0A111C'; g.fillRect(0, 0, W, H);
+    // نقاط شبكة خفيفة
+    g.fillStyle = 'rgba(140,165,200,.10)';
+    for (let x = 40; x < W; x += 48) for (let y = 40; y < H; y += 48) g.fillRect(x, y, 2, 2);
+    // الأرض والغلاف
+    g.beginPath(); g.arc(960, 2900, 2050, 0, Math.PI * 2); g.fillStyle = '#060A11'; g.fill();
+    g.beginPath(); g.arc(960, 2900, 2200, Math.PI * 1.2, Math.PI * 1.8); g.strokeStyle = 'rgba(120,160,215,.35)'; g.lineWidth = 2; g.setLineDash([6, 10]); g.stroke(); g.setLineDash([]);
+    text('حدّ الغلاف الجوي', 1560, 735, '500 26px Kufi', 'rgba(150,180,220,.7)');
+    // الشمس
+    g.beginPath(); g.arc(300, 230, 70, 0, Math.PI * 2); g.fillStyle = '#FFF6E0'; g.fill();
+    for (let i = 1; i <= 3; i++) { g.beginPath(); g.arc(300, 230, 70 + i * 26, 0, Math.PI * 2); g.strokeStyle = `rgba(255,240,210,${.22 - i * .05})`; g.lineWidth = 2; g.stroke(); }
+    // شعاع أبيض داخل
+    g.beginPath(); g.moveTo(380, 280); g.lineTo(930, 560); g.strokeStyle = '#F4F7FB'; g.lineWidth = 6; g.stroke();
+    // الجزيئات
+    molecules(1010, 600, 150, 95, 34, 7, 'rgba(160,185,220,.55)', null, 11);
+    // الأحمر يكمّل مستقيم
+    wave(1000, 605, 1720, 970, 120, 16, '#FF5B3A', 5);
+    arrowHead(1720, 970, Math.atan2(365, 720), 26, '#FF5B3A');
+    // الأزرق يتطاير
+    const blues = [[-2.5, 300], [-1.6, 270], [-0.7, 330], [2.2, 260], [2.9, 280], [-2.0, 360]];
+    for (const [a, L] of blues) {
+      const x1 = 1010 + Math.cos(a) * L, y1 = 600 + Math.sin(a) * L;
+      wave(1010 + Math.cos(a) * 60, 600 + Math.sin(a) * 60, x1, y1, 38, 12, '#4FA8FF', 4);
+      arrowHead(x1, y1, a, 20, '#4FA8FF');
+    }
+    // تسميات
+    g.strokeStyle = 'rgba(230,236,245,.5)'; g.lineWidth = 1.5;
+    g.beginPath(); g.moveTo(1275, 392); g.lineTo(1320, 352); g.lineTo(1345, 352); g.stroke();
+    text('أزرق — موجة أقصر، يتشتت أكثر', 1355, 362, '600 28px Kufi', '#CFE6FF', 'left');
+    g.beginPath(); g.moveTo(1480, 842); g.lineTo(1520, 800); g.lineTo(1540, 800); g.stroke();
+    text('أحمر — موجة أطول', 1550, 810, '600 28px Kufi', '#FFD3C7', 'left');
+    // عنوان
+    text('تشتّت الضوء', 1840, 150, '700 72px Kufi', '#F4F7FB');
+    g.fillStyle = '#4FA8FF'; g.fillRect(1840 - 120, 178, 120, 5);
+    // الكابشن
+    text('يميل الضوء الأزرق، ذو الطول الموجي الأقصر، إلى التشتت أكثر', 960, 1010, '400 42px Almarai', '#F4F7FB', 'center', 'rgba(0,0,0,.8)');
+  },
+  // 2 — دفتر الفيزياء: ورق أبيض بارد بشبكة، حبر أسود، أزرق وبرتقالي
+  notebook() {
+    g.fillStyle = '#F2F4F6'; g.fillRect(0, 0, W, H);
+    g.strokeStyle = '#DCE2E9'; g.lineWidth = 1;
+    for (let x = 0; x < W; x += 40) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, H); g.stroke(); }
+    for (let y = 0; y < H; y += 40) { g.beginPath(); g.moveTo(0, y); g.lineTo(W, y); g.stroke(); }
+    g.strokeStyle = '#E8A9A0'; g.lineWidth = 2; g.beginPath(); g.moveTo(W - 150, 0); g.lineTo(W - 150, H); g.stroke();
+    const ink = '#15191F';
+    // الشمس بخط اليد
+    g.beginPath(); g.arc(320, 300, 78, 0, Math.PI * 2); g.strokeStyle = ink; g.lineWidth = 4; g.stroke();
+    for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2; g.beginPath(); g.moveTo(320 + Math.cos(a) * 100, 300 + Math.sin(a) * 100); g.lineTo(320 + Math.cos(a) * 128, 300 + Math.sin(a) * 128); g.stroke(); }
+    // السهم الأبيض = حبر
+    g.beginPath(); g.moveTo(440, 360); g.lineTo(880, 560); g.strokeStyle = ink; g.lineWidth = 5; g.stroke(); arrowHead(880, 560, Math.atan2(200, 440), 24, ink);
+    text('ضوء الشمس (فيه كل الألوان)', 400, 610, '500 32px Messiri', ink, 'left');
+    // جزيئات مخططة
+    molecules(1000, 620, 140, 90, 22, 11, '#FFFFFF', ink, 5);
+    // أزرق مشتت
+    const blues = [[-2.3, 280], [-1.3, 290], [-0.4, 300], [2.4, 250], [1.6, 250]];
+    for (const [a, L] of blues) { const x1 = 1000 + Math.cos(a) * L, y1 = 620 + Math.sin(a) * L; wave(1000 + Math.cos(a) * 70, 620 + Math.sin(a) * 70, x1, y1, 36, 11, '#1F5BFF', 4); arrowHead(x1, y1, a, 20, '#1F5BFF'); }
+    wave(1000, 620, 1640, 930, 115, 15, '#FF6A1F', 5); arrowHead(1640, 930, Math.atan2(310, 640), 24, '#FF6A1F');
+    // ملاحظات جانبية بخط اليد
+    text('الأزرق يرتدّ في كل اتجاه', 1310, 330, '700 38px Messiri', '#1F5BFF', 'left');
+    g.strokeStyle = '#1F5BFF'; g.lineWidth = 2.5; g.beginPath(); g.moveTo(1300, 345); g.quadraticCurveTo(1260, 380, 1240, 430); g.stroke();
+    text('الأحمر يكمّل طريقه', 1440, 975, '700 38px Messiri', '#E0560F', 'left');
+    // العنوان مع خط تحت
+    text('ليش السماء زرقاء؟', 1720, 140, '700 76px Messiri', ink);
+    g.strokeStyle = '#1F5BFF'; g.lineWidth = 5; g.beginPath(); g.moveTo(1720, 168); g.quadraticCurveTo(1450, 182, 1170, 170); g.stroke();
+    // الكابشن
+    text('يميل الضوء الأزرق، ذو الطول الموجي الأقصر، إلى التشتت أكثر', 960, 1015, '700 40px Almarai', ink, 'center');
+  },
+  // 3 — السماء هي الشاشة: خلفية سماء حقيقية تتغير مع الشرح + مقطع للأرض
+  sky() {
+    const sg = g.createLinearGradient(0, 0, 0, H);
+    sg.addColorStop(0, '#0F4FB4'); sg.addColorStop(.55, '#4E93E0'); sg.addColorStop(1, '#BFDDF6');
+    g.fillStyle = sg; g.fillRect(0, 0, W, H);
+    // الأرض والغلاف بمقطع عرضي
+    g.beginPath(); g.arc(1150, 2350, 1550, 0, Math.PI * 2); g.fillStyle = 'rgba(255,255,255,.16)'; g.fill();
+    g.beginPath(); g.arc(1150, 2350, 1400, 0, Math.PI * 2); g.fillStyle = '#0D1726'; g.fill();
+    g.beginPath(); g.arc(1150, 2350, 1550, Math.PI * 1.15, Math.PI * 1.85); g.strokeStyle = 'rgba(255,255,255,.75)'; g.lineWidth = 2; g.stroke();
+    text('الغلاف الجوي', 470, 900, '500 28px Readex', 'rgba(255,255,255,.85)', 'left');
+    // الشمس يسار فوق
+    g.beginPath(); g.arc(250, 190, 64, 0, Math.PI * 2); g.fillStyle = '#FFFBEF'; g.fill();
+    text('الظهر', 250, 300, '400 34px Readex', 'rgba(255,255,255,.95)', 'center');
+    // العين على الأرض
+    const ex = 900, ey = 858;
+    g.save(); g.translate(ex, ey); g.beginPath(); g.ellipse(0, 0, 34, 18, 0, 0, Math.PI * 2); g.fillStyle = '#FFFFFF'; g.fill(); g.beginPath(); g.arc(0, 0, 10, 0, Math.PI * 2); g.fillStyle = '#0D1726'; g.fill(); g.restore();
+    // شعاع الشمس المباشر
+    g.strokeStyle = '#FFFFFF'; g.lineWidth = 4; g.beginPath(); g.moveTo(300, 240); g.lineTo(860, 835); g.stroke(); arrowHead(860, 835, Math.atan2(595, 560), 22, '#FFFFFF');
+    // أسهم زرقاء من جهات ثانية في السماء
+    for (const [x, y] of [[1250, 380], [1450, 560], [1060, 300]]) { g.beginPath(); g.moveTo(x, y); g.lineTo(ex + 30, ey - 12); g.strokeStyle = 'rgba(14,45,130,.95)'; g.lineWidth = 3; g.setLineDash([12, 10]); g.stroke(); g.setLineDash([]); arrowHead(ex + 30, ey - 12, Math.atan2(ey - 12 - y, ex + 30 - x), 16, 'rgba(14,45,130,.95)'); }
+    // مسطرة طول المسار جنب الشعاع
+    g.strokeStyle = '#FFFFFF'; g.lineWidth = 2; g.beginPath(); g.moveTo(110, 360); g.lineTo(110, 760); g.stroke();
+    for (let k = 0; k <= 10; k++) { const y = 360 + k * 40; g.beginPath(); g.moveTo(110, y); g.lineTo(k % 2 ? 122 : 134, y); g.stroke(); }
+    text('طول المسار في الهواء', 80, 800, '600 28px Readex', '#FFFFFF', 'left');
+    // العنوان يمين
+    text('ليش السماء', 1840, 300, '700 104px Readex', '#FFFFFF', 'right');
+    text('زرقاء؟', 1840, 420, '700 104px Readex', '#FFFFFF', 'right');
+    // الكابشن على تدرج غامق خفيف تحت
+    const bg2 = g.createLinearGradient(0, H - 200, 0, H); bg2.addColorStop(0, 'rgba(5,12,24,0)'); bg2.addColorStop(1, 'rgba(5,12,24,.55)');
+    g.fillStyle = bg2; g.fillRect(0, H - 200, W, 200);
+    text('يميل الضوء الأزرق، ذو الطول الموجي الأقصر، إلى التشتت أكثر', 960, 1015, '400 42px Almarai', '#FFFFFF', 'center', 'rgba(0,0,0,.5)');
+  },
+};
+window.draw = name => { g.clearRect(0, 0, W, H); STYLES[name](); };
+</script></body></html>

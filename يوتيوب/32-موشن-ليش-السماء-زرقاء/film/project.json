@@ -1,0 +1,174 @@
+{
+ "name": "ليش السماء زرقاء؟ — موشن 16:9",
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "bpm": 90,
+ "beatsPerBar": 4,
+ "beatOffset": 0,
+ "palette": {
+  "bg": "#0E4CB0",
+  "ink": "#FFFFFF",
+  "acc": "#FF9A3D",
+  "clay": "#E8642F",
+  "hi": "#4FA8FF",
+  "mut": "#BFD6EE"
+ },
+ "fonts": {
+  "display": "Readex Pro",
+  "body": "Almarai",
+  "num": "Readex Pro"
+ },
+ "extraFonts": [
+  {
+   "family": "Almarai",
+   "file": "assets/fonts/Almarai-Regular.ttf",
+   "weight": "400"
+  },
+  {
+   "family": "Almarai",
+   "file": "assets/fonts/Almarai-Bold.ttf",
+   "weight": "700"
+  }
+ ],
+ "post": {
+  "grain": 0.025,
+  "vignette": 0.12
+ },
+ "voice": {
+  "name": "ar-SA-HamedNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "timing": {
+  "snap": "none",
+  "snapTarget": "scene",
+  "snapLines": "first",
+  "leadIn": 0.12,
+  "gap": 0.14,
+  "startPad": 0.2,
+  "tail": 1.8,
+  "keepOriginal": true
+ },
+ "stage": "scenes/stage.js",
+ "scenes": [
+  {
+   "id": "open",
+   "file": "scenes/film.js",
+   "lines": [
+    "l1",
+    "l2",
+    "l3"
+   ]
+  },
+  {
+   "id": "enter",
+   "file": "scenes/film.js",
+   "lines": [
+    "l4"
+   ],
+   "transition": {
+    "type": "crossfade",
+    "dur": 0.6
+   }
+  },
+  {
+   "id": "spectrum",
+   "file": "scenes/film.js",
+   "lines": [
+    "l5",
+    "l6"
+   ],
+   "transition": {
+    "type": "crossfade",
+    "dur": 0.6
+   }
+  },
+  {
+   "id": "ray",
+   "file": "scenes/film.js",
+   "lines": [
+    "l7",
+    "l8"
+   ],
+   "transition": {
+    "type": "crossfade",
+    "dur": 0.5
+   }
+  },
+  {
+   "id": "scatter",
+   "file": "scenes/film.js",
+   "lines": [
+    "l9",
+    "l10"
+   ],
+   "transition": {
+    "type": "zoom",
+    "dur": 0.6
+   }
+  },
+  {
+   "id": "waves",
+   "file": "scenes/film.js",
+   "lines": [
+    "l11"
+   ],
+   "transition": {
+    "type": "crossfade",
+    "dur": 0.5
+   }
+  },
+  {
+   "id": "eye",
+   "file": "scenes/film.js",
+   "lines": [
+    "l12",
+    "l13",
+    "l14"
+   ],
+   "transition": {
+    "type": "crossfade",
+    "dur": 0.6
+   }
+  },
+  {
+   "id": "sunset",
+   "file": "scenes/film.js",
+   "lines": [
+    "l15",
+    "l16",
+    "l17",
+    "l18"
+   ],
+   "transition": {
+    "type": "crossfade",
+    "dur": 0.6
+   }
+  },
+  {
+   "id": "recap",
+   "file": "scenes/film.js",
+   "lines": [
+    "l19",
+    "l20",
+    "l21"
+   ],
+   "transition": {
+    "type": "crossfade",
+    "dur": 0.5
+   }
+  },
+  {
+   "id": "outro",
+   "file": "scenes/film.js",
+   "lines": [
+    "l22"
+   ],
+   "transition": {
+    "type": "crossfade",
+    "dur": 0.8
+   }
+  }
+ ]
+}
