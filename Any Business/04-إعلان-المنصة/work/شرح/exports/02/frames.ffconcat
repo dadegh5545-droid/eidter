@@ -1,0 +1,10 @@
+ffconcat version 1.0
+file '../../frames/02-00.jpg'
+duration 10.52
+file '../../frames/02-01.jpg'
+duration 11.44
+file '../../frames/02-02.jpg'
+duration 12.24
+file '../../frames/02-03.jpg'
+duration 10.08
+file '../../frames/02-03.jpg'
