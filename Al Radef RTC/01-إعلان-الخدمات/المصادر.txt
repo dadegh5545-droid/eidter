@@ -1,0 +1,27 @@
+# لقطات الفيديو — Pexels (رخصة Pexels: مجانية للاستخدام التجاري بدون ذكر المصدر) https://www.pexels.com/license/
+
+leak    34233544  من 0.4ث لمدة 3.2ث | Water Dripping from Pipe on Stone Wall | https://www.pexels.com/video/34233544/ | https://videos.pexels.com/video-files/34233544/14508223_1440_2560_30fps.mp4
+bulb    36512564  من 2.0ث لمدة 2.6ث | Hanging Light Bulb Against Brick Wall | https://www.pexels.com/video/36512564/ | https://videos.pexels.com/video-files/36512564/15482061_1080_1920_25fps.mp4
+wall    12568633  من 7.2ث لمدة 3.0ث | Builder Making New Doorway | https://www.pexels.com/video/12568633/ | https://videos.pexels.com/video-files/12568633/12568633-uhd_1440_2560_60fps.mp4
+doha    29444616  من 2.0ث لمدة 3.6ث | Aerial View of Modern Doha Skyline in Daylight | https://www.pexels.com/video/29444616/ | https://videos.pexels.com/video-files/29444616/12675309_1080_1920_30fps.mp4
+doha2   37979792  من 3.0ث لمدة 3.2ث | Stunning Doha Cityscape at Sunrise | https://www.pexels.com/video/37979792/ | https://videos.pexels.com/video-files/37979792/16116544_1440_2560_60fps.mp4
+faucet  9890450   من 1.0ث لمدة 3.0ث | Close-up of Plumber Fixing Faucet | https://www.pexels.com/video/9890450/ | https://videos.pexels.com/video-files/9890450/9890450-hd_1920_1080_30fps.mp4
+pipes   7584762   من 5.0ث لمدة 3.0ث | A Person doing Plumbing | https://www.pexels.com/video/7584762/ | https://videos.pexels.com/video-files/7584762/7584762-uhd_3840_2160_25fps.mp4
+wiring  34572318  من 0.3ث لمدة 3.0ث | Construction Worker Installing Electrical Wiring | https://www.pexels.com/video/34572318/ | https://videos.pexels.com/video-files/34572318/14649389_3840_2160_30fps.mp4
+light   5391403   من 3.0ث لمدة 3.0ث | Young Man Fixing Light | https://www.pexels.com/video/5391403/ | https://videos.pexels.com/video-files/5391403/5391403-uhd_3840_2160_30fps.mp4
+paint   17998566  من 9.0ث لمدة 3.0ث | A man in a yellow vest is painting a wall | https://www.pexels.com/video/17998566/ | https://videos.pexels.com/video-files/17998566/17998566-uhd_1440_2560_60fps.mp4
+shelf   40482317  من 2.0ث لمدة 2.6ث | Home Renovation: Installing a Modern Bookshelf | https://www.pexels.com/video/40482317/ | https://videos.pexels.com/video-files/40482317/17299212_1440_2560_30fps.mp4
+stairs  8558508   من 5.0ث لمدة 2.6ث | Man Going Down the Stairs | https://www.pexels.com/video/8558508/ | https://videos.pexels.com/video-files/8558508/8558508-uhd_1440_2732_25fps.mp4
+marble  35217053  من 5.0ث لمدة 2.6ث | Polishing Marble Surface with Power Tool | https://www.pexels.com/video/35217053/ | https://videos.pexels.com/video-files/35217053/14919163_1080_1920_60fps.mp4
+tiles   4729560   من 13.0ث لمدة 3.0ث | A Person Installing Floor Tiles | https://www.pexels.com/video/4729560/ | https://videos.pexels.com/video-files/4729560/4729560-uhd_2560_1440_30fps.mp4
+eng     6474144   من 3.0ث لمدة 3.2ث | Person Looking the Plan | https://www.pexels.com/video/6474144/ | https://videos.pexels.com/video-files/6474144/6474144-uhd_1440_2560_25fps.mp4
+site    36655883  من 2.0ث لمدة 3.0ث | Large Construction Site with Active Machinery | https://www.pexels.com/video/36655883/ | https://videos.pexels.com/video-files/36655883/15539756_1080_1920_30fps.mp4
+plan    7646445   من 1.0ث لمدة 3.0ث | Person Showing the House Floor Plan | https://www.pexels.com/video/7646445/ | https://videos.pexels.com/video-files/7646445/7646445-uhd_1440_2560_25fps.mp4
+room    37522009  من 0.5ث لمدة 3.4ث | Modern Minimalist Living Room Interior Design | https://www.pexels.com/video/37522009/ | https://videos.pexels.com/video-files/37522009/15896878_1440_2560_24fps.mp4
+night   32195172  من 3.0ث لمدة 9.0ث | Aerial Night View of Illuminated Doha Cityscape | https://www.pexels.com/video/32195172/ | https://videos.pexels.com/video-files/32195172/13730364_1080_1920_30fps.mp4
+
+# مصادر الصوت — Al Radef RTC 01
+- الموسيقى: Mixkit «Close Up» (رقم 1167، تصنيف technology/industry) — assets.mixkit.co/music/1167/1167.mp3
+  الرخصة: Mixkit Stock Music Free License — مسموح الاستخدام التجاري بدون ذكر المصدر. https://mixkit.co/license/
+- المؤثرات: Mixkit Sound Effects Free License (assets.mixkit.co/active_storage/sfx/<id>/<id>-preview.mp3):
+  166/168 سويش خفيف للقطع · 1490 Fast whoosh transition (بين الأقسام) · 1143 Cinematic whoosh deep impact (الختام) · 833 Metal hammer hit (لقطة الجدار المكسّر)

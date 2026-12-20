@@ -1,0 +1,22 @@
+مصادر لقطات الفيديو التعريفي (Pexels — رخصة Pexels: استخدام تجاري مجاني بدون ذكر المصدر https://www.pexels.com/license/)
+
+tower   https://www.pexels.com/video/29444616/  — أبراج الخليج الغربي من فوق (الافتتاح: مخطط ← حقيقة) — بدل 35515863 (عليه شعار بنك ولوحة إعلان)
+dhow    https://www.pexels.com/video/32177421/  — داو + أفق الدوحة («حلول تجارة ومقاولات»)
+flag    https://www.pexels.com/video/12844318/  — علم قطر على الداو («في قطر»)
+team    https://www.pexels.com/video/8482295/  — فريق بخوذ بيضاء (بلا شعار) يقرأ المخطط («نشتغل معك»)
+cont    https://www.pexels.com/video/37805446/  — تفريغ حاوية بضاعة («التوريد»)
+build   https://www.pexels.com/video/33388930/  — بيت تحت الإنشاء من فوق («المقاولات»)
+proj    https://www.pexels.com/video/39590037/  — مشروع داخلي فخم جاهز («المشاريع»)
+villa   https://www.pexels.com/video/28947949/  — فلل من فوق («من أول فكرة لين التسليم»: مخطط ← حقيقة)
+fix     https://www.pexels.com/video/6195527/  — تركيب لوح رخام بالشفّاط («الصيانة والتجديد»)
+tap     https://www.pexels.com/video/9890452/  — حنفية ومفتاح أحمر («السباكة»)
+panel   https://www.pexels.com/video/28886877/  — لوحة كهرباء («توصيلات الكهرباء»)
+lamp    https://www.pexels.com/video/7641180/  — تركيب ثريا («الإضاءة»)
+paint   https://www.pexels.com/video/6764583/  — صبغ جدار رمادي («الدهانات والصبغ»)
+wood    https://www.pexels.com/video/41120463/  — صنفرة باب خشب («الديكورات الخشبية»)
+stair   https://www.pexels.com/video/34810177/  — درج بدرابزين خشب («الدرج»)
+marb    https://www.pexels.com/video/41352461/  — مطبخ رخام («الرخام»)
+tile    https://www.pexels.com/video/4729560/  — تركيب بلاطة على اللياسة («البلاط») — 40773985 كان يبين لياسة بس
+sky     https://www.pexels.com/video/35515942/  — أفق الدوحة وقت الغروب (الختام: مخطط ← حقيقة)
+
+الموسيقى والمؤثرات: Mixkit — التفاصيل في audio/SOURCES.md

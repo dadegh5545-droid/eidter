@@ -1,0 +1,89 @@
+{
+ "name": "Al Radef RTC 02 — فيديو تعريفي",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "bpm": 100,
+ "beatsPerBar": 4,
+ "beatOffset": 0,
+ "palette": {
+  "bg": "#071330",
+  "ink": "#FFFFFF",
+  "acc": "#E9B93C",
+  "clay": "#D7161E",
+  "hi": "#E9B93C",
+  "mut": "#A9B8D6",
+  "navy": "#0E2A78",
+  "deep": "#071330",
+  "red": "#D7161E",
+  "gold": "#E9B93C"
+ },
+ "fonts": {
+  "display": "Changa",
+  "body": "Changa",
+  "num": "Changa"
+ },
+ "images": {
+  "logo": "assets/logo.png",
+  "edge_tower": "assets/edge_tower.png",
+  "edge_villa": "assets/edge_villa.png",
+  "edge_sky": "assets/edge_sky.png"
+ },
+ "post": {
+  "grain": 0.03,
+  "vignette": 0.16
+ },
+ "voice": {
+  "name": "ar-QA-MoazNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz"
+ },
+ "timing": {
+  "snap": "none",
+  "snapTarget": "scene",
+  "snapLines": "first",
+  "leadIn": 0.12,
+  "gap": 0.12,
+  "startPad": 0.12,
+  "tail": 1.8,
+  "keepOriginal": true
+ },
+ "stage": "scenes/stage.js",
+ "motionBlur": {
+  "samples": 8,
+  "shutter": 0.5,
+  "transitions": true
+ },
+ "scenes": [
+  {
+   "id": "film",
+   "file": "scenes/film.js",
+   "lines": [
+    "l1",
+    "l2",
+    "l3",
+    "l4"
+   ]
+  },
+  {
+   "id": "outro",
+   "file": "scenes/outro.js",
+   "lines": [
+    "l5",
+    "l6"
+   ],
+   "minDur": 5.0,
+   "transition": {
+    "type": "crossfade",
+    "dur": 0.5
+   }
+  }
+ ],
+ "extraFonts": [
+  {
+   "family": "Changa",
+   "file": "assets/fonts/Changa-VF.ttf",
+   "weight": "200 800"
+  }
+ ]
+}
