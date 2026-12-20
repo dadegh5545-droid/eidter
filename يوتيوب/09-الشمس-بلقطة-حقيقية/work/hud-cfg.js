@@ -1,0 +1,1 @@
+window.HUD={"credits": [[0, 17.0, "NASA/SDO · Yonas Kidane"]], "items": [{"type": "earth", "s": 5.7, "e": 8.5, "x": 840, "y": 560, "r": 15, "lx": 760, "ly": 730, "lw": 440, "text": "الأرض بهالحجم!"}]};
