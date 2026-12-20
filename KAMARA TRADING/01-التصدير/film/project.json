@@ -1,0 +1,170 @@
+{
+  "name": "KAMARA TRADING 01 — تصدير المواشي والمحاصيل",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "bpm": 100,
+  "beatsPerBar": 4,
+  "beatOffset": 0,
+  "palette": {
+    "bg": "#061230",
+    "ink": "#FFFFFF",
+    "acc": "#F5B82E",
+    "clay": "#C8202F",
+    "hi": "#F5B82E",
+    "mut": "#9FB0D0",
+    "navy": "#0B1D4D",
+    "deep": "#061230",
+    "red": "#C8202F",
+    "gold": "#F5B82E",
+    "land": "#12295E",
+    "edge": "#2A4C8F"
+  },
+  "fonts": {
+    "display": "Alexandria",
+    "body": "Dubai",
+    "num": "ArchivoX"
+  },
+  "images": {
+    "logo": "assets/logo.jpg",
+    "cows": "assets/cows.jpg",
+    "cows_bg": "assets/cows_bg.jpg",
+    "sheep": "assets/sheep.jpg",
+    "sheep_bg": "assets/sheep_bg.jpg",
+    "camel": "assets/camel.jpg",
+    "camel_bg": "assets/camel_bg.jpg",
+    "hang": "assets/hang.jpg",
+    "hang_bg": "assets/hang_bg.jpg",
+    "beef": "assets/beef.jpg",
+    "beef_bg": "assets/beef_bg.jpg",
+    "stack": "assets/stack.jpg",
+    "stack_bg": "assets/stack_bg.jpg",
+    "cold": "assets/cold.jpg",
+    "cold_bg": "assets/cold_bg.jpg",
+    "charcoal": "assets/charcoal.jpg",
+    "charcoal_bg": "assets/charcoal_bg.jpg",
+    "gum": "assets/gum.jpg",
+    "gum_bg": "assets/gum_bg.jpg",
+    "hibiscus": "assets/hibiscus.jpg",
+    "hibiscus_bg": "assets/hibiscus_bg.jpg",
+    "gum_v": "assets/gum_v.jpg",
+    "hib_v": "assets/hib_v.jpg",
+    "earth": "assets/earth.jpg"
+  },
+  "post": {
+    "grain": 0.035,
+    "vignette": 0.2
+  },
+  "voice": {
+    "name": "ar-QA-MoazNeural",
+    "rate": "+8%",
+    "pitch": "+0Hz"
+  },
+  "timing": {
+    "snap": "none",
+    "snapTarget": "scene",
+    "snapLines": "first",
+    "leadIn": 0.12,
+    "gap": 0.14,
+    "startPad": 0.15,
+    "tail": 1.6,
+    "keepOriginal": true
+  },
+  "stage": "scenes/stage.js",
+  "motionBlur": {
+    "samples": 8,
+    "shutter": 0.5,
+    "transitions": true
+  },
+  "scenes": [
+    {
+      "id": "herd",
+      "file": "scenes/herd.js",
+      "lines": [
+        "l1",
+        "l2"
+      ]
+    },
+    {
+      "id": "crops",
+      "file": "scenes/crops.js",
+      "lines": [
+        "l3"
+      ],
+      "transition": {
+        "type": "push",
+        "dur": 0.4
+      }
+    },
+    {
+      "id": "origin",
+      "file": "scenes/origin.js",
+      "lines": [
+        "l4"
+      ],
+      "transition": {
+        "type": "push",
+        "dur": 0.4
+      }
+    },
+    {
+      "id": "tons",
+      "file": "scenes/tons.js",
+      "lines": [
+        "l5"
+      ],
+      "transition": {
+        "type": "push",
+        "dur": 0.4
+      }
+    },
+    {
+      "id": "deliver",
+      "file": "scenes/deliver.js",
+      "lines": [
+        "l6"
+      ],
+      "transition": {
+        "type": "push",
+        "dur": 0.4
+      }
+    },
+    {
+      "id": "outro",
+      "file": "scenes/outro.js",
+      "lines": [
+        "l7",
+        "l8"
+      ],
+      "minDur": 3.2,
+      "transition": {
+        "type": "crossfade",
+        "dur": 0.6
+      }
+    }
+  ],
+  "extraFonts": [
+    {
+      "family": "Dubai",
+      "file": "assets/fonts/DUBAI-REGULAR.TTF",
+      "weight": "400"
+    },
+    {
+      "family": "Dubai",
+      "file": "assets/fonts/DUBAI-MEDIUM.TTF",
+      "weight": "500"
+    },
+    {
+      "family": "Dubai",
+      "file": "assets/fonts/DUBAI-BOLD.TTF",
+      "weight": "700"
+    },
+    {
+      "family": "Alexandria",
+      "file": "assets/fonts/Alexandria-VF.ttf",
+      "weight": "100 900"
+    }
+  ],
+  "capStyle": "big",
+  "mapStyle": "sat"
+}
