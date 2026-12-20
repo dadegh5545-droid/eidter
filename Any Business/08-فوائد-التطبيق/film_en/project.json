@@ -1,0 +1,336 @@
+{
+  "name": "Any Business 08 EN — all your social media in one app",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "bpm": 124,
+  "beatsPerBar": 4,
+  "beatOffset": 0,
+  "palette": {
+    "bg": "#0A1F26",
+    "ink": "#F4EFE6",
+    "acc": "#6FDCC9",
+    "clay": "#0B6B61",
+    "hi": "#E5577E",
+    "mut": "#8FA7A8",
+    "navy": "#0A1F26",
+    "deep": "#06141A",
+    "teal": "#0B6B61",
+    "teal2": "#14625E",
+    "mint": "#6FDCC9",
+    "maroon": "#471F34",
+    "pink": "#E5577E",
+    "cream": "#F4EFE6",
+    "sand": "#E9E1D3",
+    "paper": "#FBF8F2",
+    "line": "#E2DACB",
+    "inkd": "#12303A",
+    "night": "#030B0F",
+    "chatbg": "#ECE5D8",
+    "out": "#D5F3EC",
+    "gray": "#B9C4C4"
+  },
+  "fonts": {
+    "display": "Sora",
+    "body": "Inter",
+    "num": "Inter"
+  },
+  "images": {
+    "logo": "assets/logo_tile.png",
+    "p1": "assets/app_en/p1_connect.png",
+    "p2": "assets/app_en/p2_insights.png",
+    "p3": "assets/app_en/p3_create.png",
+    "p4": "assets/app_en/p4_inbox.png",
+    "p5": "assets/app_en/p5_site.png",
+    "p6": "assets/app_en/p6_ads.png",
+    "p7": "assets/app_en/p7_ai.png",
+    "p8": "assets/app_en/p8_wa.png"
+  },
+  "post": {
+    "grain": 0.035,
+    "vignette": 0.22
+  },
+  "motionBlur": {
+    "samples": 8,
+    "shutter": 0.5,
+    "transitions": true,
+    "ranges": [
+      [
+        0.19,
+        0.63
+      ],
+      [
+        1.24,
+        1.68
+      ],
+      [
+        2.14,
+        2.58
+      ],
+      [
+        3.02,
+        3.46
+      ],
+      [
+        3.7,
+        4.14
+      ],
+      [
+        4.98,
+        5.88
+      ],
+      [
+        6.41,
+        6.87
+      ],
+      [
+        11.16,
+        11.68
+      ],
+      [
+        12.1,
+        12.62
+      ],
+      [
+        12.92,
+        13.44
+      ],
+      [
+        13.8,
+        14.32
+      ],
+      [
+        14.72,
+        15.24
+      ],
+      [
+        15.5,
+        16.02
+      ],
+      [
+        16.02,
+        16.54
+      ],
+      [
+        17.06,
+        17.58
+      ],
+      [
+        17.88,
+        18.4
+      ],
+      [
+        19.36,
+        19.88
+      ],
+      [
+        25.45,
+        26.0
+      ],
+      [
+        35.02,
+        35.77
+      ],
+      [
+        36.94,
+        37.59
+      ],
+      [
+        39.5,
+        40.05
+      ],
+      [
+        47.79,
+        48.34
+      ],
+      [
+        55.13,
+        55.68
+      ],
+      [
+        58.49,
+        58.99
+      ],
+      [
+        59.44,
+        59.94
+      ],
+      [
+        60.6,
+        61.15
+      ],
+      [
+        71.06,
+        71.71
+      ],
+      [
+        72.69,
+        73.24
+      ],
+      [
+        76.68,
+        77.23
+      ],
+      [
+        80.01,
+        80.56
+      ],
+      [
+        82.23,
+        82.78
+      ],
+      [
+        89.49,
+        90.04
+      ]
+    ]
+  },
+  "voice": {
+    "name": "ar-QA-MoazNeural",
+    "rate": "+8%",
+    "pitch": "+0Hz"
+  },
+  "timing": {
+    "snap": "none",
+    "snapTarget": "scene",
+    "snapLines": "first",
+    "leadIn": 0.12,
+    "gap": 0.12,
+    "startPad": 0.12,
+    "tail": 1.5,
+    "keepOriginal": false
+  },
+  "stage": "scenes/stage.js",
+  "scenes": [
+    {
+      "id": "hook",
+      "file": "scenes/hook.js",
+      "lines": [
+        "l1",
+        "l2"
+      ]
+    },
+    {
+      "id": "reveal",
+      "file": "scenes/reveal.js",
+      "lines": [
+        "l3"
+      ],
+      "minDur": 2.4,
+      "transition": {
+        "type": "cut",
+        "dur": 0
+      }
+    },
+    {
+      "id": "connect",
+      "file": "scenes/connect.js",
+      "lines": [
+        "l4",
+        "l5"
+      ],
+      "transition": {
+        "type": "zoom",
+        "dur": 0.45
+      }
+    },
+    {
+      "id": "site",
+      "file": "scenes/site.js",
+      "lines": [
+        "l6",
+        "l7"
+      ],
+      "transition": {
+        "type": "zoom",
+        "dur": 0.45
+      }
+    },
+    {
+      "id": "insights",
+      "file": "scenes/insights.js",
+      "lines": [
+        "l8"
+      ],
+      "transition": {
+        "type": "zoom",
+        "dur": 0.45
+      }
+    },
+    {
+      "id": "create",
+      "file": "scenes/create.js",
+      "lines": [
+        "l9"
+      ],
+      "transition": {
+        "type": "zoom",
+        "dur": 0.45
+      }
+    },
+    {
+      "id": "ads",
+      "file": "scenes/ads.js",
+      "lines": [
+        "l10"
+      ],
+      "transition": {
+        "type": "zoom",
+        "dur": 0.45
+      }
+    },
+    {
+      "id": "ai",
+      "file": "scenes/ai.js",
+      "lines": [
+        "l11"
+      ],
+      "transition": {
+        "type": "zoom",
+        "dur": 0.45
+      }
+    },
+    {
+      "id": "wa",
+      "file": "scenes/wa.js",
+      "lines": [
+        "l12"
+      ],
+      "transition": {
+        "type": "zoom",
+        "dur": 0.45
+      }
+    },
+    {
+      "id": "inbox",
+      "file": "scenes/inbox.js",
+      "lines": [
+        "l13",
+        "l14"
+      ],
+      "transition": {
+        "type": "zoom",
+        "dur": 0.45
+      }
+    },
+    {
+      "id": "outro",
+      "file": "scenes/outro.js",
+      "lines": [
+        "l15",
+        "l16"
+      ],
+      "transition": {
+        "type": "cut",
+        "dur": 0
+      }
+    }
+  ],
+  "extraFonts": [
+    {
+      "family": "Sora",
+      "file": "assets/fonts/Sora-VF.ttf",
+      "weight": "100 800"
+    }
+  ]
+}

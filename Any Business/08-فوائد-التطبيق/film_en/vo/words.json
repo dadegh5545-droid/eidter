@@ -1,0 +1,1283 @@
+{
+ "voice": "own:eleven_en.wav",
+ "source": "own",
+ "lines": [
+  {
+   "id": "l1",
+   "text": "TikTok, Instagram, Snapchat, YouTube, LinkedIn…",
+   "file": "vo/l1.wav",
+   "dur": 4.525,
+   "words": [
+    {
+     "w": "TikTok,",
+     "s": 0.09,
+     "e": 1.14
+    },
+    {
+     "w": "Instagram,",
+     "s": 1.14,
+     "e": 1.56
+    },
+    {
+     "w": "Snapchat,",
+     "s": 2.04,
+     "e": 2.46
+    },
+    {
+     "w": "YouTube,",
+     "s": 2.92,
+     "e": 3.32
+    },
+    {
+     "w": "LinkedIn…",
+     "s": 3.6,
+     "e": 4.08
+    }
+   ],
+   "gap_after": 0.25,
+   "source": "own-clean",
+   "orig_start": 0.0,
+   "orig_end": 4.525
+  },
+  {
+   "id": "l2",
+   "text": "All in one app.",
+   "file": "vo/l2.wav",
+   "dur": 1.39,
+   "words": [
+    {
+     "w": "All",
+     "s": 0.135,
+     "e": 0.275
+    },
+    {
+     "w": "in",
+     "s": 0.275,
+     "e": 0.475
+    },
+    {
+     "w": "one",
+     "s": 0.475,
+     "e": 0.695
+    },
+    {
+     "w": "app.",
+     "s": 0.695,
+     "e": 1.075
+    }
+   ],
+   "gap_after": 0.3,
+   "source": "own-clean",
+   "orig_start": 4.525,
+   "orig_end": 5.915
+  },
+  {
+   "id": "l3",
+   "text": "Any Business.",
+   "file": "vo/l3.wav",
+   "dur": 1.23,
+   "words": [
+    {
+     "w": "Any",
+     "s": 0.125,
+     "e": 0.345
+    },
+    {
+     "w": "Business.",
+     "s": 0.345,
+     "e": 0.885
+    }
+   ],
+   "gap_after": 0.45,
+   "source": "own-clean",
+   "orig_start": 5.915,
+   "orig_end": 7.145
+  },
+  {
+   "id": "l4",
+   "text": "Connect all your accounts in one place: TikTok, Instagram, Facebook, Snapchat, YouTube, X, LinkedIn, Meta Business, and WhatsApp… and even Google Ads.",
+   "file": "vo/l4.wav",
+   "dur": 11.62,
+   "words": [
+    {
+     "w": "Connect",
+     "s": 0.115,
+     "e": 0.375
+    },
+    {
+     "w": "all",
+     "s": 0.375,
+     "e": 0.695
+    },
+    {
+     "w": "your",
+     "s": 0.695,
+     "e": 0.935
+    },
+    {
+     "w": "accounts",
+     "s": 0.935,
+     "e": 1.215
+    },
+    {
+     "w": "in",
+     "s": 1.215,
+     "e": 1.435
+    },
+    {
+     "w": "one",
+     "s": 1.435,
+     "e": 1.695
+    },
+    {
+     "w": "place:",
+     "s": 1.695,
+     "e": 2.135
+    },
+    {
+     "w": "TikTok,",
+     "s": 2.375,
+     "e": 2.875
+    },
+    {
+     "w": "Instagram,",
+     "s": 3.315,
+     "e": 3.775
+    },
+    {
+     "w": "Facebook,",
+     "s": 4.135,
+     "e": 4.595
+    },
+    {
+     "w": "Snapchat,",
+     "s": 5.015,
+     "e": 5.455
+    },
+    {
+     "w": "YouTube,",
+     "s": 5.935,
+     "e": 6.335
+    },
+    {
+     "w": "X,",
+     "s": 6.715,
+     "e": 6.975
+    },
+    {
+     "w": "LinkedIn,",
+     "s": 7.235,
+     "e": 7.695
+    },
+    {
+     "w": "Meta",
+     "s": 8.275,
+     "e": 8.555
+    },
+    {
+     "w": "Business,",
+     "s": 8.555,
+     "e": 8.835
+    },
+    {
+     "w": "and",
+     "s": 8.835,
+     "e": 9.095
+    },
+    {
+     "w": "WhatsApp…",
+     "s": 9.095,
+     "e": 9.635
+    },
+    {
+     "w": "and",
+     "s": 10.075,
+     "e": 10.275
+    },
+    {
+     "w": "even",
+     "s": 10.275,
+     "e": 10.575
+    },
+    {
+     "w": "Google",
+     "s": 10.575,
+     "e": 10.955
+    },
+    {
+     "w": "Ads.",
+     "s": 10.955,
+     "e": 11.335
+    }
+   ],
+   "gap_after": 0.35,
+   "source": "own-clean",
+   "orig_start": 7.145,
+   "orig_end": 18.765
+  },
+  {
+   "id": "l5",
+   "text": "No accounts yet? Our team creates them for you, connects them… and you don't lift a finger.",
+   "file": "vo/l5.wav",
+   "dur": 6.23,
+   "words": [
+    {
+     "w": "No",
+     "s": 0.115,
+     "e": 0.315
+    },
+    {
+     "w": "accounts",
+     "s": 0.315,
+     "e": 0.635
+    },
+    {
+     "w": "yet?",
+     "s": 0.635,
+     "e": 0.915
+    },
+    {
+     "w": "Our",
+     "s": 1.315,
+     "e": 1.615
+    },
+    {
+     "w": "team",
+     "s": 1.615,
+     "e": 1.915
+    },
+    {
+     "w": "creates",
+     "s": 1.915,
+     "e": 2.355
+    },
+    {
+     "w": "them",
+     "s": 2.355,
+     "e": 2.635
+    },
+    {
+     "w": "for",
+     "s": 2.635,
+     "e": 2.895
+    },
+    {
+     "w": "you,",
+     "s": 2.895,
+     "e": 3.155
+    },
+    {
+     "w": "connects",
+     "s": 3.315,
+     "e": 3.575
+    },
+    {
+     "w": "them…",
+     "s": 3.575,
+     "e": 4.055
+    },
+    {
+     "w": "and",
+     "s": 4.375,
+     "e": 4.615
+    },
+    {
+     "w": "you",
+     "s": 4.615,
+     "e": 4.835
+    },
+    {
+     "w": "don't",
+     "s": 4.835,
+     "e": 5.155
+    },
+    {
+     "w": "lift",
+     "s": 5.155,
+     "e": 5.415
+    },
+    {
+     "w": "a",
+     "s": 5.415,
+     "e": 5.575
+    },
+    {
+     "w": "finger.",
+     "s": 5.575,
+     "e": 5.895
+    }
+   ],
+   "gap_after": 1.3,
+   "source": "own-clean",
+   "orig_start": 18.765,
+   "orig_end": 24.995
+  },
+  {
+   "id": "l6",
+   "text": "Need a website for your company or your restaurant? We design it, host it, and launch it for you.",
+   "file": "vo/l6.wav",
+   "dur": 6.39,
+   "words": [
+    {
+     "w": "Need",
+     "s": 0.025,
+     "e": 0.225
+    },
+    {
+     "w": "a",
+     "s": 0.225,
+     "e": 0.385
+    },
+    {
+     "w": "website",
+     "s": 0.385,
+     "e": 0.685
+    },
+    {
+     "w": "for",
+     "s": 0.685,
+     "e": 0.925
+    },
+    {
+     "w": "your",
+     "s": 0.925,
+     "e": 1.085
+    },
+    {
+     "w": "company",
+     "s": 1.085,
+     "e": 1.465
+    },
+    {
+     "w": "or",
+     "s": 1.465,
+     "e": 1.705
+    },
+    {
+     "w": "your",
+     "s": 1.705,
+     "e": 1.885
+    },
+    {
+     "w": "restaurant?",
+     "s": 1.885,
+     "e": 2.265
+    },
+    {
+     "w": "We",
+     "s": 2.265,
+     "e": 3.025
+    },
+    {
+     "w": "design",
+     "s": 3.025,
+     "e": 3.365
+    },
+    {
+     "w": "it,",
+     "s": 3.365,
+     "e": 3.785
+    },
+    {
+     "w": "host",
+     "s": 3.845,
+     "e": 4.165
+    },
+    {
+     "w": "it,",
+     "s": 4.165,
+     "e": 4.585
+    },
+    {
+     "w": "and",
+     "s": 4.745,
+     "e": 5.025
+    },
+    {
+     "w": "launch",
+     "s": 5.025,
+     "e": 5.265
+    },
+    {
+     "w": "it",
+     "s": 5.265,
+     "e": 5.465
+    },
+    {
+     "w": "for",
+     "s": 5.465,
+     "e": 5.685
+    },
+    {
+     "w": "you.",
+     "s": 5.685,
+     "e": 6.045
+    }
+   ],
+   "gap_after": 0.35,
+   "source": "own-clean",
+   "orig_start": 24.995,
+   "orig_end": 31.385
+  },
+  {
+   "id": "l7",
+   "text": "A business website or an online store… under your own name, and your customers find you on Google.",
+   "file": "vo/l7.wav",
+   "dur": 6.83,
+   "words": [
+    {
+     "w": "A",
+     "s": 0.0,
+     "e": 0.195
+    },
+    {
+     "w": "business",
+     "s": 0.195,
+     "e": 0.575
+    },
+    {
+     "w": "website",
+     "s": 0.575,
+     "e": 1.015
+    },
+    {
+     "w": "or",
+     "s": 1.015,
+     "e": 1.335
+    },
+    {
+     "w": "an",
+     "s": 1.335,
+     "e": 1.595
+    },
+    {
+     "w": "online",
+     "s": 1.595,
+     "e": 1.915
+    },
+    {
+     "w": "store…",
+     "s": 1.915,
+     "e": 2.395
+    },
+    {
+     "w": "under",
+     "s": 2.395,
+     "e": 2.835
+    },
+    {
+     "w": "your",
+     "s": 2.835,
+     "e": 3.115
+    },
+    {
+     "w": "own",
+     "s": 3.115,
+     "e": 3.355
+    },
+    {
+     "w": "name,",
+     "s": 3.355,
+     "e": 3.675
+    },
+    {
+     "w": "and",
+     "s": 3.675,
+     "e": 4.215
+    },
+    {
+     "w": "your",
+     "s": 4.215,
+     "e": 4.395
+    },
+    {
+     "w": "customers",
+     "s": 4.395,
+     "e": 4.855
+    },
+    {
+     "w": "find",
+     "s": 4.855,
+     "e": 5.235
+    },
+    {
+     "w": "you",
+     "s": 5.235,
+     "e": 5.475
+    },
+    {
+     "w": "on",
+     "s": 5.475,
+     "e": 5.715
+    },
+    {
+     "w": "Google.",
+     "s": 5.715,
+     "e": 6.155
+    }
+   ],
+   "gap_after": 1.3,
+   "source": "own-clean",
+   "orig_start": 31.385,
+   "orig_end": 38.215
+  },
+  {
+   "id": "l8",
+   "text": "See your followers, every video you've posted, and which one got the most views.",
+   "file": "vo/l8.wav",
+   "dur": 5.46,
+   "words": [
+    {
+     "w": "See",
+     "s": 0.005,
+     "e": 0.265
+    },
+    {
+     "w": "your",
+     "s": 0.265,
+     "e": 0.485
+    },
+    {
+     "w": "followers,",
+     "s": 0.485,
+     "e": 0.925
+    },
+    {
+     "w": "every",
+     "s": 1.245,
+     "e": 1.485
+    },
+    {
+     "w": "video",
+     "s": 1.485,
+     "e": 1.805
+    },
+    {
+     "w": "you've",
+     "s": 1.805,
+     "e": 2.085
+    },
+    {
+     "w": "posted,",
+     "s": 2.085,
+     "e": 2.465
+    },
+    {
+     "w": "and",
+     "s": 2.765,
+     "e": 2.945
+    },
+    {
+     "w": "which",
+     "s": 2.945,
+     "e": 3.145
+    },
+    {
+     "w": "one",
+     "s": 3.145,
+     "e": 3.325
+    },
+    {
+     "w": "got",
+     "s": 3.325,
+     "e": 3.505
+    },
+    {
+     "w": "the",
+     "s": 3.505,
+     "e": 3.785
+    },
+    {
+     "w": "most",
+     "s": 3.785,
+     "e": 4.085
+    },
+    {
+     "w": "views.",
+     "s": 4.085,
+     "e": 4.485
+    }
+   ],
+   "gap_after": 1.6,
+   "source": "own-clean",
+   "orig_start": 38.215,
+   "orig_end": 43.675
+  },
+  {
+   "id": "l9",
+   "text": "Our team makes your videos… and posts them to all your platforms in one tap.",
+   "file": "vo/l9.wav",
+   "dur": 5.15,
+   "words": [
+    {
+     "w": "Our",
+     "s": 0.025,
+     "e": 0.285
+    },
+    {
+     "w": "team",
+     "s": 0.285,
+     "e": 0.485
+    },
+    {
+     "w": "makes",
+     "s": 0.485,
+     "e": 0.765
+    },
+    {
+     "w": "your",
+     "s": 0.765,
+     "e": 1.065
+    },
+    {
+     "w": "videos…",
+     "s": 1.065,
+     "e": 1.465
+    },
+    {
+     "w": "and",
+     "s": 1.465,
+     "e": 2.185
+    },
+    {
+     "w": "posts",
+     "s": 2.185,
+     "e": 2.485
+    },
+    {
+     "w": "them",
+     "s": 2.485,
+     "e": 2.665
+    },
+    {
+     "w": "to",
+     "s": 2.665,
+     "e": 2.885
+    },
+    {
+     "w": "all",
+     "s": 2.885,
+     "e": 3.065
+    },
+    {
+     "w": "your",
+     "s": 3.065,
+     "e": 3.305
+    },
+    {
+     "w": "platforms",
+     "s": 3.305,
+     "e": 3.725
+    },
+    {
+     "w": "in",
+     "s": 3.725,
+     "e": 4.125
+    },
+    {
+     "w": "one",
+     "s": 4.125,
+     "e": 4.405
+    },
+    {
+     "w": "tap.",
+     "s": 4.405,
+     "e": 4.765
+    }
+   ],
+   "gap_after": 1.6,
+   "source": "own-clean",
+   "orig_start": 43.675,
+   "orig_end": 48.825
+  },
+  {
+   "id": "l10",
+   "text": "Boost any video with Meta Ads or Google Ads… from the same place.",
+   "file": "vo/l10.wav",
+   "dur": 4.92,
+   "words": [
+    {
+     "w": "Boost",
+     "s": 0.355,
+     "e": 0.675
+    },
+    {
+     "w": "any",
+     "s": 0.675,
+     "e": 0.995
+    },
+    {
+     "w": "video",
+     "s": 0.995,
+     "e": 1.315
+    },
+    {
+     "w": "with",
+     "s": 1.315,
+     "e": 1.575
+    },
+    {
+     "w": "Meta",
+     "s": 1.575,
+     "e": 1.835
+    },
+    {
+     "w": "Ads",
+     "s": 1.835,
+     "e": 2.235
+    },
+    {
+     "w": "or",
+     "s": 2.235,
+     "e": 2.575
+    },
+    {
+     "w": "Google",
+     "s": 2.575,
+     "e": 2.915
+    },
+    {
+     "w": "Ads…",
+     "s": 2.915,
+     "e": 3.535
+    },
+    {
+     "w": "from",
+     "s": 3.535,
+     "e": 4.095
+    },
+    {
+     "w": "the",
+     "s": 4.095,
+     "e": 4.295
+    },
+    {
+     "w": "same",
+     "s": 4.295,
+     "e": 4.515
+    },
+    {
+     "w": "place.",
+     "s": 4.515,
+     "e": 4.915
+    }
+   ],
+   "gap_after": 1.2,
+   "source": "own-clean",
+   "orig_start": 48.825,
+   "orig_end": 53.745
+  },
+  {
+   "id": "l11",
+   "text": "Want to make it yourself? AI video… you type your idea, it writes the script and picks the shots, and gives you a ready-made video.",
+   "file": "vo/l11.wav",
+   "dur": 9.84,
+   "words": [
+    {
+     "w": "Want",
+     "s": 0.0,
+     "e": 0.615
+    },
+    {
+     "w": "to",
+     "s": 0.615,
+     "e": 0.735
+    },
+    {
+     "w": "make",
+     "s": 0.735,
+     "e": 0.835
+    },
+    {
+     "w": "it",
+     "s": 0.835,
+     "e": 0.995
+    },
+    {
+     "w": "yourself?",
+     "s": 0.995,
+     "e": 1.455
+    },
+    {
+     "w": "AI",
+     "s": 2.235,
+     "e": 2.455
+    },
+    {
+     "w": "video…",
+     "s": 2.455,
+     "e": 3.035
+    },
+    {
+     "w": "you",
+     "s": 3.675,
+     "e": 3.775
+    },
+    {
+     "w": "type",
+     "s": 3.775,
+     "e": 4.035
+    },
+    {
+     "w": "your",
+     "s": 4.035,
+     "e": 4.295
+    },
+    {
+     "w": "idea,",
+     "s": 4.295,
+     "e": 4.675
+    },
+    {
+     "w": "it",
+     "s": 5.095,
+     "e": 5.235
+    },
+    {
+     "w": "writes",
+     "s": 5.235,
+     "e": 5.495
+    },
+    {
+     "w": "the",
+     "s": 5.495,
+     "e": 5.735
+    },
+    {
+     "w": "script",
+     "s": 5.735,
+     "e": 6.035
+    },
+    {
+     "w": "and",
+     "s": 6.415,
+     "e": 6.555
+    },
+    {
+     "w": "picks",
+     "s": 6.555,
+     "e": 6.715
+    },
+    {
+     "w": "the",
+     "s": 6.715,
+     "e": 6.955
+    },
+    {
+     "w": "shots,",
+     "s": 6.955,
+     "e": 7.275
+    },
+    {
+     "w": "and",
+     "s": 7.675,
+     "e": 7.875
+    },
+    {
+     "w": "gives",
+     "s": 7.875,
+     "e": 8.035
+    },
+    {
+     "w": "you",
+     "s": 8.035,
+     "e": 8.295
+    },
+    {
+     "w": "a",
+     "s": 8.295,
+     "e": 8.375
+    },
+    {
+     "w": "ready-made",
+     "s": 8.375,
+     "e": 8.775
+    },
+    {
+     "w": "video.",
+     "s": 8.775,
+     "e": 9.455
+    }
+   ],
+   "gap_after": 1.6,
+   "source": "own-clean",
+   "orig_start": 53.745,
+   "orig_end": 63.585
+  },
+  {
+   "id": "l12",
+   "text": "Plus the official WhatsApp Business API, connected to Meta… approved templates, and bulk messages to all your customers.",
+   "file": "vo/l12.wav",
+   "dur": 8.17,
+   "words": [
+    {
+     "w": "Plus",
+     "s": 0.315,
+     "e": 0.595
+    },
+    {
+     "w": "the",
+     "s": 0.755,
+     "e": 0.855
+    },
+    {
+     "w": "official",
+     "s": 0.855,
+     "e": 1.275
+    },
+    {
+     "w": "WhatsApp",
+     "s": 1.275,
+     "e": 1.675
+    },
+    {
+     "w": "Business",
+     "s": 1.675,
+     "e": 2.155
+    },
+    {
+     "w": "API,",
+     "s": 2.155,
+     "e": 2.715
+    },
+    {
+     "w": "connected",
+     "s": 3.055,
+     "e": 3.335
+    },
+    {
+     "w": "to",
+     "s": 3.335,
+     "e": 3.575
+    },
+    {
+     "w": "Meta…",
+     "s": 3.575,
+     "e": 4.075
+    },
+    {
+     "w": "approved",
+     "s": 4.455,
+     "e": 4.715
+    },
+    {
+     "w": "templates,",
+     "s": 4.715,
+     "e": 5.195
+    },
+    {
+     "w": "and",
+     "s": 5.195,
+     "e": 5.535
+    },
+    {
+     "w": "bulk",
+     "s": 5.535,
+     "e": 5.795
+    },
+    {
+     "w": "messages",
+     "s": 5.795,
+     "e": 6.275
+    },
+    {
+     "w": "to",
+     "s": 6.275,
+     "e": 6.555
+    },
+    {
+     "w": "all",
+     "s": 6.555,
+     "e": 6.855
+    },
+    {
+     "w": "your",
+     "s": 6.855,
+     "e": 7.075
+    },
+    {
+     "w": "customers.",
+     "s": 7.075,
+     "e": 7.555
+    }
+   ],
+   "gap_after": 1.6,
+   "source": "own-clean",
+   "orig_start": 63.585,
+   "orig_end": 71.755
+  },
+  {
+   "id": "l13",
+   "text": "All your messages and comments arrive in one WhatsApp, and in your email inside the app.",
+   "file": "vo/l13.wav",
+   "dur": 5.29,
+   "words": [
+    {
+     "w": "All",
+     "s": 0.065,
+     "e": 0.245
+    },
+    {
+     "w": "your",
+     "s": 0.245,
+     "e": 0.465
+    },
+    {
+     "w": "messages",
+     "s": 0.465,
+     "e": 0.845
+    },
+    {
+     "w": "and",
+     "s": 0.845,
+     "e": 1.125
+    },
+    {
+     "w": "comments",
+     "s": 1.125,
+     "e": 1.425
+    },
+    {
+     "w": "arrive",
+     "s": 1.425,
+     "e": 1.805
+    },
+    {
+     "w": "in",
+     "s": 1.805,
+     "e": 2.045
+    },
+    {
+     "w": "one",
+     "s": 2.045,
+     "e": 2.285
+    },
+    {
+     "w": "WhatsApp,",
+     "s": 2.285,
+     "e": 2.685
+    },
+    {
+     "w": "and",
+     "s": 2.685,
+     "e": 3.345
+    },
+    {
+     "w": "in",
+     "s": 3.345,
+     "e": 3.525
+    },
+    {
+     "w": "your",
+     "s": 3.525,
+     "e": 3.705
+    },
+    {
+     "w": "email",
+     "s": 3.705,
+     "e": 4.025
+    },
+    {
+     "w": "inside",
+     "s": 4.025,
+     "e": 4.585
+    },
+    {
+     "w": "the",
+     "s": 4.585,
+     "e": 4.805
+    },
+    {
+     "w": "app.",
+     "s": 4.805,
+     "e": 5.045
+    }
+   ],
+   "gap_after": 1.9,
+   "source": "own-clean",
+   "orig_start": 71.755,
+   "orig_end": 77.045
+  },
+  {
+   "id": "l14",
+   "text": "And AI replies to them automatically, in their own dialect… even at midnight.",
+   "file": "vo/l14.wav",
+   "dur": 4.955,
+   "words": [
+    {
+     "w": "And",
+     "s": 0.255,
+     "e": 0.435
+    },
+    {
+     "w": "AI",
+     "s": 0.435,
+     "e": 0.815
+    },
+    {
+     "w": "replies",
+     "s": 0.815,
+     "e": 1.215
+    },
+    {
+     "w": "to",
+     "s": 1.215,
+     "e": 1.395
+    },
+    {
+     "w": "them",
+     "s": 1.395,
+     "e": 1.635
+    },
+    {
+     "w": "automatically,",
+     "s": 1.635,
+     "e": 2.335
+    },
+    {
+     "w": "in",
+     "s": 2.595,
+     "e": 2.675
+    },
+    {
+     "w": "their",
+     "s": 2.675,
+     "e": 2.915
+    },
+    {
+     "w": "own",
+     "s": 2.915,
+     "e": 3.195
+    },
+    {
+     "w": "dialect…",
+     "s": 3.195,
+     "e": 3.655
+    },
+    {
+     "w": "even",
+     "s": 4.135,
+     "e": 4.375
+    },
+    {
+     "w": "at",
+     "s": 4.375,
+     "e": 4.575
+    },
+    {
+     "w": "midnight.",
+     "s": 4.575,
+     "e": 4.935
+    }
+   ],
+   "gap_after": 0.85,
+   "source": "own-clean",
+   "orig_start": 77.045,
+   "orig_end": 82.0
+  },
+  {
+   "id": "l15",
+   "text": "Any Business.",
+   "file": "vo/l15.wav",
+   "dur": 1.375,
+   "words": [
+    {
+     "w": "Any",
+     "s": 0.48,
+     "e": 0.8
+    },
+    {
+     "w": "Business.",
+     "s": 0.8,
+     "e": 1.26
+    }
+   ],
+   "gap_after": 0.3,
+   "source": "own-clean",
+   "orig_start": 82.0,
+   "orig_end": 83.375
+  },
+  {
+   "id": "l16",
+   "text": "Your accounts, your website, your videos, your messages… all in one app. Start today.",
+   "file": "vo/l16.wav",
+   "dur": 6.475,
+   "words": [
+    {
+     "w": "Your",
+     "s": 0.345,
+     "e": 0.485
+    },
+    {
+     "w": "accounts,",
+     "s": 0.485,
+     "e": 0.925
+    },
+    {
+     "w": "your",
+     "s": 1.305,
+     "e": 1.405
+    },
+    {
+     "w": "website,",
+     "s": 1.405,
+     "e": 1.745
+    },
+    {
+     "w": "your",
+     "s": 2.065,
+     "e": 2.165
+    },
+    {
+     "w": "videos,",
+     "s": 2.165,
+     "e": 2.565
+    },
+    {
+     "w": "your",
+     "s": 2.785,
+     "e": 2.885
+    },
+    {
+     "w": "messages…",
+     "s": 2.885,
+     "e": 3.385
+    },
+    {
+     "w": "all",
+     "s": 3.985,
+     "e": 4.225
+    },
+    {
+     "w": "in",
+     "s": 4.225,
+     "e": 4.465
+    },
+    {
+     "w": "one",
+     "s": 4.465,
+     "e": 4.725
+    },
+    {
+     "w": "app.",
+     "s": 4.725,
+     "e": 5.065
+    },
+    {
+     "w": "Start",
+     "s": 5.505,
+     "e": 5.765
+    },
+    {
+     "w": "today.",
+     "s": 5.765,
+     "e": 6.105
+    }
+   ],
+   "gap_after": 0,
+   "source": "own-clean",
+   "orig_start": 83.375,
+   "orig_end": 89.85
+  }
+ ]
+}
