@@ -1,0 +1,1 @@
+window.HUD={"credits": [[0, 13.1, "Mary Sebastian · CC BY"], [13.1, 20.7, "Barry Stevenson · CC BY", 262], [20.7, 31.7, "Peter Bowden · CC BY"], [31.7, 36.0, "Mary Sebastian · CC BY"]], "items": [{"type": "steps", "x": 880, "y": 330, "e": 31.7, "at": [2.8, 13.3, 20.9]}]};
