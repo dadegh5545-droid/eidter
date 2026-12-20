@@ -1,0 +1,10 @@
+[
+ {"t": 1.62, "sfx": "whoosh"}, {"t": 1.78, "sfx": "shimmer"}, {"t": 1.9, "sfx": "swish"},
+ {"t": 2.95, "sfx": "whoosh", "dir": -1}, {"t": 3.17, "sfx": "swish"}, {"t": 5.08, "sfx": "shimmer"},
+ {"t": 5.45, "sfx": "whoosh"}, {"t": 5.62, "sfx": "swish"},
+ {"t": 7.45, "sfx": "whoosh", "dir": -1}, {"t": 7.62, "sfx": "swish"},
+ {"t": 9.45, "sfx": "whoosh"}, {"t": 9.78, "sfx": "thud"}, {"t": 10.05, "sfx": "shimmer"},
+ {"t": 11.45, "sfx": "whoosh", "dir": -1}, {"t": 11.78, "sfx": "thud"}, {"t": 12.05, "sfx": "shimmer"},
+ {"t": 13.45, "sfx": "whoosh"}, {"t": 13.62, "sfx": "swish"}, {"t": 13.88, "sfx": "tap"},
+ {"t": 18.45, "sfx": "whoosh"}, {"t": 18.5, "sfx": "thud"}, {"t": 18.62, "sfx": "shimmer"}, {"t": 20.6, "sfx": "shimmer"}
+]

@@ -1,0 +1,9 @@
+{
+ "duration": 22.5,
+ "bpm": 120,
+ "dropAt": 1.5,
+ "reveal": [5.0, 9.5, 11.5],
+ "finalAt": 18.5,
+ "stabAt": 21.0,
+ "bars": ["Em", "G", "D", "C", "G", "D", "Em", "C", "G", "D", "G", "G"]
+}
