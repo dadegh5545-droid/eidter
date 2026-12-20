@@ -1,0 +1,69 @@
+/* الختام — سكتة، ثم المربعات الأربعة من الهوك (نعناعي، وردي، رملي، تيل) تطير من الزوايا وتتجمّع
+   وتصير مربع AB الأبيض (أربع تطبيقات ← تطبيق واحد)، لمعة ضوء، «إني بزنس»، الشعار، ثم «ابدأ اليوم». */
+MOTION.scene({
+  id: 'outro',
+  setup(ctx) {
+    const { THREE } = ctx, P = ctx.P;
+    this.st = ctx.stage3D({ fov: 34, camera: [0, 0, 22], env: 'room', tone: 'neutral', exposure: .95 });
+    const st = this.st;
+    const key = new THREE.DirectionalLight(0xffffff, .9); key.position.set(-5, 6, 9); st.add(key);
+    this.spot = new THREE.PointLight(0xffffff, 0, 12, 1.5); st.add(this.spot);
+    // مربع AB
+    this.tile = new THREE.Group(); st.add(this.tile);
+    const body = new THREE.Mesh(new ctx.RoundedBoxGeometry(2.8, 2.8, .7, 8, .66), new THREE.MeshPhysicalMaterial({ color: '#DCE4E1', roughness: .32, clearcoat: 1, clearcoatRoughness: .06, envMapIntensity: .45 }));
+    this.tile.add(body);
+    const c = document.createElement('canvas'); c.width = c.height = 512; const x = c.getContext('2d');
+    ctx.text(x, 'AB', 256, 318, { family: 'num', weight: 800, size: 230, color: P.teal, dir: 'ltr', letterSpacing: -4 });
+    const tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace; tx.anisotropy = 8;
+    const face = new THREE.Mesh(new THREE.PlaneGeometry(2.6, 2.6), new THREE.MeshBasicMaterial({ map: tx, transparent: true, toneMapped: false }));
+    face.position.z = .352; this.tile.add(face);
+    // المربعات الأربعة
+    const cols = [P.mint, P.pink, P.sand, P.teal], from = [[4.6, 5.2, 2], [-4.6, 4.8, 2.5], [-4.8, -5.4, 2], [4.4, -5.8, 3]];
+    this.minis = cols.map((col, i) => {
+      const m = new THREE.Mesh(new ctx.RoundedBoxGeometry(1.35, 1.35, .32, 6, .3), new THREE.MeshPhysicalMaterial({ color: col, roughness: .3, clearcoat: .8, envMapIntensity: .7 }));
+      m.userData = { from: from[i], to: [(i % 2 ? -1 : 1) * .72, (i < 2 ? 1 : -1) * .72, 0] }; st.add(m); return m;
+    });
+  },
+  draw(t, lt, ctx) {
+    const { X, P } = ctx, { eo, co, qio, prog, clamp, lerp, a, head, kick, icon } = AB;
+    const W = (l, i) => ctx.wordTime(l, i).s, hit = W('l11', 0) - .02;
+    // الخلفية تظلم بالسكتة ثم تنفتح بالضربة
+    const kOpen = eo(prog(t, hit, hit + .9));
+    X.fillStyle = P.night; X.fillRect(0, 0, 1080, 1920);
+    X.save(); X.globalAlpha = kOpen; AB.bg(X, ctx, t, { l1: .14 }); X.restore();
+    const gl = X.createRadialGradient(540, 690, 0, 540, 690, 700); gl.addColorStop(0, a(P.mint, .22 * kOpen)); gl.addColorStop(1, a(P.mint, 0)); X.fillStyle = gl; X.fillRect(0, 0, 1080, 1920);
+    // المربعات تتجمع على الضربة
+    const cy = (690 - 960) / -142.8 * 1;   // y بالعالم لمركز الشاشة 690
+    this.minis.forEach((m, i) => {
+      const u = m.userData, k = prog(t, ctx.scene.start - .02, hit), q = k * k * (3 - 2 * k) * k;
+      const p = [lerp(u.from[0], u.to[0], q), lerp(u.from[1], u.to[1], q) + cy, lerp(u.from[2], u.to[2], q)];
+      m.position.set(p[0], p[1], p[2]); m.rotation.set((1 - q) * 3 * (i % 2 ? 1 : -1), (1 - q) * 4, (1 - q) * 2);
+      const gone = prog(t, hit, hit + .12); m.scale.setScalar(Math.max(.001, 1 - gone)); m.visible = gone < 1;
+    });
+    const kT = eo(prog(t, hit, hit + .6)), wob = co(prog(t, hit, 45));
+    this.tile.visible = t >= hit;
+    this.tile.position.set(0, cy, 0); this.tile.scale.setScalar(Math.max(.001, .7 + .3 * kT));
+    this.tile.rotation.set(.18 * (1 - kT) + Math.sin(t * .8) * .03, -.5 * (1 - kT) + .22 * Math.sin((t - hit) * .7) * kT, 0);
+    // لمعة: ضوء نقطي يعدّي على المربع
+    const ks = prog(t, hit + .25, hit + 1.4); this.spot.intensity = 9 * Math.sin(Math.PI * ks); this.spot.position.set(lerp(-4, 4, ks), cy + lerp(2, -1, ks), 3);
+    this.st.camera.position.z = 22 - 1.4 * AB.co(prog(t, hit, 45)); this.st.camera.lookAt(0, 0, 0);   // دفعة بطيئة للختام
+    this.st.draw(X);
+    // وميض الضربة
+    const kfl = prog(t, hit, hit + .35); if (kfl > 0 && kfl < 1) { X.fillStyle = a(P.cream, .5 * Math.pow(1 - kfl, 3)); X.fillRect(0, 0, 1080, 1920); }
+    // الاسم + الشعار اللاتيني
+    head(X, ctx, t, 'إني بزنس', 540, 1030, { size: 150, line: 'l11', from: 0, maxWidth: 1060 });
+    kick(X, ctx, t, 'ANY BUSINESS', 548, 1128, W('l11', 1) + .3, { family: 'num', weight: 700, size: 30, color: P.mint, ls: 16, dir: 'ltr' });
+    // السطر الأخير
+    head(X, ctx, t, 'شركتك كلها في تطبيق واحد.', 540, 1256, { size: 54, line: 'l11', from: 2, family: 'display', weight: 800, maxWidth: 1000, color: P.sand });
+    // زر «ابدأ اليوم»
+    const kc = eo(prog(t, W('l12', 0) - .1, W('l12', 0) + .45));
+    if (kc > 0) {
+      const w = 560 * (.6 + .4 * kc), h = 124, y = 1340;
+      X.save(); X.globalAlpha = kc; X.shadowColor = a(P.mint, .45); X.shadowBlur = 50; X.fillStyle = P.mint; AB.rr(X, 540 - w / 2, y, w, h, 22); X.fill(); X.restore();
+      head(X, ctx, t, 'ابدأ اليوم', 575, y + 84, { size: 58, line: 'l12', from: 0, color: P.navy, dur: .45 });
+      X.save(); X.globalAlpha = kc; X.strokeStyle = P.navy; X.lineWidth = 7; X.lineCap = 'round'; X.lineJoin = 'round';
+      const ax = 540 - w / 2 + 80 - 14 * Math.sin(Math.max(0, t - W('l12', 1)) * 4) * eo(prog(t, W('l12', 1), W('l12', 1) + .3));
+      X.beginPath(); X.moveTo(ax + 34, y + 62); X.lineTo(ax, y + 62); X.moveTo(ax + 16, y + 44); X.lineTo(ax, y + 62); X.lineTo(ax + 16, y + 80); X.stroke(); X.restore();
+    }
+  },
+});

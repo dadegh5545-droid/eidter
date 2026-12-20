@@ -1,0 +1,219 @@
+{
+ "name": "Any Business 08 — فوائد التطبيق (لعميلك ولك أنت)",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "bpm": 124,
+ "beatsPerBar": 4,
+ "beatOffset": 0,
+ "palette": {
+  "bg": "#0A1F26",
+  "ink": "#F4EFE6",
+  "acc": "#6FDCC9",
+  "clay": "#0B6B61",
+  "hi": "#E5577E",
+  "mut": "#8FA7A8",
+  "navy": "#0A1F26",
+  "deep": "#06141A",
+  "teal": "#0B6B61",
+  "teal2": "#14625E",
+  "mint": "#6FDCC9",
+  "maroon": "#471F34",
+  "pink": "#E5577E",
+  "cream": "#F4EFE6",
+  "sand": "#E9E1D3",
+  "paper": "#FBF8F2",
+  "line": "#E2DACB",
+  "inkd": "#12303A",
+  "night": "#030B0F",
+  "chatbg": "#ECE5D8",
+  "out": "#D5F3EC",
+  "gray": "#B9C4C4"
+ },
+ "fonts": {
+  "display": "Noto Kufi Arabic",
+  "body": "IBM Plex Sans Arabic",
+  "num": "Inter"
+ },
+ "images": {
+  "logo": "assets/logo_tile.png"
+ },
+ "post": {
+  "grain": 0.035,
+  "vignette": 0.22
+ },
+ "motionBlur": {
+  "samples": 8,
+  "shutter": 0.5,
+  "transitions": true,
+  "ranges": [
+   [
+    0.1,
+    0.54
+   ],
+   [
+    1.11,
+    1.55
+   ],
+   [
+    2.03,
+    2.47
+   ],
+   [
+    2.99,
+    3.43
+   ],
+   [
+    3.81,
+    4.71
+   ],
+   [
+    4.67,
+    5.17
+   ],
+   [
+    16.28,
+    16.6
+   ],
+   [
+    17.63,
+    18.28
+   ],
+   [
+    21.93,
+    22.53
+   ],
+   [
+    34.71,
+    35.33
+   ]
+  ]
+ },
+ "voice": {
+  "name": "ar-QA-MoazNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz"
+ },
+ "timing": {
+  "snap": "none",
+  "snapTarget": "scene",
+  "snapLines": "first",
+  "leadIn": 0.12,
+  "gap": 0.12,
+  "startPad": 0.12,
+  "tail": 1.8,
+  "keepOriginal": true
+ },
+ "stage": "scenes/stage.js",
+ "scenes": [
+  {
+   "id": "hook",
+   "file": "scenes/hook.js",
+   "lines": [
+    "l1",
+    "l2"
+   ]
+  },
+  {
+   "id": "reveal",
+   "file": "scenes/reveal.js",
+   "lines": [
+    "l3"
+   ],
+   "minDur": 2.4,
+   "transition": {
+    "type": "cut",
+    "dur": 0
+   }
+  },
+  {
+   "id": "find",
+   "file": "scenes/find.js",
+   "lines": [
+    "l4"
+   ],
+   "transition": {
+    "type": "zoom",
+    "dur": 0.45
+   }
+  },
+  {
+   "id": "chat",
+   "file": "scenes/chat.js",
+   "lines": [
+    "l5"
+   ],
+   "transition": {
+    "type": "zoom",
+    "dur": 0.45
+   }
+  },
+  {
+   "id": "book",
+   "file": "scenes/book.js",
+   "lines": [
+    "l6"
+   ],
+   "transition": {
+    "type": "zoom",
+    "dur": 0.45
+   }
+  },
+  {
+   "id": "create",
+   "file": "scenes/create.js",
+   "lines": [
+    "l7"
+   ],
+   "transition": {
+    "type": "cut",
+    "dur": 0
+   }
+  },
+  {
+   "id": "ads",
+   "file": "scenes/ads.js",
+   "lines": [
+    "l8"
+   ],
+   "transition": {
+    "type": "zoom",
+    "dur": 0.45
+   }
+  },
+  {
+   "id": "ops",
+   "file": "scenes/ops.js",
+   "lines": [
+    "l9"
+   ],
+   "transition": {
+    "type": "zoom",
+    "dur": 0.45
+   }
+  },
+  {
+   "id": "team",
+   "file": "scenes/team.js",
+   "lines": [
+    "l10"
+   ],
+   "transition": {
+    "type": "cut",
+    "dur": 0
+   }
+  },
+  {
+   "id": "outro",
+   "file": "scenes/outro.js",
+   "lines": [
+    "l11",
+    "l12"
+   ],
+   "transition": {
+    "type": "cut",
+    "dur": 0
+   }
+  }
+ ]
+}
