@@ -1,0 +1,107 @@
+{
+ "ferguson": {
+  "w": 1600,
+  "h": 900,
+  "credit": "Sky Sports"
+ },
+ "ferguson_stands": {
+  "w": 1600,
+  "h": 900,
+  "credit": "Getty Images / GOAL"
+ },
+ "moyes": {
+  "w": 820,
+  "h": 900,
+  "credit": "Sky Sports"
+ },
+ "vangaal": {
+  "w": 1920,
+  "h": 1080,
+  "credit": "IMAGO / GOAL"
+ },
+ "mourinho": {
+  "w": 720,
+  "h": 900,
+  "credit": "Sky Sports"
+ },
+ "solskjaer": {
+  "w": 1920,
+  "h": 1080,
+  "credit": "Getty Images / GOAL"
+ },
+ "tenhag": {
+  "w": 1920,
+  "h": 1080,
+  "credit": "Getty Images / GOAL"
+ },
+ "amorim": {
+  "w": 780,
+  "h": 900,
+  "credit": "Sky Sports"
+ },
+ "amorim_shout": {
+  "w": 660,
+  "h": 900,
+  "credit": "Sky Sports"
+ },
+ "carrick": {
+  "w": 770,
+  "h": 900,
+  "credit": "Sky Sports"
+ },
+ "carrick_dark": {
+  "w": 800,
+  "h": 900,
+  "credit": "Sky Sports"
+ },
+ "pochettino": {
+  "w": 740,
+  "h": 900,
+  "credit": "Sky Sports"
+ },
+ "pochettino_board": {
+  "w": 780,
+  "h": 900,
+  "credit": "Sky Sports"
+ },
+ "guardiola": {
+  "w": 1600,
+  "h": 900,
+  "credit": "Sky Sports"
+ },
+ "guardiola_trophies": {
+  "w": 1600,
+  "h": 900,
+  "credit": "Sky Sports"
+ },
+ "team": {
+  "w": 1600,
+  "h": 900,
+  "credit": "Sky Sports"
+ },
+ "bruno": {
+  "w": 1600,
+  "h": 900,
+  "credit": "Sky Sports"
+ },
+ "oldtrafford": {
+  "w": 1200,
+  "h": 1600,
+  "credit": "Love1ticket, CC0"
+ },
+ "oldtrafford_night": {
+  "w": 3840,
+  "h": 2162,
+  "credit": "Joris van Rooden, CC BY-SA 4.0"
+ },
+ "etihad": {
+  "w": 3840,
+  "h": 2560,
+  "credit": "Arne Müseler, CC BY-SA 3.0 DE"
+ },
+ "ferguson_stand": {
+  "w": 3778,
+  "h": 2127,
+  "credit": "Chris Morgan, CC BY-SA 2.0"
+ }
+}
