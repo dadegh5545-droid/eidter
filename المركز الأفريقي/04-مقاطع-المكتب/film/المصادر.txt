@@ -1,0 +1,41 @@
+مصادر — المركز الأفريقي 03 (إعلان يجيب زبائن، 2026-12-19)
+
+الصوت (تعديل2، طلب مصطفى 9:51 م): ElevenLabs «Bader AlEnezy - Calm & Confident» (مكتبة الأصوات، سعودي)، Eleven v4، Stability 50% · Similarity 75% — نسخة 1 من التوليد (audio/bader/bader_v1.mp3، 29.2 ث)، مقسّمة بـvoice.py --own. من حساب ElevenLabs حق يوسف.
+الصوت القديم (النسخة الأولى وتعديل1): edge-tts ar-QA-MoazNeural (+4%) — نسخته في vo_moaz/ و timeline_moaz.json. النص: نص-التعليق.txt.
+الموسيقى: Mixkit «Talent in the Air» (رقم 473، Corporate) — assets.mixkit.co/music/473/473.mp3 — رخصة Mixkit Stock Music Free License (تجاري بلا ذكر).
+المؤثرات: Mixkit 1489 Air woosh · 1492 Cinematic whoosh · 3124 Modern technology select — Mixkit Sound Effects Free License.
+الخطوط: Readex Pro، Archivo (SIL OFL).
+
+اللقطات — تعديل1 (طلب مصطفى: أجواء الدوحة وناس قطريين وبيوت كلاسيكية) (Pexels، استخدام تجاري بلا ذكر — توضيحية، مو مشاريع المركز):
+villa    29277974  Charming Traditional Courtyard in Dubai — https://www.pexels.com/video/29277974/ — https://videos.pexels.com/video-files/29277974/12628376_1440_2560_60fps.mp4
+site     32177421  Traditional Boats on Doha Waterfront Skyline — https://www.pexels.com/video/32177421/ — https://videos.pexels.com/video-files/32177421/13721681_1080_1920_60fps.mp4
+plan     6282944   Man Doing Architectural Work Inside a Library — https://www.pexels.com/video/6282944/ — https://videos.pexels.com/video-files/6282944/6282944-uhd_1440_2560_24fps.mp4
+helmet   37618646  Desert Highway Aerial View with Construction — https://www.pexels.com/video/37618646/ — https://videos.pexels.com/video-files/37618646/15945009_1440_2560_30fps.mp4
+crane    37979792  Stunning Doha Cityscape at Sunrise — https://www.pexels.com/video/37979792/ — https://videos.pexels.com/video-files/37979792/16116544_1440_2560_60fps.mp4
+idea     8939825   A Man Talking and Doing Hand Gestures while Sitting in an Office Chair — https://www.pexels.com/video/8939825/ — https://videos.pexels.com/video-files/8939825/8939825-hd_1080_1920_25fps.mp4
+tower    35491590  Skyscraper Construction with Crane in Urban Skyline — https://www.pexels.com/video/35491590/ — https://videos.pexels.com/video-files/35491590/15035352_1080_1920_30fps.mp4
+design   8940127   A Man Reading a Book — https://www.pexels.com/video/8940127/ — https://videos.pexels.com/video-files/8940127/8940127-hd_1080_1920_25fps.mp4
+layout   7646402   Designing a House Layout — https://www.pexels.com/video/7646402/ — https://videos.pexels.com/video-files/7646402/7646402-uhd_1440_2560_25fps.mp4
+tablet   6474252   Man using Digital Tablet — https://www.pexels.com/video/6474252/ — https://videos.pexels.com/video-files/6474252/6474252-uhd_1440_2560_25fps.mp4
+wall     8482296   Engineers Having a Discussion of a Floor Plan — https://www.pexels.com/video/8482296/ — https://videos.pexels.com/video-files/8482296/8482296-hd_1080_1920_25fps.mp4
+consult  8939906   Businesspeople Looking at a Laptop — https://www.pexels.com/video/8939906/ — https://videos.pexels.com/video-files/8939906/8939906-hd_1080_1920_25fps.mp4
+discuss  7975473   Man Using A Laptop — https://www.pexels.com/video/7975473/ — https://videos.pexels.com/video-files/7975473/7975473-hd_1080_1920_25fps.mp4
+home     13987531  People at Souq Waqif Marketplace — https://www.pexels.com/video/13987531/ — https://videos.pexels.com/video-files/13987531/13987531-uhd_1440_2560_60fps.mp4
+pool     8243341   View of the Sea — https://www.pexels.com/video/8243341/ — https://videos.pexels.com/video-files/8243341/8243341-uhd_1440_2560_24fps.mp4
+
+لقطات النسخة الأولى (قبل التعديل):
+villa    34250946  Aerial View of Modern Villa with Pool — https://videos.pexels.com/video-files/34250946/14513435_1440_2560_30fps.mp4
+site     34764180  Aerial View of Busy Construction Site with Cranes — https://videos.pexels.com/video-files/34764180/14737957_1440_2560_30fps.mp4
+plan     6615064   A Man Writing on a Floor Plan — https://videos.pexels.com/video-files/6615064/6615064-uhd_1440_2560_25fps.mp4
+helmet   8965559   A Woman Wearing Hard Hat — https://videos.pexels.com/video-files/8965559/8965559-uhd_1440_2560_25fps.mp4
+crane    35491590  Skyscraper Construction with Crane in Urban Skyline — https://videos.pexels.com/video-files/35491590/15035352_1080_1920_30fps.mp4
+idea     8472439   A Person Using a Drawing Compass and a Set Square — https://videos.pexels.com/video-files/8472439/8472439-uhd_1440_2732_25fps.mp4
+tower    7066701   A Tower Crane On Top Of A Building Under Construction — https://videos.pexels.com/video-files/7066701/7066701-uhd_1440_2560_24fps.mp4
+design   9618375   Man Creating a Architectural Design — https://videos.pexels.com/video-files/9618375/9618375-uhd_1440_2732_25fps.mp4
+layout   7646402   Designing a House Layout — https://videos.pexels.com/video-files/7646402/7646402-uhd_1440_2560_25fps.mp4
+tablet   6474252   Man using Digital Tablet — https://videos.pexels.com/video-files/6474252/6474252-uhd_1440_2560_25fps.mp4
+wall     8482296   Engineers Having a Discussion of a Floor Plan — https://videos.pexels.com/video-files/8482296/8482296-hd_1080_1920_25fps.mp4
+consult  8471070   Architects Looking at the Blueprint — https://videos.pexels.com/video-files/8471070/8471070-hd_1080_1920_25fps.mp4
+discuss  6615510   A Man and a Woman Discussing About Work — https://videos.pexels.com/video-files/6615510/6615510-uhd_1440_2560_25fps.mp4
+home     38413536  Luxury Modern Tropical Home Exterior View — https://videos.pexels.com/video-files/38413536/16311793_1440_2560_30fps.mp4
+pool     27066154  A large pool in front of a house — https://videos.pexels.com/video-files/27066154/12062275_1080_1920_60fps.mp4

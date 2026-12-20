@@ -1,0 +1,87 @@
+{
+ "name": "المركز الأفريقي 04 — مقاطع المكتب (فخم)",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "bpm": 100,
+ "beatsPerBar": 4,
+ "beatOffset": 0,
+ "palette": {
+  "bg": "#031D38",
+  "ink": "#FFFFFF",
+  "acc": "#D4A853",
+  "clay": "#B08636",
+  "hi": "#E9C77E",
+  "mut": "#A9BCD3",
+  "navy": "#052F57",
+  "deep": "#031D38",
+  "gold": "#D4A853",
+  "paper": "#F2EEE6"
+ },
+ "fonts": {
+  "display": "Readex Pro",
+  "body": "Readex Pro",
+  "num": "Archivo"
+ },
+ "images": {
+  "logo": "assets/logo.png"
+ },
+ "post": {
+  "grain": 0.03,
+  "vignette": 0.16
+ },
+ "voice": {
+  "name": "ElevenLabs Bader AlEnezy - Calm & Confident (v4, s50, sim75)",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "timing": {
+  "snap": "none",
+  "snapTarget": "scene",
+  "snapLines": "first",
+  "leadIn": 0.12,
+  "gap": 0.18,
+  "startPad": 0.12,
+  "tail": 1.8,
+  "keepOriginal": true
+ },
+ "stage": "scenes/stage.js",
+ "motionBlur": {
+  "samples": 8,
+  "shutter": 0.5,
+  "transitions": false
+ },
+ "scenes": [
+  {
+   "id": "film",
+   "file": "scenes/film.js",
+   "lines": [
+    "l1",
+    "l2",
+    "l3",
+    "l4",
+    "l5"
+   ]
+  },
+  {
+   "id": "outro",
+   "file": "scenes/outro.js",
+   "lines": [
+    "l6"
+   ],
+   "minDur": 7.5
+  }
+ ],
+ "extraFonts": [
+  {
+   "family": "Readex Pro",
+   "file": "assets/fonts/ReadexPro-VF.ttf",
+   "weight": "160 700"
+  },
+  {
+   "family": "Archivo",
+   "file": "assets/fonts/Archivo-VF.ttf",
+   "weight": "100 900"
+  }
+ ]
+}
