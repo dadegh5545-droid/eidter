@@ -1,0 +1,7 @@
+- «Hip-Hop 1» — Deff Syndicate — CC BY 3.0 — https://www.jamendo.com/track/164177  ← Hip-Hop_1_19043c01.mp3
+- «Lounge-dance - NG4C» — NG4C - Audio Production — CC BY-SA 3.0 — https://www.jamendo.com/track/769898  ← Lounge-dance_-_NG4C_443916f2.mp3
+- «New pop song (instrumental)» — Kate Orange — CC BY-SA 3.0 — https://www.jamendo.com/track/1114668  ← New_pop_song_instrumental_b28d47e4.mp3
+- «R&amp;B-lounge - NG4C» — NG4C - Audio Production — CC BY-SA 3.0 — https://www.jamendo.com/track/769897  ← R_amp_B-lounge_-_NG4C_03766d33.mp3
+- «Sand Stars Moon Sun - Rnb Pop Instrumental» — Eddy J — CC BY 3.0 — https://www.jamendo.com/track/1208886  ← Sand_Stars_Moon_Sun_-_Rnb_Pop_Instrumental_3cafa180.mp3
+- «Uplifting Corporate» — Soundrider/Dope — CC BY 3.0 — https://www.jamendo.com/track/1670597  ← Uplifting_Corporate_784e04b6.mp3
+- «deep house» — fabtdv — CC BY-SA 3.0 — https://www.jamendo.com/track/788398  ← deep_house_ceb91177.mp3
