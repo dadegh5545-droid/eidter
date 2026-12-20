@@ -1,0 +1,98 @@
+{
+ "name": "روديو درايف 02 — إعلان فخم (طلب مصطفى 2026-12-20 11:41)",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "bpm": 100,
+ "beatsPerBar": 4,
+ "beatOffset": 0,
+ "palette": {
+  "bg": "#06070A",
+  "ink": "#FFFFFF",
+  "acc": "#D9DEE5",
+  "clay": "#8E96A3",
+  "hi": "#F4F6F9",
+  "mut": "#A7AEB9",
+  "navy": "#0E1118",
+  "deep": "#06070A",
+  "gold": "#D9DEE5",
+  "paper": "#F2F4F7",
+  "blue": "#3B55F5"
+ },
+ "fonts": {
+  "display": "Readex Pro",
+  "body": "Readex Pro",
+  "num": "Archivo"
+ },
+ "images": {
+  "logo": "assets/logo.png"
+ },
+ "post": {
+  "grain": 0.03,
+  "vignette": 0.16
+ },
+ "voice": {
+  "name": "ElevenLabs Bader AlEnezy - Calm & Confident (v4, s50, sim75)",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "timing": {
+  "snap": "none",
+  "snapTarget": "scene",
+  "snapLines": "first",
+  "leadIn": 0.12,
+  "gap": 0.18,
+  "startPad": 0.12,
+  "tail": 1.6,
+  "keepOriginal": true
+ },
+ "stage": "scenes/stage.js",
+ "motionBlur": {
+  "samples": 8,
+  "shutter": 0.5,
+  "transitions": false
+ },
+ "scenes": [
+  {
+   "id": "film",
+   "file": "scenes/film.js",
+   "lines": [
+    "l1",
+    "l2",
+    "l3",
+    "l4",
+    "l5"
+   ]
+  },
+  {
+   "id": "outro",
+   "file": "scenes/outro.js",
+   "lines": [
+    "l6"
+   ],
+   "minDur": 6.5
+  }
+ ],
+ "extraFonts": [
+  {
+   "family": "Readex Pro",
+   "file": "assets/fonts/ReadexPro-VF.ttf",
+   "weight": "160 700"
+  },
+  {
+   "family": "Archivo",
+   "file": "assets/fonts/Archivo-VF.ttf",
+   "weight": "100 900"
+  },
+  {
+   "family": "Reem Kufi",
+   "file": "assets/fonts/ReemKufi-VF.ttf",
+   "weight": "400 700"
+  },
+  {
+   "family": "Cinzel",
+   "file": "assets/fonts/Cinzel.ttf",
+   "weight": "400 900"
+  }
+ ]
+}

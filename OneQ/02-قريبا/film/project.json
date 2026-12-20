@@ -1,0 +1,106 @@
+{
+ "name": "OneQ 02 — «قريبًا» (طلب مصطفى 2026-12-20 12:52، «سويه على كيفك بس لازم يطلع ممتاز»)",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "bpm": 100,
+ "beatsPerBar": 4,
+ "beatOffset": 0,
+ "palette": {
+  "bg": "#2A000D",
+  "ink": "#F6EEE8",
+  "acc": "#C8853A",
+  "clay": "#8A5A4A",
+  "hi": "#FFFFFF",
+  "mut": "#C9B7AE",
+  "navy": "#3E0018",
+  "deep": "#22000B",
+  "gold": "#C8853A",
+  "paper": "#F6EEE8",
+  "blue": "#5A0020"
+ },
+ "fonts": {
+  "display": "El Messiri",
+  "body": "El Messiri",
+  "num": "PlayfairR"
+ },
+ "images": {
+  "mono": "assets/monogram-maroon.png",
+  "word": "assets/wordmark-cream.png",
+  "onb": "assets/screens/onb_clean.png",
+  "home": "assets/screens/home_clean2.png"
+ },
+ "post": {
+  "grain": 0.025,
+  "vignette": 0.18
+ },
+ "voice": {
+  "name": "ElevenLabs Bader AlEnezy - Calm & Confident (v4, s50, sim75)",
+  "rate": "+0%",
+  "pitch": "+0Hz"
+ },
+ "timing": {
+  "snap": "none",
+  "snapTarget": "scene",
+  "snapLines": "first",
+  "leadIn": 0.12,
+  "gap": 0.18,
+  "startPad": 0.12,
+  "tail": 2.4,
+  "keepOriginal": true
+ },
+ "stage": "scenes/stage.js",
+ "motionBlur": {
+  "samples": 8,
+  "shutter": 0.5,
+  "transitions": false
+ },
+ "scenes": [
+  {
+   "id": "film",
+   "file": "scenes/film.js",
+   "lines": [
+    "l1",
+    "l2",
+    "l3",
+    "l4"
+   ]
+  },
+  {
+   "id": "outro",
+   "file": "scenes/outro.js",
+   "lines": [
+    "l5"
+   ],
+   "minDur": 4.6
+  }
+ ],
+ "extraFonts": [
+  {
+   "family": "El Messiri",
+   "file": "assets/fonts/ElMessiri-VF.ttf",
+   "weight": "400 700"
+  },
+  {
+   "family": "Playfair",
+   "file": "assets/fonts/PlayfairItalic-VF.ttf",
+   "weight": "400 900",
+   "style": "italic"
+  },
+  {
+   "family": "PlayfairR",
+   "file": "assets/fonts/Playfair-VF.ttf",
+   "weight": "400 900"
+  },
+  {
+   "family": "Changa",
+   "file": "assets/fonts/Changa-VF.ttf",
+   "weight": "200 800"
+  },
+  {
+   "family": "Alexandria",
+   "file": "assets/fonts/Alexandria-VF.ttf",
+   "weight": "100 900"
+  }
+ ]
+}

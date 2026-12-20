@@ -1,8 +1,8 @@
-/* المركز الأفريقي للاستشارات الهندسية 03 — إعلان يجيب زبائن (2026-12-19، طلب مصطفى بجروب فوتين)
-   مبني على محرّك فيلم عمّون (لقطات Pexels ملء الشاشة + كابشن مرسوم + انتقال بين المراحل)، بهوية المركز:
-   كحلي #052F57 + ذهبي #D4A853، الخط Readex Pro (عربي) وArchivo (أرقام/إنجليزي).
-   الكابشن «خط القياس» (اختاره مصطفى: الشكل 2): الكلام أبيض يمين، وتحته خط قياس هندسي ذهبي بعلامتين وسهمين،
-   واسم الخدمة (تصميم/إشراف/استشارات) بفتحة في نصه. الانتقال «فرجار» (الجديد هالمرة). */
+/* روديو درايف 01 — إعلان الحماية (2026-12-20، طلب مصطفى بجروب فوتين: «سوي فيديو أحسن من فيديوهاتهم، بنفس الصوتية ونفس الكابشن»)
+   نفس محرّك إعلان المركز الأفريقي (لقطات ملء الشاشة + كابشن مرسوم + انتقال بين المراحل)، بهوية روديو:
+   أسود + كروم فضي (شعار RD) + أزرق بطاقتهم الكهربائي، الخط Readex Pro (عربي) وArchivo (أرقام/إنجليزي).
+   الكابشن «خط القياس» نفسه (الكلام أبيض يمين، وتحته خط بعلامتين وسهمين، واسم الخدمة بفتحة في نصه) — بلون الكروم.
+   الانتقال «مسحة الفيلم» (الجديد هالمرة): حافة مسّاحة مايلة تمسح الشاشة من اليمين، ووراها اللقطة الجاية بلمعة فيلم مبلول. */
 
 const R = window.R = (() => {
   const W = 1080, H = 1920;
@@ -15,7 +15,7 @@ const R = window.R = (() => {
   const sio = k => -(Math.cos(Math.PI * clamp(k)) - 1) / 2;
   const cio = k => { k = clamp(k); return k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2; };
   const lerp = (x, y, k) => x + (y - x) * k;
-  const C = { deep: '#031D38', navy: '#052F57', royal: '#0A3F73', gold: '#D4A853', goldL: '#E9C77E', goldD: '#B08636', paper: '#F2EEE6', ink: '#061B33' };
+  const C = { deep: '#06070A', navy: '#0D1016', royal: '#3B55F5', blue: '#3B55F5', blueL: '#A9B6FF', gold: '#D9DEE5', goldL: '#F3F5F8', goldD: '#8E96A3', paper: '#F2F4F7', ink: '#06070A' };
   const AR = 'Readex Pro', KU = 'Readex Pro', EN = 'Archivo', NUM = 'Archivo';
 
   function txt(X, str, x, y, o = {}) {
@@ -80,37 +80,44 @@ const R = window.R = (() => {
     else { X.fillStyle = C.deep; X.fillRect(0, 0, W, H); }
     if (sh.dim) { X.fillStyle = a(C.deep, sh.dim); X.fillRect(0, 0, W, H); }
   }
-  /* تعتيم أعلى (للشعار) وأسفل (للكابشن) بكحلي المركز */
+  /* تعتيم أعلى (للشعار) وأسفل (للكابشن) بأسود روديو */
   function scrim(X) {
     let g = X.createLinearGradient(0, 0, 0, 420); g.addColorStop(0, a(C.deep, .55)); g.addColorStop(1, a(C.deep, 0));
     X.fillStyle = g; X.fillRect(0, 0, W, 420);
-    g = X.createLinearGradient(0, 900, 0, H); g.addColorStop(0, a(C.deep, 0)); g.addColorStop(.38, a(C.deep, .45)); g.addColorStop(.75, a(C.deep, .78)); g.addColorStop(1, a(C.deep, .88));
-    X.fillStyle = g; X.fillRect(0, 900, W, H - 900);
+    g = X.createLinearGradient(0, 860, 0, H); g.addColorStop(0, a(C.deep, 0)); g.addColorStop(.3, a(C.deep, .5)); g.addColorStop(.6, a(C.deep, .8)); g.addColorStop(1, a(C.deep, .9));
+    X.fillStyle = g; X.fillRect(0, 860, W, H - 860);
   }
 
-  /* ── الانتقال بين المراحل: «فرجار» — ذراع ذهبية تلف حول مركز الشاشة مثل الفرجار، واللي تمسحه يكشف اللقطة الجاية،
-     ويبقى أثر قوس ذهبي رفيع (خط القلم) يختفي بآخر الحركة ── k: 0..1 */
-  function trCompass(X, k, cur, nxt) {
-    const cx = W / 2, cy = H * .46, RR = 1250, a0 = -Math.PI / 2, e = cio(k), th = e * Math.PI * 2;
+  /* ── الانتقال بين المراحل: «مسحة الفيلم» — حافة مسّاحة مايلة تعبر الشاشة من اليمين لليسار؛ اللي وراها اللقطة الجاية
+     وفوقها لمعة فيلم مبلول تخف، وقدّامها ظل خفيف كأن المسّاحة ضاغطة، والحافة نفسها خط كروم بوهج أزرق ── k: 0..1 */
+  function trFilm(X, k, cur, nxt) {
+    const e = cio(k), sl = .2, ov = 220, span = W + H * sl + ov * 2;
+    const ex = W + H * sl / 2 + ov - e * span;                 // مكان الحافة بنص الارتفاع
+    const xT = ex - H * sl / 2, xB = ex + H * sl / 2;          // فوق قدّام شوي (المسّاحة مايلة)
+    let nx = H, ny = -(xB - xT); const nl = Math.hypot(nx, ny); nx /= nl; ny /= nl;   // العمود على الحافة باتجاه اللي انكشف
+    const mx = ex, my = H / 2;
     cur();
-    X.fillStyle = a(C.deep, .28 * Math.sin(Math.PI * k)); X.fillRect(0, 0, W, H);
-    if (th > .002) { X.save(); X.beginPath(); X.moveTo(cx, cy); X.arc(cx, cy, RR, a0, a0 + th); X.closePath(); X.clip(); nxt(); X.restore(); }
+    let g = X.createLinearGradient(mx, my, mx - nx * 120, my - ny * 120);              // ظل قدّام الحافة
+    g.addColorStop(0, 'rgba(0,0,0,.38)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+    X.fillStyle = g; X.fillRect(0, 0, W, H);
+    X.save(); X.beginPath(); X.moveTo(xT, 0); X.lineTo(W + 60, 0); X.lineTo(W + 60, H); X.lineTo(xB, H); X.closePath(); X.clip();
+    nxt();
+    const wet = 1 - sio(prog(k, .55, 1));                                                // لمعة الفيلم المبلول ورا الحافة
+    g = X.createLinearGradient(mx, my, mx + nx * 420, my + ny * 420);
+    g.addColorStop(0, `rgba(235,240,255,${.34 * wet})`); g.addColorStop(.18, `rgba(200,212,255,${.14 * wet})`); g.addColorStop(1, 'rgba(200,212,255,0)');
+    X.fillStyle = g; X.fillRect(0, 0, W, H);
+    X.restore();
     if (k >= 1) return;
-    const fade = 1 - sio(prog(k, .82, 1)), ang = a0 + th;
-    X.save(); X.globalAlpha = fade;
-    const g = X.createLinearGradient(cx, cy, cx + Math.cos(ang) * RR, cy + Math.sin(ang) * RR);   // الذراع: ذهبي يخف للأطراف
-    g.addColorStop(0, a(C.goldL, .95)); g.addColorStop(.55, a(C.gold, .7)); g.addColorStop(1, a(C.gold, 0));
-    X.shadowColor = a(C.gold, .6); X.shadowBlur = 18; X.strokeStyle = g; X.lineWidth = 4;
-    X.beginPath(); X.moveTo(cx, cy); X.lineTo(cx + Math.cos(ang) * RR, cy + Math.sin(ang) * RR); X.stroke();
-    X.shadowBlur = 0; X.strokeStyle = a(C.goldL, .85); X.lineWidth = 2.5;               // خط القلم: قوس على نص قطر 300
-    X.beginPath(); X.arc(cx, cy, 300, a0, ang); X.stroke();
-    X.fillStyle = C.goldL; X.beginPath(); X.arc(cx + Math.cos(ang) * 300, cy + Math.sin(ang) * 300, 6, 0, 7); X.fill();
-    X.strokeStyle = C.gold; X.lineWidth = 3; X.beginPath(); X.arc(cx, cy, 13, 0, 7); X.stroke();   // محور الفرجار
-    X.fillStyle = C.goldL; X.beginPath(); X.arc(cx, cy, 4.5, 0, 7); X.fill();
+    const fade = 1 - sio(prog(k, .86, 1));
+    X.save(); X.globalAlpha = fade; X.lineCap = 'round';
+    X.shadowColor = a(C.blue, .9); X.shadowBlur = 34;
+    X.strokeStyle = 'rgba(190,205,255,.30)'; X.lineWidth = 30; X.beginPath(); X.moveTo(xT, -40); X.lineTo(xB, H + 40); X.stroke();
+    X.shadowBlur = 12; X.shadowColor = 'rgba(255,255,255,.9)';
+    X.strokeStyle = 'rgba(255,255,255,.95)'; X.lineWidth = 4; X.beginPath(); X.moveTo(xT, -40); X.lineTo(xB, H + 40); X.stroke();
     X.restore();
   }
   const tdur = () => .74;
-  function trans(X, k, cur, nxt) { if (k <= 0) return cur(); if (k >= 1) return nxt(); trCompass(X, k, cur, nxt); }
+  function trans(X, k, cur, nxt) { if (k <= 0) return cur(); if (k >= 1) return nxt(); trFilm(X, k, cur, nxt); }
 
   /* تتابع لقطات ملء الشاشة: [{t, vid, f0, f1, turn}] — turn=true: بداية مرحلة جديدة (انتقال) وغيرها قطع نظيف على الكلمة */
   const TURN = .75;                                       // أقصى مدة انتقال (تمديد تشغيل اللقطة)
@@ -145,11 +152,10 @@ const R = window.R = (() => {
     }
     WRAP.set(key, L); return L;
   }
-  function badge(X, cx, cy, r) {                                // الشعار (خلفيته كحلية) داخل شارة كحلية بإطار ذهبي
-    X.save(); X.shadowColor = 'rgba(0,0,0,.45)'; X.shadowBlur = 20; X.shadowOffsetY = 6;
-    X.beginPath(); X.arc(cx, cy, r, 0, 7); X.fillStyle = C.navy; X.fill(); X.restore();
-    X.save(); X.beginPath(); X.arc(cx, cy, r - 4, 0, 7); X.clip(); X.drawImage(R.logo, cx - r * 1.06, cy - r * 1.06, r * 2.12, r * 2.12); X.restore();
-    X.save(); X.beginPath(); X.arc(cx, cy, r, 0, 7); X.lineWidth = Math.max(3, r * .055); X.strokeStyle = C.gold; X.stroke(); X.restore();
+  function badge(X, cx, cy, r) {                                // شعار RD (خلفيته سودا وحلقاته فضية) بشارة سودا بظل
+    X.save(); X.shadowColor = 'rgba(0,0,0,.5)'; X.shadowBlur = 22; X.shadowOffsetY = 6;
+    X.beginPath(); X.arc(cx, cy, r, 0, 7); X.fillStyle = '#000'; X.fill(); X.restore();
+    X.save(); X.beginPath(); X.arc(cx, cy, r, 0, 7); X.clip(); X.drawImage(R.logo, cx - r * 1.03, cy - r * 1.03, r * 2.06, r * 2.06); X.restore();
   }
   return { badge, W, H, C, AR, KU, EN, NUM, a, clamp, prog, eo, qo, sio, cio, lerp, txt, measure, cover, footInit, prefetch, foot, fseq, fdraw, vframe, scrim, wrap, trans, tdur, TURN };
 })();
@@ -158,12 +164,13 @@ MOTION.prefetch = (t, keep) => R.prefetch(t, keep);
 /* ── الكابشن «خط القياس» — المقاطع من النص المعتمد بالحرف (أرقام كلمات script.json)، والتوقيت من الصوت؛ أول مقطع ظاهر من أول فريم.
    tag: الكلمة الأولى (اسم الخدمة) تنكتب على خط القياس بدل ما تنكتب بالكلام. */
 const CAPS = [
-  { line: 'l1', a: 0, b: 6, first: true },
-  { line: 'l2', a: 0, b: 5 }, { line: 'l2', a: 6, b: 9 },
-  { line: 'l3', a: 0, b: 5, brk: 2 }, { line: 'l3', a: 6, b: 11, brk: 3 },
-  { line: 'l4', a: 0, b: 6, tag: true, brk: 2 }, { line: 'l5', a: 0, b: 6, tag: true }, { line: 'l6', a: 0, b: 6, tag: true, brk: 3 },
-  { line: 'l7', a: 0, b: 4 },
-];
+  { line: 'l1', a: 0, b: 6, first: true, brk: 3 },
+  { line: 'l2', a: 0, b: 2 }, { line: 'l2', a: 3, b: 6, brk: 2 },
+  { line: 'l3', a: 0, b: 7, tag: 1, brk: 2 },
+  { line: 'l4', a: 0, b: 7, tag: 2, brk: 3 },
+  { line: 'l5', a: 0, b: 5, tag: 2 },
+  { line: 'l6', a: 0, b: 3, brk: 2 },
+]
 const LK = { family: 'Readex Pro', weight: 700, size: 70, small: 60, maxW: 860, lh: 102, y0: 1350, xr: 1000 };
 const clean = s => s.replace(/[.،,:]+$/u, '');   // بلا نقطة/فاصلة/نقطتين بآخر المقطع (؟ تبقى)
 
@@ -184,7 +191,7 @@ function dimLine(X, xl, xr, y, kd, lab, kl, al) {   // خط قياس: علامت
     ar(L0 + 1, 1); ar(R0 - 1, -1);
   }
   X.restore();
-  if (lab && kl > 0) R.txt(X, lab, mx, y + 13 + (1 - kl) * 10, { family: 'Readex Pro', weight: 700, size: 38, color: R.C.goldL, alpha: kl * al, shadow: { blur: 14, y: 2, color: 'rgba(0,0,0,.55)' } });
+  if (lab && kl > 0) R.txt(X, lab, mx, y + 13 + (1 - kl) * 10, { family: 'Readex Pro', weight: 700, size: 38, color: R.C.blueL, alpha: kl * al, shadow: { blur: 14, y: 2, color: 'rgba(0,0,0,.55)' } });
 }
 
 function capDraw(X, t) {
@@ -220,13 +227,13 @@ MOTION.stage({
     const L = LK;
     R.CAPS = CAPS.map(c => {
       const ws = words[c.line].slice(c.a, c.b + 1);
-      const lab = c.tag ? clean(ws[0]) : null, text = clean((c.tag ? ws.slice(1) : ws).join(' '));
+      const tn = c.tag ? +c.tag : 0, lab = tn ? clean(ws.slice(0, tn).join(' ')) : null, text = clean(ws.slice(tn).join(' '));
       const mw = c.maxW || L.maxW;
       let size = L.size, o = { family: L.family, weight: L.weight, size }, lines = R.wrap(X, text, mw, o);
       if (lines.length > 2) { size = L.small; o = { ...o, size }; lines = R.wrap(X, text, mw, o); }
-      if (c.brk) { const tw = text.split(' '); lines = [tw.slice(0, c.brk).join(' '), tw.slice(c.brk).join(' ')]; }   // كسر السطر يدوي (عند معنى الجملة)
+      if (c.brk) { const tw = text.split(' '); lines = [clean(tw.slice(0, c.brk).join(' ')), tw.slice(c.brk).join(' ')]; }   // كسر السطر يدوي (عند معنى الجملة)
       const w = Math.max(...lines.map(ln => R.measure(X, ln, o)));
-      return { ...c, text, lab, lines, size, w, s: ctx.wordTime(c.line, c.a).s, ts: c.tag ? ctx.wordTime(c.line, c.a + 1).s : null };
+      return { ...c, text, lab, lines, size, w, s: ctx.wordTime(c.line, c.a).s, ts: c.tag ? ctx.wordTime(c.line, c.a + (+c.tag)).s : null };
     });
     R.CAPS.forEach((c, i) => { c.next = R.CAPS[i + 1]?.s; });
     this.outroS = R.outroS = ctx.timeline.scenes.find(s => s.id === 'outro').start;
