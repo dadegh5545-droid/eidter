@@ -1,0 +1,116 @@
+{
+ "rear": {
+  "fps": 30,
+  "n": 43,
+  "src": "DgFwcRkR45E",
+  "in": 14.55
+ },
+ "sun": {
+  "fps": 30,
+  "n": 30,
+  "src": "Dfkeu8IR8A2",
+  "in": 15.55
+ },
+ "door": {
+  "fps": 30,
+  "n": 67,
+  "src": "DgFwcRkR45E",
+  "in": 9.95
+ },
+ "night": {
+  "fps": 30,
+  "n": 41,
+  "src": "Dg0Mf2BRKS5",
+  "in": 1.15
+ },
+ "minifilm": {
+  "fps": 30,
+  "n": 29,
+  "src": "De4m5eTRba0",
+  "in": 3.72
+ },
+ "clear": {
+  "fps": 30,
+  "n": 26,
+  "src": "De4m5eTRba0",
+  "in": 4.72
+ },
+ "gloss": {
+  "fps": 30,
+  "n": 19,
+  "src": "Dfkeu8IR8A2",
+  "in": 17.35
+ },
+ "matte": {
+  "fps": 30,
+  "n": 46,
+  "src": "Dg0Mf2BRKS5",
+  "in": 35.95
+ },
+ "red": {
+  "fps": 30,
+  "n": 35,
+  "src": "De7J1jPxMsA",
+  "in": 0.15
+ },
+ "wrap": {
+  "fps": 30,
+  "n": 41,
+  "src": "De7J1jPxMsA",
+  "in": 15.1
+ },
+ "sheet": {
+  "fps": 30,
+  "n": 29,
+  "src": "DfVfWb8If8_",
+  "in": 4.72
+ },
+ "black": {
+  "fps": 30,
+  "n": 39,
+  "src": "De7J1jPxMsA",
+  "in": 19.6
+ },
+ "tint": {
+  "fps": 30,
+  "n": 35,
+  "src": "De4m5eTRba0",
+  "in": 2.62
+ },
+ "foam": {
+  "fps": 30,
+  "n": 24,
+  "src": "Dfkeu8IR8A2",
+  "in": 4.05
+ },
+ "polish": {
+  "fps": 30,
+  "n": 37,
+  "src": "Dfkeu8IR8A2",
+  "in": 9.25
+ },
+ "minilogo": {
+  "fps": 30,
+  "n": 44,
+  "src": "De4m5eTRba0",
+  "in": 14.02
+ },
+ "gtsfront": {
+  "fps": 30,
+  "n": 33,
+  "src": "DgFwcRkR45E",
+  "in": 13.75
+ },
+ "green": {
+  "fps": 30,
+  "n": 37,
+  "src": "Dg0Mf2BRKS5",
+  "in": 4.85
+ },
+ "outro": {
+  "fps": 30,
+  "n": 213,
+  "src": "Dg0Mf2BRKS5",
+  "in": 4.85
+ }
+}
