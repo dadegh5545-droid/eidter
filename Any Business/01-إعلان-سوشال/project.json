@@ -1,0 +1,128 @@
+{
+ "name": "Any Business — إعلان سوشال 9:16 (2026-11-13)",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "bpm": 120,
+ "beatsPerBar": 4,
+ "beatOffset": 0,
+ "palette": {
+  "bg": "#0A1F26",
+  "ink": "#FFFFFF",
+  "acc": "#6FDCC9",
+  "clay": "#0B6B61",
+  "hi": "#E5577E",
+  "mut": "#8FA9AE",
+  "onAcc": "#0A1F26",
+  "card": "#10303A",
+  "maroon": "#471F34",
+  "teal": "#14625E",
+  "gold": "#F0C050"
+ },
+ "fonts": {
+  "display": "Readex Pro",
+  "body": "IBM Plex Sans Arabic",
+  "num": "Inter"
+ },
+ "images": {
+  "home": "web/home_full.png",
+  "signup": "web/signup_full.png",
+  "logo": "assets/logo_ab.png",
+  "tile": "assets/logo_tile.png"
+ },
+ "post": {
+  "grain": 0.02,
+  "vignette": 0.2
+ },
+ "voice": {
+  "name": "fr-FR-RemyMultilingualNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ "timing": {
+  "snap": "half",
+  "snapTarget": "line",
+  "snapLines": "all",
+  "leadIn": 0.25,
+  "gap": 0.15,
+  "startPad": 0.2,
+  "tail": 0.62
+ },
+ "music": {
+  "key": "D",
+  "scale": "minor",
+  "progression": [
+   0,
+   5,
+   3,
+   4
+  ],
+  "level": -8,
+  "duck": -6,
+  "top": {
+   "hat": 17,
+   "pluck": 4
+  }
+ },
+ "sections": [
+  {
+   "name": "intro",
+   "at": 0
+  },
+  {
+   "name": "build",
+   "at": "line:l2"
+  },
+  {
+   "name": "drop",
+   "at": "line:l3"
+  },
+  {
+   "name": "break",
+   "at": "line:l5"
+  },
+  {
+   "name": "outro",
+   "at": "line:l6"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "file": "scenes/hook.js",
+   "lines": [
+    "l1",
+    "l2"
+   ]
+  },
+  {
+   "id": "phone",
+   "file": "scenes/phone.js",
+   "lines": [
+    "l3",
+    "l4",
+    "l5",
+    "l6"
+   ]
+  }
+ ],
+ "motionBlur": {
+  "samples": 6,
+  "shutter": 0.5,
+  "transitions": true,
+  "ranges": [
+   [
+    0.0,
+    0.62
+   ],
+   [
+    15.8,
+    16.5
+   ],
+   [
+    18.05,
+    18.5
+   ]
+  ]
+ }
+}

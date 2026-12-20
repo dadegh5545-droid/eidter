@@ -1,0 +1,164 @@
+[
+ {
+  "type": "tick",
+  "at": 0.02,
+  "gain": 0.35
+ },
+ {
+  "type": "tick",
+  "at": 0.07,
+  "gain": 0.35
+ },
+ {
+  "type": "tick",
+  "at": 0.16,
+  "gain": 0.35
+ },
+ {
+  "type": "impact",
+  "at": 0.58,
+  "gain": 0.3
+ },
+ {
+  "type": "pop",
+  "at": "word:l1:3",
+  "gain": 0.3
+ },
+ {
+  "type": "whoosh",
+  "at": "word:l2:0-0.05",
+  "gain": 0.4
+ },
+ {
+  "type": "slide",
+  "at": "word:l2:0+0.08",
+  "gain": 0.35
+ },
+ {
+  "type": "typing",
+  "at": "word:l2:2-0.05",
+  "dur": 0.45,
+  "gain": 0.3
+ },
+ {
+  "type": "pop",
+  "at": "word:l2:2+0.45",
+  "gain": 0.35
+ },
+ {
+  "type": "tick",
+  "at": "word:l2:2+0.72",
+  "gain": 0.3
+ },
+ {
+  "type": "riser",
+  "at": "word:l2:3",
+  "gain": 0.22
+ },
+ {
+  "type": "swoosh-pass",
+  "at": "word:l2:3+0.25",
+  "gain": 0.35
+ },
+ {
+  "type": "shimmer",
+  "at": "word:l2:5+0.1",
+  "gain": 0.22
+ },
+ {
+  "type": "whoosh",
+  "at": "scene:phone",
+  "gain": 0.5
+ },
+ {
+  "type": "pop",
+  "at": "word:l3:4-0.1",
+  "gain": 0.3
+ },
+ {
+  "type": "tick",
+  "at": "line:l4",
+  "gain": 0.5
+ },
+ {
+  "type": "pop",
+  "at": "line:l4+0.06",
+  "gain": 0.28
+ },
+ {
+  "type": "pop",
+  "at": "word:l4:2",
+  "gain": 0.3
+ },
+ {
+  "type": "pop",
+  "at": "word:l4:4",
+  "gain": 0.3
+ },
+ {
+  "type": "shimmer",
+  "at": "word:l4:4+0.05",
+  "gain": 0.15
+ },
+ {
+  "type": "tick",
+  "at": "line:l5",
+  "gain": 0.5
+ },
+ {
+  "type": "pop",
+  "at": "line:l5+0.06",
+  "gain": 0.28
+ },
+ {
+  "type": "pop",
+  "at": "word:l5:1",
+  "gain": 0.28
+ },
+ {
+  "type": "swoosh-pass",
+  "at": "word:l5:3+0.2",
+  "gain": 0.3
+ },
+ {
+  "type": "impact",
+  "at": "word:l5:6",
+  "gain": 0.3
+ },
+ {
+  "type": "whoosh",
+  "at": "line:l6-0.12",
+  "gain": 0.55
+ },
+ {
+  "type": "tick",
+  "at": "word:l6:2+0.36",
+  "gain": 0.5
+ },
+ {
+  "type": "riser",
+  "at": "word:l6:3+0.05",
+  "gain": 0.25
+ },
+ {
+  "type": "impact",
+  "at": "word:l6:3+0.4",
+  "gain": 0.42
+ },
+ {
+  "type": "shimmer",
+  "at": "word:l6:5+0.1",
+  "gain": 0.22
+ },
+ {
+  "type": "typing",
+  "at": "word:l6:5+0.6",
+  "dur": 0.45,
+  "gain": 0.25
+ },
+ {
+  "type": "pop",
+  "at": "word:l6:5+0.92",
+  "gain": 0.3
+ }
+]

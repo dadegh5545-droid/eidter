@@ -1,0 +1,148 @@
+{
+ "lang": "ar",
+ "body": {
+  "bg": "rgba(0, 0, 0, 0)",
+  "font": "\"Times New Roman\""
+ },
+ "h1": [
+  {
+   "t": "AB\nAny Business",
+   "bg": "rgba(0, 0, 0, 0)",
+   "bgi": "none",
+   "c": "rgb(0, 0, 0)",
+   "f": "\"Times New Roman\""
+  },
+  {
+   "t": "AB",
+   "bg": "rgba(0, 0, 0, 0)",
+   "bgi": "none",
+   "c": "rgb(11, 107, 97)",
+   "f": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+  },
+  {
+   "t": "اكتشف الأعمال في قطر",
+   "bg": "rgba(0, 0, 0, 0)",
+   "bgi": "none",
+   "c": "rgb(255, 255, 255)",
+   "f": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+  },
+  {
+   "t": "موستي",
+   "bg": "rgba(0, 0, 0, 0)",
+   "bgi": "none",
+   "c": "rgb(15, 37, 48)",
+   "f": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+  },
+  {
+   "t": "Moustapha",
+   "bg": "rgba(0, 0, 0, 0)",
+   "bgi": "none",
+   "c": "rgb(15, 37, 48)",
+   "f": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+  },
+  {
+   "t": "AB",
+   "bg": "rgba(0, 0, 0, 0)",
+   "bgi": "none",
+   "c": "rgb(11, 107, 97)",
+   "f": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+  },
+  {
+   "t": "أضف نشاطك التجاري إلى Any Business",
+   "bg": "rgba(0, 0, 0, 0)",
+   "bgi": "none",
+   "c": "rgb(255, 255, 255)",
+   "f": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+  }
+ ],
+ "buttons": [
+  {
+   "t": "English",
+   "bg": "rgba(0, 0, 0, 0)",
+   "bgi": "none",
+   "c": "rgb(0, 0, 0)",
+   "f": "Arial"
+  },
+  {
+   "t": "تسجيل الدخول",
+   "bg": "rgba(0, 0, 0, 0)",
+   "bgi": "none",
+   "c": "rgb(0, 0, 0)",
+   "f": "Arial"
+  },
+  {
+   "t": "\nأنشئ شركتك",
+   "bg": "rgb(255, 255, 255)",
+   "bgi": "none",
+   "c": "rgb(0, 0, 0)",
+   "f": "Arial"
+  },
+  {
+   "t": "\n2\nشركة مسجّلة",
+   "bg": "rgba(255, 255, 255, 0.06)",
+   "bgi": "none",
+   "c": "rgb(0, 0, 0)",
+   "f": "Arial"
+  },
+  {
+   "t": "\n0\nتقبل الطلب أونلاين",
+   "bg": "rgba(255, 255, 255, 0.06)",
+   "bgi": "none",
+   "c": "rgb(0, 0, 0)",
+   "f": "Arial"
+  },
+  {
+   "t": "\n0\nلديها عروض",
+   "bg": "rgba(255, 255, 255, 0.06)",
+   "bgi": "none",
+   "c": "rgb(0, 0, 0)",
+   "f": "Arial"
+  },
+  {
+   "t": "\n0\nتوظّف الآن",
+   "bg": "rgba(255, 255, 255, 0.06)",
+   "bgi": "none",
+   "c": "rgb(0, 0, 0)",
+   "f": "Arial"
+  },
+  {
+   "t": "",
+   "bg": "rgba(0, 0, 0, 0)",
+   "bgi": "none",
+   "c": "rgb(0, 0, 0)",
+   "f": "Arial"
+  },
+  {
+   "t": "\nالكل\n2",
+   "bg": "rgb(11, 107, 97)",
+   "bgi": "none",
+   "c": "rgb(0, 0, 0)",
+   "f": "Arial"
+  },
+  {
+   "t": "\nأخرى\n2",
+   "bg": "rgb(255, 255, 255)",
+   "bgi": "none",
+   "c": "rgb(0, 0, 0)",
+   "f": "Arial"
+  },
+  {
+   "t": "\nاطلب أونلاين",
+   "bg": "rgb(255, 255, 255)",
+   "bgi": "none",
+   "c": "rgb(0, 0, 0)",
+   "f": "Arial"
+  },
+  {
+   "t": "\nتوظيف",
+   "bg": "rgb(255, 255, 255)",
+   "bgi": "none",
+   "c": "rgb(0, 0, 0)",
+   "f": "Arial"
+  }
+ ],
+ "header": [],
+ "icon": [
+  "https://main.d2j0gcz4dl8str.amplifyapp.com/app/favicon.ico"
+ ]
+}
