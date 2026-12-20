@@ -1,0 +1,3 @@
+- «Upbeat Corporate» — Soundrider/Dope — CC BY 3.0 — https://www.jamendo.com/track/1670486  ← Upbeat_Corporate_3b4580e1.mp3
+- «Future Inspiration» — Soundrider/Dope — CC BY 3.0 — https://www.jamendo.com/track/1671033  ← Future_Inspiration_d5049ac3.mp3
+- «Chilled Electronic - 1 minute» — Thomas Attwood — CC BY-SA 3.0 — https://www.jamendo.com/track/1161594  ← Chilled_Electronic_-_1_minute_64bc616f.mp3

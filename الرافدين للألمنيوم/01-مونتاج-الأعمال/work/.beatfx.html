@@ -1,0 +1,26 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@900&display=swap" rel="stylesheet">
+<style>html,body{margin:0;background:#000}</style></head><body><canvas id="cv" width="1080" height="1920"></canvas>
+<script src="file:///C:/Users/DELL/.claude/plugins/cache/majed-plugins/majed-video/6.3.0/video-ad-editor/scripts/beat-fx.js"></script>
+<script>
+const C=document.getElementById('cv'), X=C.getContext('2d');
+const IM=[0,1,2,3].map(()=>new Image());
+async function load(im,src){ im.src=src; try{ await im.decode(); }catch(e){} return im; }
+window.frame=async(t,cur,hist,evs,q)=>{
+  await load(IM[0],cur); X.globalCompositeOperation='source-over'; X.globalAlpha=1; X.drawImage(IM[0],0,0,C.width,C.height);
+  BFX.history=null;
+  if(hist&&hist.length){ const hs=[]; for(let j=0;j<hist.length;j++) hs.push(await load(IM[j+1],hist[j])); BFX.history=hs; }
+  BFX.apply(X,t,evs);
+  return C.toDataURL('image/jpeg',q);
+};
+window.sheet=async(items,cols,cw)=>{   /* ورقة فحص: صور + تسميتين (السطر الأول المؤثر، الثاني الفريم) مقصوصة بعرض الخانة */
+  const LH=46, ch=Math.round(cw*C.height/C.width), rows=Math.ceil(items.length/cols), S=document.createElement('canvas');
+  S.width=cols*cw; S.height=rows*(ch+LH); const x=S.getContext('2d'); x.fillStyle='#fff'; x.fillRect(0,0,S.width,S.height);
+  for(let i=0;i<items.length;i++){ const it=items[i], im=await load(new Image(),it.src), cx=(i%cols)*cw, cy=Math.floor(i/cols)*(ch+LH);
+    x.drawImage(im,cx,cy+LH,cw,ch);
+    x.save(); x.beginPath(); x.rect(cx+2,cy,cw-4,LH); x.clip(); x.fillStyle=it.hit?'#c00':'#000';
+    x.font='bold 15px sans-serif'; x.fillText(it.l1,cx+4,cy+18); x.font='13px sans-serif'; x.fillText(it.l2,cx+4,cy+38); x.restore();
+    x.strokeStyle='#fff'; x.lineWidth=2; x.strokeRect(cx,cy+LH,cw,ch); }
+  return S.toDataURL('image/jpeg',0.86);
+};
+</script></body></html>
