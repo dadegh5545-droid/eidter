@@ -1,0 +1,71 @@
+<!doctype html>
+<html dir="rtl"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Brand;src:url("../fonts/Tajawal-Bold.ttf");font-weight:700}
+@font-face{font-family:Brand;src:url("../fonts/Tajawal-Black.ttf");font-weight:900}
+:root{--acc:#6FDCC9;--ink:#1B1B22;--mut:#6C718A;--card:#FFFFFF}
+html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden;font-family:Brand;font-weight:700}
+.l{position:absolute;inset:0;display:none}
+.card{position:absolute;background:var(--card);border-radius:44px;box-shadow:0 24px 60px rgba(0,0,0,.28)}
+#badge .card{top:250px;left:50%;height:150px;display:flex;align-items:center;gap:28px;padding:0 54px 0 22px;border-radius:80px}
+#badge .num{width:112px;height:112px;border-radius:50%;background:var(--acc);color:#FFFFFF;font-weight:900;font-size:80px;display:flex;align-items:center;justify-content:center;line-height:1;padding-top:8px;box-sizing:border-box}
+#badge .lab{color:var(--mut);font-size:34px;line-height:1}
+#badge .tit{color:var(--ink);font-size:50px;font-weight:900;line-height:1.15;white-space:nowrap}
+#roll .card{top:230px;left:50%;width:560px;height:300px;margin-left:-280px;text-align:center;overflow:hidden}
+#roll .lab{color:var(--mut);font-size:40px;margin-top:34px}
+#roll .win{position:relative;height:170px;overflow:hidden;margin-top:6px}
+#roll .it{position:absolute;left:0;right:0;font-size:150px;font-weight:900;color:var(--acc);line-height:170px;direction:ltr}
+#card .card{top:380px;left:90px;width:900px;height:920px;text-align:center;transform-origin:50% 40%}
+#card .logo{position:absolute;top:60px;left:50%;width:420px;max-height:150px;object-fit:contain;margin-left:-210px}
+#card .big{position:absolute;top:215px;left:0;right:0;font-size:290px;font-weight:900;color:var(--acc);direction:ltr;line-height:1}
+#card .line{position:absolute;top:525px;left:0;right:0;font-size:66px;font-weight:900;color:var(--ink)}
+#card .chips{position:absolute;top:640px;left:0;right:0;display:flex;justify-content:center;gap:28px}
+#card .chip{background:color-mix(in srgb,var(--acc) 12%,var(--card));color:var(--acc);border:4px solid var(--acc);border-radius:60px;font-size:50px;font-weight:900;padding:14px 46px 8px}
+#card .foot{position:absolute;bottom:52px;left:0;right:0;font-size:52px;color:var(--ink)}
+.tit,.lab,.line,.chip,.foot,.txt,.it{unicode-bidi:plaintext}
+#endcard .card{top:250px;left:50%;height:130px;padding:0 44px;display:flex;align-items:center;gap:30px;border-radius:70px;direction:ltr}
+#endcard img{height:56px;max-width:300px;object-fit:contain}
+#endcard .sep{width:4px;height:60px;background:color-mix(in srgb,var(--ink) 15%,transparent);border-radius:2px}
+#endcard .txt{white-space:nowrap;font-size:46px;font-weight:900;color:var(--acc);direction:rtl}
+</style></head><body>
+<div class="l" id="badge"><div class="card"><div class="num">1</div><div><div class="lab"></div><div class="tit"></div></div></div></div>
+<div class="l" id="roll"><div class="card"><div class="lab"></div><div class="win"></div></div></div>
+<div class="l" id="card"><div class="card"><img class="logo"><div class="big"><span class="n"></span><span class="s"></span></div>
+ <div class="line"></div><div class="chips"></div><div class="foot"></div></div></div>
+<div class="l" id="endcard"><div class="card"><img><div class="sep"></div><div class="txt"></div></div></div>
+<script>
+const LOGO=null;
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), eo=x=>1-Math.pow(1-cl(x),3);
+const back=x=>{x=cl(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const prog=(t,a,d)=>cl((t-a)/d), $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+function show(id){$$('.l').forEach(e=>e.style.display=e.id===id?'block':'none')}
+function io(el,t,dur,{inD=.38,outD=.28,base=''}={}){const pi=back(prog(t,0,inD)),po=eo(prog(t,dur-outD,outD));
+  el.style.opacity=cl(prog(t,0,inD*.6))*(1-po);el.style.transform=`${base} translateY(${-60*po}px) scale(${(.55+.45*pi)*(1-.08*po)})`;}
+window.setup=o=>{window.O=o;show(o.type);const m=o.marks||{};
+  if(o.type==='badge'){$('#badge .num').textContent=o.n||'';$('#badge .lab').textContent=o.label||'';$('#badge .tit').textContent=o.title||'';
+    if(!o.n)$('#badge .num').style.display='none';}
+  if(o.type==='roll'){$('#roll .lab').textContent=o.label||'';$('#roll .win').innerHTML=(o.items||[]).map(x=>`<div class="it">${x}</div>`).join('');}
+  if(o.type==='card'){const lg=$('#card .logo');if(LOGO&&o.logo!==false)lg.src=LOGO;else lg.style.display='none';
+    const mm=String(o.big||'').match(/^([^0-9]*)([0-9]+)(.*)$/);window.BIG=mm?{p:mm[1],n:+mm[2],s:mm[3]}:null;
+    $('#card .big .n').textContent=mm?'':(o.big||'');$('#card .line').textContent=o.line||'';$('#card .foot').textContent=o.foot||'';
+    $('#card .chips').innerHTML=(o.chips||[]).map(c=>`<div class="chip">${c}</div>`).join('');}
+  if(o.type==='endcard'){const im=$('#endcard img');if(LOGO&&o.logo!==false)im.src=LOGO;else{im.style.display='none';$('#endcard .sep').style.display='none'}
+    $('#endcard .txt').textContent=o.text||'';}
+};
+window.render=t=>{const o=window.O,d=o.dur,m=o.marks||{};
+  if(o.type==='badge'){io($('#badge .card'),t,d,{base:'translateX(-50%)'});$('#badge .num').style.transform=`rotate(${(1-eo(prog(t,.1,.5)))*-120}deg)`;}
+  if(o.type==='roll'){io($('#roll .card'),t,d);const k=[0,...(m.items||[])],E=$$('#roll .it');
+    E.forEach((e,i)=>{const pin=i===0?1:eo(prog(t,k[i]??1e9,.32)),pout=i===E.length-1?0:eo(prog(t,k[i+1]??1e9,.32));
+      e.style.transform=`translateY(${(1-pin)*170-pout*170}px)`;e.style.opacity=(i===0?1:pin)*(1-pout);});}
+  if(o.type==='card'){const c=$('#card .card'),a=m.in??0,pi=back(prog(t,a,.45)),po=eo(prog(t,d-.3,.3));
+    c.style.opacity=cl(prog(t,a,.2))*(1-po);c.style.transform=`scale(${(.7+.3*pi)*(1-.06*po)}) translateY(${-50*po}px)`;
+    $('#card .logo').style.transform=`scale(${.4+.6*back(prog(t,a+.2,.4))})`;
+    const b0=m.big??a+.3,b1=m.big_end??b0+.8,pp=prog(t,b0,Math.max(.2,b1-b0)),B=$('#card .big');B.style.opacity=cl(pp*4);
+    if(window.BIG){$('#card .big .n').textContent=window.BIG.p+Math.round(window.BIG.n*eo(pp));$('#card .big .s').textContent=window.BIG.s;}
+    B.style.transform=`scale(${1+.12*Math.sin(Math.PI*prog(t,b1,.4))})`;
+    const L=$('#card .line'),q=eo(prog(t,m.line??b1,.35));L.style.opacity=q;L.style.transform=`translateY(${(1-q)*30}px)`;
+    $$('#card .chip').forEach((e,i)=>{const s=(m.chips||[])[i]??(b1+.3+.3*i),bb=back(prog(t,s,.38));e.style.opacity=cl(prog(t,s,.15));e.style.transform=`scale(${.3+.7*bb})`});
+    const F=$('#card .foot'),r=eo(prog(t,m.foot??(d-1.4),.4));F.style.opacity=r;F.style.transform=`translateY(${(1-r)*40}px)`;}
+  if(o.type==='endcard'){io($('#endcard .card'),t-.15,d-.15,{base:'translateX(-50%)'});}
+};
+</script></body></html>

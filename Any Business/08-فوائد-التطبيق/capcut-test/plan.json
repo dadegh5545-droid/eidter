@@ -1,0 +1,7 @@
+{"name":"ab-capcut-test","capcut":"1213","theme":{"acc":"#6FDCC9"},"gap":0,
+ "speech":[{"key":"S1","pause":5.0}],
+ "visuals":[{"file":"C:/Users/DELL/OneDrive/Desktop/eidter/Any Business/08-فوائد-التطبيق/film/_v2_no_cover/تسليم-v2-بلا-كفر.mp4","src":5.34,"zoom":null}],
+ "titles":[{"text":"كلها في\nتطبيق واحد","emph":["تطبيق واحد"],"to":"S1>","y":-0.62,"size":15}],
+ "auto_sfx":true,
+ "bg":{"file":"C:/Users/DELL/OneDrive/Desktop/eidter/Any Business/08-فوائد-التطبيق/capcut-test/film_audio.wav","vol":1.0}
+}

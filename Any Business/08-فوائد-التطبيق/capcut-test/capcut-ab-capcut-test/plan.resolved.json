@@ -1,0 +1,53 @@
+{
+ "speech": [],
+ "captions": [],
+ "visuals": [
+  {
+   "file": "C:/Users/DELL/OneDrive/Desktop/eidter/Any Business/08-فوائد-التطبيق/film/_v2_no_cover/تسليم-v2-بلا-كفر.mp4",
+   "at": 0.0,
+   "src": 5.34,
+   "dur": 5.25,
+   "speed": 1.0,
+   "kind": "video",
+   "zoom": null,
+   "fit": "fill",
+   "mute": true,
+   "label": ""
+  }
+ ],
+ "overlays": [],
+ "sfx": [
+  {
+   "file": "C:\\Users\\DELL\\OneDrive\\Desktop\\eidter\\Any Business\\08-فوائد-التطبيق\\capcut-test\\capcut-ab-capcut-test\\sfx\\whoosh_up.wav",
+   "name": "whoosh_up",
+   "at": 0.05,
+   "vol": 0.55
+  },
+  {
+   "file": "C:\\Users\\DELL\\OneDrive\\Desktop\\eidter\\Any Business\\08-فوائد-التطبيق\\capcut-test\\capcut-ab-capcut-test\\sfx\\pop.wav",
+   "name": "pop",
+   "at": 0.25,
+   "vol": 0.5
+  }
+ ],
+ "titles": [
+  {
+   "text": "كلها في\nتطبيق واحد",
+   "emph": [
+    "تطبيق واحد"
+   ],
+   "start": 0.0,
+   "end": 5.0,
+   "y": -0.62,
+   "size": 15
+  }
+ ],
+ "total": 5.25,
+ "bg": {
+  "file": "C:/Users/DELL/OneDrive/Desktop/eidter/Any Business/08-فوائد-التطبيق/capcut-test/film_audio.wav",
+  "vol": 1.0
+ },
+ "starts": {
+  "S1": 0.0
+ }
+}
