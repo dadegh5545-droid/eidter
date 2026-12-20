@@ -1,0 +1,50 @@
+{
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "palette": {
+  "bg": "#0A1F26",
+  "ink": "#F4EFE6",
+  "acc": "#6FDCC9",
+  "clay": "#0B6B61",
+  "hi": "#E5577E",
+  "mut": "#8FA7A8",
+  "navy": "#0A1F26",
+  "deep": "#06141A",
+  "teal": "#0B6B61",
+  "teal2": "#14625E",
+  "mint": "#6FDCC9",
+  "maroon": "#471F34",
+  "pink": "#E5577E",
+  "cream": "#F4EFE6",
+  "sand": "#E9E1D3",
+  "paper": "#FBF8F2",
+  "line": "#E2DACB",
+  "inkd": "#12303A",
+  "night": "#030B0F",
+  "chatbg": "#ECE5D8",
+  "out": "#D5F3EC",
+  "gray": "#B9C4C4"
+ },
+ "fonts": {
+  "display": "Noto Kufi Arabic",
+  "body": "IBM Plex Sans Arabic",
+  "num": "Inter"
+ },
+ "images": {
+  "logo": "assets/logo_tile.png"
+ },
+ "name": "Any Business 08 — كفر الريل",
+ "post": {
+  "grain": 0.02,
+  "vignette": 0.2
+ },
+ "stage": "scenes/stage.js",
+ "scenes": [
+  {
+   "id": "cover",
+   "file": "scenes/cover.js",
+   "duration": 3
+  }
+ ]
+}
