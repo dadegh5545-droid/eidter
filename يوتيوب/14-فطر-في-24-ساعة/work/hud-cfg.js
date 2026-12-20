@@ -1,0 +1,1 @@
+window.HUD={"credits": [[0, 17.6, "Team Louish · CC BY"], [17.6, 29.1, "jens kofod hansen · CC BY"]], "items": [{"type": "hours", "s": 2.6, "e": 17.6, "x": 870, "y": 340, "max": 24, "segs": [[2.6, 11.6, 0, 11], [11.6, 17.6, 11, 20]]}]};
