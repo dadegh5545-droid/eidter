@@ -1,0 +1,134 @@
+{
+ "tail": {
+  "fps": 30,
+  "n": 30,
+  "src": "De7J1jPxMsA",
+  "in": 24.05
+ },
+ "crest": {
+  "fps": 30,
+  "n": 26,
+  "src": "DgFwcRkR45E",
+  "in": 6.17
+ },
+ "cayenne": {
+  "fps": 30,
+  "n": 63,
+  "src": "DgFwcRkR45E",
+  "in": 6.94
+ },
+ "store": {
+  "fps": 30,
+  "n": 53,
+  "src": "Dfkeu8IR8A2",
+  "in": 25.62
+ },
+ "team": {
+  "fps": 30,
+  "n": 45,
+  "src": "Dfkeu8IR8A2",
+  "in": 11.0
+ },
+ "bird": {
+  "fps": 30,
+  "n": 24,
+  "src": "DfnC_c_RnRU",
+  "in": 18.96
+ },
+ "cyb": {
+  "fps": 30,
+  "n": 43,
+  "src": "DfVfWb8If8_",
+  "in": 10.78
+ },
+ "film": {
+  "fps": 30,
+  "n": 32,
+  "src": "Dg0Mf2BRKS5",
+  "in": 32.5
+ },
+ "squeeg": {
+  "fps": 30,
+  "n": 33,
+  "src": "Dfkeu8IR8A2",
+  "in": 13.73
+ },
+ "gloss": {
+  "fps": 30,
+  "n": 44,
+  "src": "DgFwcRkR45E",
+  "in": 8.43
+ },
+ "matte": {
+  "fps": 30,
+  "n": 66,
+  "src": "Dg0Mf2BRKS5",
+  "in": 33.63
+ },
+ "press": {
+  "fps": 30,
+  "n": 55,
+  "src": "DfVfWb8If8_",
+  "in": 8.46
+ },
+ "red": {
+  "fps": 30,
+  "n": 25,
+  "src": "De7J1jPxMsA",
+  "in": 0.15
+ },
+ "spray": {
+  "fps": 30,
+  "n": 48,
+  "src": "De7J1jPxMsA",
+  "in": 1.36
+ },
+ "wrap": {
+  "fps": 30,
+  "n": 48,
+  "src": "De7J1jPxMsA",
+  "in": 14.96
+ },
+ "black": {
+  "fps": 30,
+  "n": 77,
+  "src": "De7J1jPxMsA",
+  "in": 19.5
+ },
+ "polish": {
+  "fps": 30,
+  "n": 45,
+  "src": "Dfkeu8IR8A2",
+  "in": 7.7
+ },
+ "bird2": {
+  "fps": 30,
+  "n": 29,
+  "src": "DfnC_c_RnRU",
+  "in": 24.6
+ },
+ "cyb2": {
+  "fps": 30,
+  "n": 53,
+  "src": "DfVfWb8If8_",
+  "in": 13.13
+ },
+ "side": {
+  "fps": 30,
+  "n": 48,
+  "src": "De7J1jPxMsA",
+  "in": 25.7
+ },
+ "hero": {
+  "fps": 30,
+  "n": 50,
+  "src": "DfVfWb8If8_",
+  "in": 21.83
+ },
+ "outro": {
+  "fps": 30,
+  "n": 198,
+  "src": "De7J1jPxMsA",
+  "in": 34.95
+ }
+}
