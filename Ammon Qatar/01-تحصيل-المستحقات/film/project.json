@@ -1,0 +1,116 @@
+{
+ "name": "Ammon Qatar 01 — تحصيل المستحقات (صوت العميل)",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "bpm": 100,
+ "beatsPerBar": 4,
+ "beatOffset": 0,
+ "palette": {
+  "bg": "#011A4A",
+  "ink": "#FFFFFF",
+  "acc": "#DCAF5E",
+  "clay": "#BD8A3A",
+  "hi": "#EFCB7C",
+  "mut": "#A9B8D6",
+  "navy": "#01235E",
+  "deep": "#011A4A",
+  "gold": "#DCAF5E",
+  "paper": "#F3EEE4"
+ },
+ "fonts": {
+  "display": "Reem Kufi",
+  "body": "Noto Naskh Arabic",
+  "num": "Playfair Display"
+ },
+ "images": {
+  "logo": "assets/logo.png"
+ },
+ "post": {
+  "grain": 0.03,
+  "vignette": 0.16
+ },
+ "voice": {
+  "name": "ar-QA-MoazNeural",
+  "rate": "+8%",
+  "pitch": "+0Hz"
+ },
+ "timing": {
+  "snap": "none",
+  "snapTarget": "scene",
+  "snapLines": "first",
+  "leadIn": 0.12,
+  "gap": 0.12,
+  "startPad": 0.12,
+  "tail": 1.8,
+  "keepOriginal": true
+ },
+ "stage": "scenes/stage.js",
+ "motionBlur": {
+  "samples": 8,
+  "shutter": 0.5,
+  "transitions": false
+ },
+ "scenes": [
+  {
+   "id": "film",
+   "file": "scenes/film.js",
+   "lines": [
+    "l1",
+    "l2",
+    "l3",
+    "l4",
+    "l5",
+    "l6",
+    "l7",
+    "l8"
+   ]
+  },
+  {
+   "id": "outro",
+   "file": "scenes/outro.js",
+   "lines": [
+    "l9",
+    "l10"
+   ],
+   "minDur": 5.0
+  }
+ ],
+ "extraFonts": [
+  {
+   "family": "Noto Naskh Arabic",
+   "file": "assets/fonts/NotoNaskh-VF.ttf",
+   "weight": "400 700"
+  },
+  {
+   "family": "Reem Kufi",
+   "file": "assets/fonts/ReemKufi-VF.ttf",
+   "weight": "400 700"
+  },
+  {
+   "family": "Playfair Display",
+   "file": "assets/fonts/Playfair-VF.ttf",
+   "weight": "400 900"
+  },
+  {
+   "family": "Noto Kufi Arabic",
+   "file": "assets/fonts/NotoKufiArabic.ttf",
+   "weight": "100 900"
+  },
+  {
+   "family": "El Messiri",
+   "file": "assets/fonts/ElMessiri.ttf",
+   "weight": "400 700"
+  },
+  {
+   "family": "Almarai",
+   "file": "assets/fonts/Almarai-ExtraBold.ttf",
+   "weight": "800"
+  },
+  {
+   "family": "Cinzel",
+   "file": "assets/fonts/Cinzel.ttf",
+   "weight": "400 900"
+  }
+ ]
+}

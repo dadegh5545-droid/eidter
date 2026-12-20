@@ -1,0 +1,78 @@
+# -*- coding: utf-8 -*-
+"""يقص لقطات الفيديو (Pexels) لفريمات JPEG عمودية 1188x2112 (أكبر من الشاشة بـ10% للدفع/الزوم)
+   في film/footage/<اسم>/f_0000.jpg + footage/index.json — المحرّك يقرأها فريم فريم (MOTION.prefetch).
+   python -X utf8 tools/footage.py [اسم ...]   (بلا أسماء = الكل)
+   المصدر: scratchpad/ammon/dl/<رقم Pexels>.mp4 — وإذا انمسح: الروابط في ../المصادر.txt (عمّون 01)"""
+import json, os, subprocess, sys, shutil
+
+FF = r'C:/Users/DELL/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-9.0.2-full_build/bin/'
+SRC = r'C:/Users/DELL/AppData/Local/Temp/claude/s/629561990540/scratchpad/ammon/dl/'
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, 'footage')
+W, H = 1188, 2112
+HLG = 'zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p'
+G = 'eq=contrast=1.04:saturation=1.04'
+
+# الاسم: (رقم Pexels، من ثانية، المدة، fps، قص أفقي للعرضي fx 0..1، فلتر لون، hlg)
+SHOTS = {
+    'bills':   ('7247862',  0.3, 3.4, 30, None, G, False),     # قلم يكتب فوق فواتير وآلة حاسبة («مستحقات متأخرة؟»)
+    'tower':   ('32202726', 3.0, 1.8, 30, None, 'eq=contrast=1.06:saturation=1.02', False),  # أبراج من فوق («شركة»)
+    'person':  ('4928288',  6.5, 1.8, 30, .52, G, False),      # رجل على الجوال («شخص») — 4K
+    'door':    ('7986204',  1.0, 2.6, 30, None, G, False),     # مفاتيح عند باب البيت («مستأجر ما سدّد»)
+    'tired':   ('7579949',  3.0, 4.0, 30, .42, G, False),      # رجل يلاحق بالتلفون («لا تضيّع وقتك في الملاحقة») — 4K
+    'ammon':   ('8135312',  8.0, 3.4, 30, None, G, False),     # محامي ببدلة يتكلم مع عملائه وجنبه تمثال العدالة — بدل لقطة الرجل بالثوب (طلب العميل يشيلها) («خلّ عمّون قطر تتابعها عنك»)
+    'docs':    ('41644604', 1.5, 3.0, 30, None, G, False),     # يد تسحب ملف من الرف («نبدأ بفهم ملفك ومستنداتك»)
+    'folder':  ('8135783',  9.0, 2.8, 30, None, G, False),     # أوراق تدخل الملف الأسود («وبسرية كاملة»)
+    'call':    ('8347696',  3.4, 2.6, 30, .48, G, False),      # رجل ببدلة على التلفون («نتواصل بشكل مهني») — 4K
+    'meet':    ('8141297',  2.0, 2.6, 30, None, G, False),     # نقاش على الأوراق («ونبحث عن تسويات ودية»)
+    'shake':   ('7414173',  1.0, 4.0, 30, None, G, False),     # مصافحة («تحفظ حقك وعلاقتك التجارية»)
+    'justice': ('5637947',  1.0, 3.4, 30, None, G, False),     # ميزان العدالة («وإذا احتاج ملفك إجراءات قانونية»)
+    'lawyer':  ('8061747',  2.0, 2.6, 30, None, G, False),     # تمثال العدالة ومحامي يكتب («ننسّق مع محامين مرخّصين»)
+    'stamp':   ('7593780',  0.2, 2.4, 30, .55, 'eq=contrast=1.04:saturation=1.04,unsharp=5:5:0.6', False),  # ختم الأوراق («والجهات المختصة») — أعلى دقة 1080
+    'phone':   ('9898435',  4.0, 3.4, 30, None, G, False),     # يكتب رسالة على الجوال («أرسل لنا التفاصيل على الواتساب»)
+    'plan':    ('9903485',  0.5, 4.4, 30, None, G, False),     # يكتب بالمخطط الأسبوعي («ونرجع لك بتقييم واضح وخطة متابعة»)
+    'sky':     ('29236108', 2.0, 20.8, 30, None, 'eq=contrast=1.05:saturation=1.06', False), # أفق الدوحة بالليل من فوق (خلفية الختام كله)
+    # ── صوت العميل (2026-12-19): لقطات زيادة للخدمات والجمل الجديدة
+    'desk':    ('8061754',  7.0, 2.6, 30, None, G, False),     # محامي يكتب على مكتبه («تقدّم لك الحلول المناسبة»)
+    'showing': ('7646611',  4.0, 2.0, 30, None, G, False),     # وكيل عقاري يورّي زوجين البيت («ومتابعة المستأجرين»)
+    'building':('34641787', 3.0, 2.0, 30, None, 'eq=contrast=1.05:saturation=1.0', False),  # واجهة عمارة سكنية («إدارة العقارات»)
+    'receipts':('7710757',  1.0, 3.2, 30, None, G, False),     # فواتير وآلة حاسبة («ومتابعة الالتزامات المالية»)
+    'phone2':  ('7644033',  2.0, 2.0, 30, None, G, False),     # رجل ببدلة على التلفون بقاعة اجتماعات («من خلال التواصل والمتابعة»)
+    'shake2':  ('6931109',  1.0, 2.7, 30, None, G, False),     # مصافحة فوق الأوراق («حتى الوصول إلى الحل المناسب»)
+    'man2':    ('7447927',  3.0, 2.0, 30, None, G, False),     # رجل على الجوال («سواء كنت فردًا»)
+    'office':  ('8347701',  4.5, 1.6, 30, None, G, False),     # فريق شركة بالمكتب («أو شركة»)
+    'keys':    ('8293116',  1.0, 1.8, 30, None, G, False),     # مفتاح بيت بيد زوجين («أو مالكًا لعقار»)
+}
+
+def probe(f):
+    r = subprocess.run([FF + 'ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=width,height', '-of', 'json', f], capture_output=True, text=True)
+    s = json.loads(r.stdout)['streams'][0]; return s['width'], s['height']
+
+def run(name):
+    pid, ss, dur, fps, fx, grade, hlg = SHOTS[name]
+    src = SRC + pid + '.mp4'; w, h = probe(src)
+    vf = []
+    if hlg: vf.append(HLG)
+    if w > h:                                   # عرضي: قص عمودي 9:16 حول fx
+        cw = int(h * 9 / 16) // 2 * 2; x = int(max(0, min(w - cw, w * fx - cw / 2)))
+        vf.append(f'crop={cw}:{h}:{x}:0')
+    elif h / w > 16 / 9 + .01:                  # أطول من 9:16 (مثل 1440x2732): قص من النص بلا مط
+        ch = int(w * 16 / 9) // 2 * 2; vf.append(f'crop={w}:{ch}:0:{(h - ch) // 2}')
+    vf += [f'fps={fps}', f'scale={W}:{H}:flags=lanczos', 'setsar=1']
+    if grade: vf.append(grade)
+    d = os.path.join(OUT, name)
+    if os.path.isdir(d): shutil.rmtree(d)
+    os.makedirs(d)
+    subprocess.run([FF + 'ffmpeg', '-v', 'error', '-y', '-ss', f'{ss:.3f}', '-t', f'{dur:.3f}', '-i', src, '-an', '-vf', ','.join(vf),
+                    '-q:v', '2', '-start_number', '0', os.path.join(d, 'f_%04d.jpg')], check=True)
+    n = len([f for f in os.listdir(d) if f.endswith('.jpg')])
+    print(f'{name:7s} {pid:9s} {w}x{h} → {n} فريم @{fps}')
+    return {'fps': fps, 'n': n, 'src': pid, 'in': ss}
+
+if __name__ == '__main__':
+    names = sys.argv[1:] or list(SHOTS)
+    idxf = os.path.join(OUT, 'index.json')
+    os.makedirs(OUT, exist_ok=True)
+    idx = json.load(open(idxf, encoding='utf-8')) if os.path.exists(idxf) else {}
+    for n in names: idx[n] = run(n)
+    json.dump(idx, open(idxf, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
