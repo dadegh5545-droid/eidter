@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: "Tajawal"; src: url("fonts/Tajawal-Black.ttf"); font-weight: 900; }
+@font-face { font-family: "Almarai"; src: url("fonts/Almarai-ExtraBold.ttf"); font-weight: 800; }
+@font-face { font-family: "Baloo"; src: url("fonts/BalooBhaijaan2-Variable.ttf"); font-weight: 400 800; }
+:root { --dark: #06211a; --green: #83c03e; --gold: #fbd572; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #111; width: 1780px; height: 1130px; font-family: "Tajawal"; color: #fff; }
+.sheet { display: flex; flex-direction: row-reverse; gap: 30px; padding: 30px 40px; direction: ltr; }
+.col { width: 540px; }
+.label { height: 70px; display: flex; align-items: center; gap: 14px; direction: rtl; font-family: "Almarai"; font-size: 30px; }
+.num { background: var(--green); color: var(--dark); width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; font-size: 30px; }
+.label small { color: #aaa; font-size: 20px; font-weight: 400; margin-right: auto; }
+.panel { width: 540px; height: 960px; overflow: hidden; border-radius: 18px; position: relative; }
+.frame { width: 1080px; height: 1920px; transform: scale(.5); transform-origin: 0 0; position: relative; direction: rtl;
+  background: url("../assets/mansaf.jpg") center / cover no-repeat; }
+.frame::after { content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,.25) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 52%, rgba(0,0,0,.45) 85%); }
+.logo { position: absolute; top: 110px; right: 70px; width: 230px; z-index: 2; filter: drop-shadow(0 4px 10px rgba(0,0,0,.5)); }
+.cap { position: absolute; left: 90px; right: 90px; top: 1180px; z-index: 3; text-align: center; }
+
+/* 1 — كلمة بكلمة، الكلمة المنطوقة بمربع أخضر */
+.s1 { font-family: "Tajawal"; font-size: 84px; line-height: 1.45; text-shadow: 0 4px 14px rgba(0,0,0,.75); }
+.s1 .on { background: var(--green); color: var(--dark); border-radius: 18px; padding: 0 20px; text-shadow: none; box-shadow: 0 6px 18px rgba(0,0,0,.35); }
+
+/* 2 — شريط أخضر غامق والكلمة تتلوّن ذهبي */
+.s2 { top: 1250px; }
+.s2 span.bar { display: inline-block; background: rgba(6,33,26,.88); border: 3px solid rgba(131,192,62,.55); border-radius: 26px;
+  padding: 26px 40px 30px; font-family: "Almarai"; font-size: 64px; line-height: 1.5; }
+.s2 .on { color: var(--gold); }
+
+/* 3 — كلمتين كبار، أبيض بإطار أخضر غامق والكلمة ذهبي */
+.s3 { top: 1170px; font-family: "Baloo"; font-weight: 800; font-size: 150px; line-height: 1.1;
+  -webkit-text-stroke: 16px var(--dark); paint-order: stroke fill; filter: drop-shadow(0 8px 0 rgba(6,33,26,.9)); }
+.s3 .on { color: var(--gold); }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="col">
+    <div class="label"><span class="num">1</span>كلمة بكلمة<small>Tajawal</small></div>
+    <div class="panel"><div class="frame">
+      <img class="logo" src="logo.png">
+      <div class="cap s1">عندنا <span class="on">منسف</span> أردني<br>بلحم الخروف والجميد</div>
+    </div></div>
+  </div>
+  <div class="col">
+    <div class="label"><span class="num">2</span>شريط ترجمة<small>Almarai</small></div>
+    <div class="panel"><div class="frame">
+      <img class="logo" src="logo.png">
+      <div class="cap s2"><span class="bar">عندنا <span class="on">منسف</span> أردني<br>بلحم الخروف والجميد</span></div>
+    </div></div>
+  </div>
+  <div class="col">
+    <div class="label"><span class="num">3</span>كلمتين كبار<small>Baloo</small></div>
+    <div class="panel"><div class="frame">
+      <img class="logo" src="logo.png">
+      <div class="cap s3"><span class="on">منسف</span><br>أردني</div>
+    </div></div>
+  </div>
+</div>
+</body>
+</html>
