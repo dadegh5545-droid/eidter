@@ -1,0 +1,39 @@
+{
+ "title": "Alurooj Garage – One Stop Car Solution",
+ "description": "",
+ "h1": [
+  "The Best Auto Service For Your Vehicle"
+ ],
+ "h2": [
+  "WELCOME TO AL UROOJ GARAGE",
+  "ABOUT US",
+  "The Most Experienced Mechanics You Ever Met",
+  "What Our Client Says",
+  "We Always Ready to Serve All Your Automotive Problems",
+  "Explore Our Services",
+  "We Complete Every Step Carefully",
+  "We Cooperate with Big Auto Brands",
+  "We Always Give The Best Service to Client",
+  "Blog & Article"
+ ],
+ "h3": [
+  "Problem Consultation",
+  "Repairing Process",
+  "Happy Customer",
+  "Subcribe Our Newsletter"
+ ],
+ "buttons": [
+  "Make Appointment"
+ ],
+ "lang": "en-US",
+ "dir": "ltr",
+ "colors": {
+  "bg": "rgb(255, 255, 255)",
+  "ink": "rgb(255, 255, 255)",
+  "acc": "rgb(240, 59, 59)"
+ },
+ "logo": "https://aluroojgarage.com/wp-content/uploads/2024/08/cropped-AL-Urooj-Garage-Logo-1000x1000-1-32x32.jpg",
+ "url": "https://aluroojgarage.com",
+ "mobileScreens": 10,
+ "pageHeight": 7745
+}

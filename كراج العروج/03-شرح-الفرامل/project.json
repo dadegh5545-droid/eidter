@@ -1,0 +1,22 @@
+{
+ "name": "كراج العروج — «شلون تشتغل الفرامل؟» آلة مقصوصة ترتسم وتشتغل (2026-11-13)",
+ "fps": 60, "width": 1080, "height": 1920,
+ "bpm": 100, "beatsPerBar": 4, "beatOffset": 0,
+ "palette": { "bg": "#F0EBE0", "ink": "#1B1A17", "acc": "#EF3B3A", "clay": "#B0141B", "hi": "#FF7A6E", "mut": "#8A847A", "onAcc": "#FFFFFF" },
+ "fonts": { "display": "Cairo", "body": "Cairo", "num": "Inter" },
+ "images": { "logo": "assets/logo.png" },
+ "post": { "grain": 0.03, "vignette": 0.16 },
+ "voice": { "name": "ar-KW-FahedNeural", "rate": "+6%", "pitch": "+0Hz" },
+ "timing": { "snap": "half", "snapTarget": "line", "snapLines": "all", "leadIn": 0.25, "gap": 0.15, "startPad": 0.25, "tail": 0.9 },
+ "music": { "key": "D", "scale": "minor", "progression": [0, 5, 2, 6], "level": -9, "duck": -7, "top": { "hat": 12, "pluck": 3 } },
+ "sections": [
+  { "name": "intro", "at": 0 },
+  { "name": "build", "at": "line:l2" },
+  { "name": "drop", "at": "line:l3" },
+  { "name": "outro", "at": "scene:end" }
+ ],
+ "scenes": [
+  { "id": "brake", "file": "scenes/brake.js", "lines": ["l1", "l2", "l3", "l4", "l5"], "minDur": 3 },
+  { "id": "end", "file": "scenes/end.js", "lines": ["l6"], "minDur": 4.2, "transition": { "type": "push", "dir": "up", "dur": 0.5, "ease": "expoInOut" } }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "name": "كراج العروج — موشن يشرح الموقع داخل آيفون (2026-11-13)",
+ "fps": 60, "width": 1080, "height": 1920,
+ "bpm": 118, "beatsPerBar": 4, "beatOffset": 0,
+ "palette": { "bg": "#0B0B0D", "ink": "#FFFFFF", "acc": "#EF3B3A", "clay": "#B0141B", "hi": "#FF7A6E", "mut": "#8C8C93", "onAcc": "#FFFFFF", "card": "#16161A" },
+ "fonts": { "display": "Cairo", "body": "Cairo", "num": "Inter" },
+ "images": {
+  "site": "web/mobile_full.png",
+  "work": "web2/work_strip.png",
+  "contact": "web2/contact_strip.png",
+  "logo": "assets/logo.png"
+ },
+ "post": { "grain": 0.025, "vignette": 0.22 },
+ "motionBlur": { "samples": 6, "shutter": 0.5, "transitions": true, "ranges": [[1.55, 2.12], [2.04, 2.9], [6.8, 7.5], [11.2, 12.0], [14.6, 15.1], [19.7, 20.2], [24.45, 24.95]] },
+ "voice": { "name": "ar-KW-FahedNeural", "rate": "+6%", "pitch": "+0Hz" },
+ "timing": { "snap": "half", "snapTarget": "line", "snapLines": "all", "leadIn": 0.25, "gap": 0.15, "startPad": 0.25, "tail": 0.9 },
+ "music": { "key": "A", "scale": "minor", "progression": [0, 5, 2, 6], "level": -8, "duck": -6, "top": { "hat": 17, "pluck": 4 } },
+ "sections": [
+  { "name": "intro", "at": 0 },
+  { "name": "build", "at": "line:l3" },
+  { "name": "drop", "at": "line:l4" },
+  { "name": "break", "at": "line:l7" },
+  { "name": "outro", "at": "scene:end" }
+ ],
+ "scenes": [
+  { "id": "hook", "file": "scenes/hook.js", "lines": ["l1"], "minDur": 1.6 },
+  { "id": "phone", "file": "scenes/phone.js", "lines": ["l2", "l3", "l4", "l5", "l6", "l7", "l8"] },
+  { "id": "end", "file": "scenes/end.js", "lines": ["l9"], "minDur": 4.2 }
+ ]
+}
