@@ -1,0 +1,1 @@
+window.HUD={"credits": [[0, 16.5, "Free HD videos - no copyright · CC BY"]], "items": [{"type": "ff", "s": 2.6, "e": 16.5, "x": 540, "y": 300, "text": "أيام في ثواني"}]};
