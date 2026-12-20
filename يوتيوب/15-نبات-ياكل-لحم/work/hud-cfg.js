@@ -1,0 +1,1 @@
+window.HUD={"credits": [[0, 26.6, "LearjetMinako · CC BY", 296]], "items": [{"type": "touch", "s": 8.9, "e": 15.3, "x": 540, "y": 212, "at": [8.9, 10.6]}]};
