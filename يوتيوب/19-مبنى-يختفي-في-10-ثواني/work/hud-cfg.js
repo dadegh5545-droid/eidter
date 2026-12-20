@@ -1,0 +1,1 @@
+window.HUD={"credits": [[0, 7.6, "CornFlu · CC BY", 296], [7.6, 11.6, "Ned Frankly · CC BY", 296], [11.6, 21.6, "Mountain Top News · CC BY"], [21.6, 26.6, "Ned Frankly · CC BY", 296], [26.6, 41.8, "CornFlu · CC BY", 296]], "items": [{"type": "count", "x": 925, "y": 470, "at": [28.75, 29.64, 30.55], "hit": 31.3}]};
