@@ -1,0 +1,9 @@
+{"name":"ab-08-film","capcut":"1213","theme":{"acc":"#6FDCC9"},"gap":0,"tail":0,"fps":60,
+ "speech":[{"key":"FILM","pause":40.966667}],
+ "visuals":[{"file":"C:/Users/DELL/OneDrive/Desktop/eidter/Any Business/08-فوائد-التطبيق/capcut/media/الفيلم 9x16.mp4","src":0,"zoom":null,"label":"الفيلم"}],
+ "auto_sfx":false,
+ "audio":[
+  {"file":"C:/Users/DELL/OneDrive/Desktop/eidter/Any Business/08-فوائد-التطبيق/capcut/stems/التعليق.wav","at":0.1,"name":"التعليق"},
+  {"file":"C:/Users/DELL/OneDrive/Desktop/eidter/Any Business/08-فوائد-التطبيق/capcut/stems/الموسيقى.wav","at":0.1,"name":"الموسيقى"},
+  {"file":"C:/Users/DELL/OneDrive/Desktop/eidter/Any Business/08-فوائد-التطبيق/capcut/stems/المؤثرات.wav","at":0.1,"name":"المؤثرات"}]
+}
