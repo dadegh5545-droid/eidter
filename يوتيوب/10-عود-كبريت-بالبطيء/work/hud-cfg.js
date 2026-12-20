@@ -1,0 +1,1 @@
+window.HUD={"credits": [[0, 17.0, "Slow Motion · CC BY"]], "items": [{"type": "badge", "s": 2.6, "e": 17.0, "x": 540, "y": 300, "text": "تصوير بطيء"}]};
