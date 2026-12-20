@@ -1,0 +1,4 @@
+# ملفات أكبر من 100 ميقا (حد GitHub) — تنرفع بـ Git LFS
+رياضة/01-مانشستر-يونايتد/render/ManUtdReport-music-HQ.mp4 filter=lfs diff=lfs merge=lfs -text
+رياضة/التسليمات/02/برشلونة-5-1-تحليل-9x16.mp4 filter=lfs diff=lfs merge=lfs -text
+رياضة/التسليمات/05/برشلونة-ملقا-تقرير-9x16.mp4 filter=lfs diff=lfs merge=lfs -text

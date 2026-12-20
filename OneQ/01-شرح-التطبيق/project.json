@@ -1,0 +1,242 @@
+{
+ "name": "OneQ — شرح التطبيق 9:16 (2026-11-13) — هوك Hairline + آيفون 3D",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "bpm": 112,
+ "beatsPerBar": 4,
+ "beatOffset": 0,
+ "palette": {
+  "bg": "#3E0018",
+  "ink": "#F6EEE8",
+  "acc": "#C9A27E",
+  "clay": "#5A0020",
+  "hi": "#E8C9A8",
+  "mut": "#B79AA4",
+  "onAcc": "#3E0018",
+  "card": "#5A0020",
+  "cream": "#FFFCF7"
+ },
+ "fonts": {
+  "display": "IBM Plex Sans Arabic",
+  "body": "IBM Plex Sans Arabic",
+  "num": "Inter"
+ },
+ "images": {
+  "logo": "assets/logo_oneq.png",
+  "home": "assets/s_home.png",
+  "club": "assets/s_club.png",
+  "done": "assets/s_done.png",
+  "splash": "assets/s_splash.png",
+  "welcome": "assets/s_welcome.png",
+  "d1": "hairline/frames/d0001.png",
+  "d2": "hairline/frames/d0002.png",
+  "d3": "hairline/frames/d0003.png",
+  "d4": "hairline/frames/d0004.png",
+  "d5": "hairline/frames/d0005.png",
+  "d6": "hairline/frames/d0006.png",
+  "d7": "hairline/frames/d0007.png",
+  "d8": "hairline/frames/d0008.png",
+  "d9": "hairline/frames/d0009.png",
+  "d10": "hairline/frames/d0010.png",
+  "d11": "hairline/frames/d0011.png",
+  "d12": "hairline/frames/d0012.png",
+  "d13": "hairline/frames/d0013.png",
+  "d14": "hairline/frames/d0014.png",
+  "d15": "hairline/frames/d0015.png",
+  "d16": "hairline/frames/d0016.png",
+  "d17": "hairline/frames/d0017.png",
+  "d18": "hairline/frames/d0018.png",
+  "d19": "hairline/frames/d0019.png",
+  "d20": "hairline/frames/d0020.png",
+  "d21": "hairline/frames/d0021.png",
+  "d22": "hairline/frames/d0022.png",
+  "d23": "hairline/frames/d0023.png",
+  "d24": "hairline/frames/d0024.png",
+  "d25": "hairline/frames/d0025.png",
+  "d26": "hairline/frames/d0026.png",
+  "d27": "hairline/frames/d0027.png",
+  "d28": "hairline/frames/d0028.png",
+  "d29": "hairline/frames/d0029.png",
+  "d30": "hairline/frames/d0030.png",
+  "d31": "hairline/frames/d0031.png",
+  "d32": "hairline/frames/d0032.png",
+  "d33": "hairline/frames/d0033.png",
+  "d34": "hairline/frames/d0034.png",
+  "d35": "hairline/frames/d0035.png",
+  "d36": "hairline/frames/d0036.png",
+  "d37": "hairline/frames/d0037.png",
+  "d38": "hairline/frames/d0038.png",
+  "d39": "hairline/frames/d0039.png",
+  "d40": "hairline/frames/d0040.png",
+  "d41": "hairline/frames/d0041.png",
+  "d42": "hairline/frames/d0042.png",
+  "d43": "hairline/frames/d0043.png",
+  "d44": "hairline/frames/d0044.png",
+  "d45": "hairline/frames/d0045.png",
+  "d46": "hairline/frames/d0046.png",
+  "d47": "hairline/frames/d0047.png",
+  "d48": "hairline/frames/d0048.png",
+  "d49": "hairline/frames/d0049.png",
+  "d50": "hairline/frames/d0050.png",
+  "d51": "hairline/frames/d0051.png",
+  "d52": "hairline/frames/d0052.png",
+  "d53": "hairline/frames/d0053.png",
+  "d54": "hairline/frames/d0054.png",
+  "d55": "hairline/frames/d0055.png",
+  "d56": "hairline/frames/d0056.png",
+  "d57": "hairline/frames/d0057.png",
+  "d58": "hairline/frames/d0058.png",
+  "d59": "hairline/frames/d0059.png",
+  "d60": "hairline/frames/d0060.png",
+  "d61": "hairline/frames/d0061.png",
+  "d62": "hairline/frames/d0062.png",
+  "d63": "hairline/frames/d0063.png",
+  "d64": "hairline/frames/d0064.png",
+  "d65": "hairline/frames/d0065.png",
+  "d66": "hairline/frames/d0066.png",
+  "d67": "hairline/frames/d0067.png",
+  "d68": "hairline/frames/d0068.png",
+  "d69": "hairline/frames/d0069.png",
+  "d70": "hairline/frames/d0070.png",
+  "d71": "hairline/frames/d0071.png",
+  "d72": "hairline/frames/d0072.png",
+  "d73": "hairline/frames/d0073.png",
+  "d74": "hairline/frames/d0074.png",
+  "d75": "hairline/frames/d0075.png",
+  "d76": "hairline/frames/d0076.png",
+  "d77": "hairline/frames/d0077.png",
+  "d78": "hairline/frames/d0078.png",
+  "d79": "hairline/frames/d0079.png",
+  "d80": "hairline/frames/d0080.png",
+  "d81": "hairline/frames/d0081.png",
+  "d82": "hairline/frames/d0082.png",
+  "d83": "hairline/frames/d0083.png",
+  "d84": "hairline/frames/d0084.png",
+  "d85": "hairline/frames/d0085.png",
+  "d86": "hairline/frames/d0086.png",
+  "d87": "hairline/frames/d0087.png",
+  "d88": "hairline/frames/d0088.png",
+  "d89": "hairline/frames/d0089.png",
+  "d90": "hairline/frames/d0090.png",
+  "d91": "hairline/frames/d0091.png",
+  "d92": "hairline/frames/d0092.png",
+  "d93": "hairline/frames/d0093.png",
+  "d94": "hairline/frames/d0094.png",
+  "d95": "hairline/frames/d0095.png",
+  "d96": "hairline/frames/d0096.png",
+  "d97": "hairline/frames/d0097.png",
+  "d98": "hairline/frames/d0098.png",
+  "d99": "hairline/frames/d0099.png",
+  "d100": "hairline/frames/d0100.png",
+  "d101": "hairline/frames/d0101.png",
+  "d102": "hairline/frames/d0102.png",
+  "d103": "hairline/frames/d0103.png",
+  "d104": "hairline/frames/d0104.png",
+  "d105": "hairline/frames/d0105.png",
+  "d106": "hairline/frames/d0106.png",
+  "d107": "hairline/frames/d0107.png",
+  "d108": "hairline/frames/d0108.png",
+  "d109": "hairline/frames/d0109.png",
+  "d110": "hairline/frames/d0110.png",
+  "d111": "hairline/frames/d0111.png",
+  "d112": "hairline/frames/d0112.png",
+  "d113": "hairline/frames/d0113.png",
+  "d114": "hairline/frames/d0114.png",
+  "d115": "hairline/frames/d0115.png",
+  "d116": "hairline/frames/d0116.png",
+  "d117": "hairline/frames/d0117.png",
+  "d118": "hairline/frames/d0118.png"
+ },
+ "post": {
+  "grain": 0.025,
+  "vignette": 0.2
+ },
+ "voice": {
+  "name": "ar-QA-MoazNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz"
+ },
+ "timing": {
+  "snap": "half",
+  "snapTarget": "line",
+  "snapLines": "all",
+  "leadIn": 0.25,
+  "gap": 0.15,
+  "startPad": 0.25,
+  "tail": 0.9
+ },
+ "music": {
+  "key": "A",
+  "scale": "minor",
+  "progression": [
+   0,
+   5,
+   2,
+   6
+  ],
+  "level": -10,
+  "duck": -7,
+  "top": {
+   "hat": 14,
+   "pluck": 3
+  }
+ },
+ "sections": [
+  {
+   "name": "intro",
+   "at": 0
+  },
+  {
+   "name": "build",
+   "at": "line:l2"
+  },
+  {
+   "name": "drop",
+   "at": "line:l3"
+  },
+  {
+   "name": "outro",
+   "at": "scene:end"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "file": "scenes/hook.js",
+   "lines": [
+    "l1",
+    "l2"
+   ],
+   "minDur": 3
+  },
+  {
+   "id": "phone",
+   "file": "scenes/phone.js",
+   "lines": [
+    "l3",
+    "l4",
+    "l5",
+    "l6"
+   ],
+   "transition": {
+    "type": "push",
+    "dir": "up",
+    "dur": 0.55,
+    "ease": "expoInOut"
+   }
+  },
+  {
+   "id": "end",
+   "file": "scenes/end.js",
+   "lines": [
+    "l7"
+   ],
+   "minDur": 3.6,
+   "transition": {
+    "type": "fade",
+    "dur": 0.4
+   }
+  }
+ ]
+}
