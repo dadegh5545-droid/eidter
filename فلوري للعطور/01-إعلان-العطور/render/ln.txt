@@ -1,0 +1,1 @@
+loudnorm=I=-14:TP=-1.5:LRA=11:measured_I=-19.64:measured_TP=-1.21:measured_LRA=1.80:measured_thresh=-29.82:offset=0.56:linear=true
