@@ -1,0 +1,29 @@
+{
+ "bg": "#0B2160",
+ "ink": "#FFFFFF",
+ "acc": "#F7C653",
+ "clay": "#1D4FB0",
+ "mut": "#9DB2D9",
+ "font": "BalooBhaijaan",
+ "handle": "@angoracleaning26",
+ "logo": "logo.png",
+ "grade": false,
+ "faceAnchor": 0.3,
+ "badgeUntil": 0,
+ "capStyle": "card",
+ "onAcc": "#0B2160",
+ "fontFile": "../fonts/BalooBhaijaan2-Variable.ttf",
+ "outro": {
+  "l1": "أنقوره لخدمات تنظيف المباني",
+  "l2": "فرق النظافة يبان من أول نظرة",
+  "cta": "احجز على الواتساب",
+  "word": "71209880",
+  "sub": "الدوحة – قطر",
+  "chips": [
+   "تنظيف بالساعة",
+   "عقود شهرية وسنوية",
+   "المطابخ والمجالس",
+   "غرف النوم"
+  ]
+ }
+}

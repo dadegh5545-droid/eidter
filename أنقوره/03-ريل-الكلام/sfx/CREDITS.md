@@ -1,0 +1,3 @@
+- «Sparkling Star 01.wav» — MATRIXXX_ — CC0 1.0 — https://freesound.org/people/MATRIXXX_/sounds/462095  ← Sparkling_Star_01_wav_e464d107.mp3
+- «Pop (made by DuffyBro)» — DuffyBro — CC0 1.0 — https://freesound.org/people/DuffyBro/sounds/319107  ← Pop_made_by_DuffyBro_2ca2ac61.mp3
+- «Click Button Plastic 3» — Geoff-Bremner-Audio — CC0 1.0 — https://freesound.org/people/Geoff-Bremner-Audio/sounds/677116  ← Click_Button_Plastic_3_7f5c62ff.mp3

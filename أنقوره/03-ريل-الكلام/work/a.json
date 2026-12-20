@@ -1,0 +1,100 @@
+{
+ "text": " ما شاء الله كأن بيتي جديد تابعنا حط لايك ومنشن اثنين من ربعك",
+ "segments": [
+  {
+   "id": 0,
+   "start": 0.28,
+   "end": 2.88,
+   "text": " ما شاء الله كأن بيتي جديد",
+   "words": [
+    {
+     "word": " ما",
+     "start": 0.28,
+     "end": 0.46,
+     "probability": 0.95
+    },
+    {
+     "word": " شاء",
+     "start": 0.46,
+     "end": 0.77,
+     "probability": 0.95
+    },
+    {
+     "word": " الله",
+     "start": 0.77,
+     "end": 1.07,
+     "probability": 0.95
+    },
+    {
+     "word": " كأن",
+     "start": 1.6,
+     "end": 1.97,
+     "probability": 0.95
+    },
+    {
+     "word": " بيتي",
+     "start": 1.97,
+     "end": 2.36,
+     "probability": 0.95
+    },
+    {
+     "word": " جديد",
+     "start": 2.4,
+     "end": 2.88,
+     "probability": 0.95
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "start": 3.17,
+   "end": 7.48,
+   "text": " تابعنا حط لايك ومنشن اثنين من ربعك",
+   "words": [
+    {
+     "word": " تابعنا",
+     "start": 3.17,
+     "end": 3.84,
+     "probability": 0.95
+    },
+    {
+     "word": " حط",
+     "start": 3.84,
+     "end": 4.15,
+     "probability": 0.95
+    },
+    {
+     "word": " لايك",
+     "start": 4.18,
+     "end": 5.12,
+     "probability": 0.95
+    },
+    {
+     "word": " ومنشن",
+     "start": 5.12,
+     "end": 5.8,
+     "probability": 0.95
+    },
+    {
+     "word": " اثنين",
+     "start": 5.83,
+     "end": 6.54,
+     "probability": 0.95
+    },
+    {
+     "word": " من",
+     "start": 6.54,
+     "end": 6.82,
+     "probability": 0.95
+    },
+    {
+     "word": " ربعك",
+     "start": 6.82,
+     "end": 7.48,
+     "probability": 0.95
+    }
+   ]
+  }
+ ],
+ "language": "ar"
+}
