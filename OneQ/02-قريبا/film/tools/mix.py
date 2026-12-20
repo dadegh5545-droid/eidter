@@ -1,10 +1,10 @@
 # -*- coding: utf-8 -*-
-"""مكس روديو درايف 02 (إعلان فخم): صوت بدر العنزي (ElevenLabs) + «Drift Phonk Instrumental» (Sub_Clair، Pixabay) + مؤثرات.
+"""مكس OneQ 02 «قريبًا»: صوت بدر العنزي (ElevenLabs) + «Curiosity» (Mixkit #480) + مؤثرات.
    python -X utf8 tools/mix.py            → renders/audio/mix.wav + renders/final.mp4 (لو renders/video.mp4 موجود)
-- التعليق على -16 LUFS، والموسيقى -21 LUFS وتنخفض 4 dB وقت الكلام (≈ 9 dB تحت الصوت)، والمكس النهائي -14 LUFS وذروة ≤ -1.8 dBTP.
-- ضربة الفونك (الثانية 12.02 بالمقطوعة) تنزل مع «روديو درايف» (بداية l2)، فالهوك فوق آخر البناء.
-- «Air woosh» (1489) على كل «ومضة فلاش» (ذروتها لما الشاشة تبيضّ)، و«Cinematic whoosh» (1492) على ومضة الختام،
-  و1489 خفيف لما فيلم الحماية ينقشع عن الرقم، و«Modern technology select» (3124) نقرة لما يبان الرقم كامل."""
+- التعليق على -16 LUFS، والموسيقى -21 LUFS وتنخفض 4 dB وقت الكلام، والمكس النهائي -14 LUFS وذروة ≤ -1.8 dBTP.
+- ضربة المقطوعة الأولى (الثانية 12.0) تنزل مع «ون كيو» (القرص ينفتح)، والضربات كل 6 ث: الثانية على «احجز» والثالثة على لمعة «قريبًا».
+- «Air woosh» (1489) خفيف مع طلعة الجوال وكل كرت، و«Modern technology select» (3124) نقرة لما كل بلاطة توصل ولما حلقة الإطلاق تكتمل،
+  و«Cinematic whoosh» (1492) على فتحة الختام الدائرية."""
 import json, os, re, subprocess, tempfile
 import numpy as np
 
@@ -12,7 +12,7 @@ FILM = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AUD = os.path.join(FILM, "audio")
 FF = "C:/Users/DELL/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-9.0.2-full_build/bin/ffmpeg.exe"
 SR = 48000
-MUSIC, MUSIC_HIT = os.path.join(AUD, "music", "drift_phonk.mp3"), 12.02    # الضربة = بداية «روديو درايف»
+MUSIC, MUSIC_HIT = os.path.join(AUD, "music", "480.mp3"), 12.0    # الضربة = «ون كيو»
 
 
 def dec(path, ss=None, t=None):
@@ -68,11 +68,12 @@ mu *= gain[:, None]
 
 # ── المؤثرات: (ملف، لحظة الذروة، dB، pan) ──
 FX = []
-for j, l in enumerate(("l2", "l3", "l4", "l5")):                                # المراحل اللي تبدأ بومضة (film.js turn) — الذروة لما الشاشة تبيضّ (0.42 من 0.5 ث)
-    FX.append(("1489", W(l, 0) - .04 + .21, -17, (.2, -.2)[j % 2]))
-FX.append(("1492", SC["outro"] + .21, -15, 0))                                  # ومضة الختام
-FX.append(("1489", W("l6", 4) + .35, -23, -.3))                                 # الفيلم ينقشع عن الرقم
-FX.append(("3124", W("l6", 4) + 1.0, -21, 0))                                   # الرقم بان كامل
+FX.append(("1489", W("l2", 0) + .05, -21, 0))                                    # القرص ينفتح
+FX.append(("1489", W("l2", 2) + .45, -22, .2))                                   # الجوال يطلع
+for j, i in enumerate((0, 2, 3)): FX.append(("3124", W("l3", i) + .42, -24, (-.35, .35, .35)[j]))   # كل بلاطة توصل برّا
+for j in range(3): FX.append(("1489", W("l4", j) + .12, -24, (.3, 0, -.3)[j]))  # الكروت
+FX.append(("1492", SC["outro"] + .25, -17, 0))                                   # فتحة الختام
+FX.append(("3124", W("l5", 2) + .02, -21, 0))                                    # حلقة الإطلاق تكتمل على «قريبًا»
 
 sfx = np.zeros((N, 2), np.float32); cache = {}
 for fid, at, db, pan in FX:
