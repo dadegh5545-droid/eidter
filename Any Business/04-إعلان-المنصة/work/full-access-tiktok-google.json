@@ -1,0 +1,40 @@
+[
+  {
+    "label": "TikTok",
+    "selected": true,
+    "text": [
+      "TikTok",
+      "YouTube & Google",
+      "TikTok",
+      "Not connected yet. Choose a way to connect below.",
+      "Not connected",
+      "Connect TikTok",
+      "Choose how. The easiest way comes first.",
+      "Continue with TikTok",
+      "Enter details",
+      "Opens TikTok's own sign-in. Sign in with the company's TikTok account and allow Any Business to post. About a minute.",
+      "Continue with TikTok",
+      "No TikTok account? Ask Any Business to create it",
+      "More for TikTok — own app and ads",
+      "Good to know about TikTok",
+      "We never ask for your passwords. You sign in on the platform's own page, or paste a key you can cancel at any time."
+    ]
+  },
+  {
+    "label": "YouTube & Google",
+    "selected": true,
+    "text": [
+      "TikTok",
+      "YouTube & Google",
+      "Google",
+      "YouTube, Google Ads, Analytics and the Business Profile — one sign-in.",
+      "Not connected",
+      "Sign in with the company's Google account (the one that owns its YouTube channel and Ads account), allow everything, and it stays connected.",
+      "Continue with Google",
+      "Your own Google app (optional)",
+      "Any Business's Google app is used. You can use your company's own app instead.",
+      "Use my own app",
+      "We never ask for your passwords. You sign in on the platform's own page, or paste a key you can cancel at any time."
+    ]
+  }
+]

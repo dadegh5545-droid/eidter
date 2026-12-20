@@ -1,0 +1,165 @@
+[
+  {
+    "section": "WhatsApp",
+    "sub": "Open settings",
+    "opened": true,
+    "path": "/app/whatsapp",
+    "text": [
+      "Prefer not to do this yourself?",
+      "The Any Business team can set up WhatsApp with you, step by step.",
+      "Ask Any Business to set it up for me",
+      "Connecting WhatsApp",
+      "Step 1 of 5",
+      "Check again",
+      "Needs action",
+      "Connect WhatsApp in one click, or connect your own Meta app under Advanced.",
+      "Your WhatsApp number",
+      "Later",
+      "Connect WhatsApp first.",
+      "Receiving messages",
+      "Get your number working first.",
+      "Test it",
+      "Finish receiving messages first.",
+      "5",
+      "Ready",
+      "Finish the steps above.",
+      "WhatsApp uses your company's Meta connection (the same one as Facebook, Instagram and ads).",
+      "Connect Meta first. It's one token and two IDs, and the guide shows every click.",
+      "Pick it from your Meta account, or paste the two IDs.",
+      "How do I get this?",
+      "WhatsApp Business account ID *",
+      "Phone number ID *",
+      "Not the phone number itself: the long ID Meta gives the number.",
+      "Two-step verification PIN (optional)",
+      "The PIN has 6 digits.",
+      "Connect Meta first."
+    ],
+    "controls": [
+      "Ask Any Business to set it up for me",
+      "Check again",
+      "1 Meta connection Needs action Connect WhatsApp in one click, or connect your own Meta app under Advanced.",
+      "2 Your WhatsApp number Later Connect WhatsApp first.",
+      "3 Receiving messages Later Get your number working first.",
+      "4 Test it Later Finish receiving messages first.",
+      "5 Ready Later Finish the steps above.",
+      "Connect Meta",
+      "Show password"
+    ]
+  },
+  {
+    "section": "WhatsApp",
+    "sub": "Templates",
+    "opened": true,
+    "path": "/app/whatsapp",
+    "text": [
+      "Link your WhatsApp Business number to chat with customers, send approved templates and bulk messages, all from here.",
+      "What templates are for",
+      "WhatsApp only lets you start a conversation, or write after 24 hours of silence, with a template Meta has approved. Meta reviews each new template, usually within minutes and sometimes up to a day.",
+      "Connect WhatsApp first",
+      "Templates live in your WhatsApp Business account at Meta, so they appear once WhatsApp is connected.",
+      "Open settings"
+    ],
+    "controls": [
+      "Open settings"
+    ]
+  },
+  {
+    "section": "WhatsApp",
+    "sub": "Bulk",
+    "opened": true,
+    "path": "/app/whatsapp",
+    "text": [
+      "Bulk messages use an approved template. Send them only to people who agreed to hear from you: Meta lowers your number's quality, or blocks it, when many people report or block your messages.",
+      "No bulk messages yet",
+      "Send an offer or a reminder to all your contacts, or only to those interested in a service."
+    ],
+    "controls": []
+  },
+  {
+    "section": "Connected accounts",
+    "sub": "Start (2 minutes)",
+    "opened": true,
+    "path": "/app/marketing/setup",
+    "text": [
+      "Which accounts do you already have?",
+      "Step 1 of 3 · One answer per platform",
+      "Tell us what you have today. We'll connect what's ready, and our team can create the rest for you.",
+      "I have it",
+      "I don't",
+      "Don't need it",
+      "X (Twitter)",
+      "Continue"
+    ],
+    "controls": [
+      "Back",
+      "I have it",
+      "I don't",
+      "Don't need it",
+      "Continue"
+    ]
+  },
+  {
+    "section": "Connected accounts",
+    "sub": "Meta connection",
+    "opened": false,
+    "path": "/app/marketing/setup",
+    "text": [],
+    "controls": []
+  },
+  {
+    "section": "Marketing",
+    "sub": "Content Studio",
+    "opened": false,
+    "path": "/app/marketing/setup",
+    "text": [],
+    "controls": []
+  },
+  {
+    "section": "Marketing",
+    "sub": "Video requests",
+    "opened": false,
+    "path": "/app/marketing/setup",
+    "text": [],
+    "controls": []
+  },
+  {
+    "section": "Marketing",
+    "sub": "Meta ads",
+    "opened": false,
+    "path": "/app/marketing/setup",
+    "text": [],
+    "controls": []
+  },
+  {
+    "section": "Marketing",
+    "sub": "Google Ads & YouTube",
+    "opened": false,
+    "path": "/app/marketing/setup",
+    "text": [],
+    "controls": []
+  },
+  {
+    "section": "Marketing",
+    "sub": "Results",
+    "opened": false,
+    "path": "/app/marketing/setup",
+    "text": [],
+    "controls": []
+  },
+  {
+    "section": "Marketing",
+    "sub": "Scheduled & published",
+    "opened": false,
+    "path": "/app/marketing/setup",
+    "text": [],
+    "controls": []
+  },
+  {
+    "section": "Marketing",
+    "sub": "Requests to Any Business",
+    "opened": false,
+    "path": "/app/marketing/setup",
+    "text": [],
+    "controls": []
+  }
+]

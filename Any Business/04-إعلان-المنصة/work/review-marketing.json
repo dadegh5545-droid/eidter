@@ -1,0 +1,209 @@
+[
+  {
+    "section": "Connected accounts",
+    "sub": "Meta connection",
+    "opened": true,
+    "from": "/app/accounts",
+    "path": "/app/meta",
+    "text": [
+      "One connection for WhatsApp, Facebook, Instagram, ads and the Pixel.",
+      "Meta",
+      "Easier ways",
+      "Let Any Business set it up for me",
+      "Send a short request; the team does it with you.",
+      "Give Any Business partner access",
+      "Add Any Business as a partner in your Meta business; no token needed.",
+      "Connect Meta yourself",
+      "Each value is checked with Meta as you paste it. Save unlocks when the required ones are green.",
+      "Read the full guide first",
+      "How do I get this?",
+      "System User access token *",
+      "App ID *",
+      "App secret *",
+      "Business ID (optional)",
+      "Shows the business name and verification here.",
+      "Saving unlocks when the token, App ID and App secret show a green tick."
+    ],
+    "controls": [
+      "Back",
+      "Let Any Business set it up for me",
+      "Give Any Business partner access",
+      "Read the full guide first",
+      "Show password",
+      "Connect Meta"
+    ]
+  },
+  {
+    "section": "Marketing",
+    "sub": "Content Studio",
+    "opened": true,
+    "from": "/app/marketing",
+    "path": "/app/marketing/studio",
+    "text": [
+      "Edit your media or create with AI — ready for TikTok, Reels and Snapchat",
+      "Edit my media",
+      "Upload photos and videos. Add a voiceover in Gulf Arabic, music and captions. The AI cuts the bad parts, adds a strong hook and delivers a ready video.",
+      "Start editing",
+      "Your content",
+      "Edited",
+      "AI",
+      "Cut",
+      "Sounds",
+      "Nothing made yet",
+      "Edited videos, AI clips, cut clips and sounds appear here, marked so you can tell them apart."
+    ],
+    "controls": [
+      "Back",
+      "Edit my media. Upload photos and videos. Add a voiceover in Gulf Arabic, music and captions. The AI cuts the bad parts, adds a strong hook and delivers a ready video.",
+      "Media library",
+      "All",
+      "Edited",
+      "AI",
+      "Cut",
+      "Sounds"
+    ]
+  },
+  {
+    "section": "Marketing",
+    "sub": "Video requests",
+    "opened": true,
+    "from": "/app/marketing",
+    "path": "/app/marketing/videos",
+    "text": [
+      "Marketing videos made for you by the Any Business team",
+      "Need a video for your ads or social media?",
+      "Tell us what it's for and share a few photos. Our team makes it with AI and puts the finished video in your media library, ready to publish.",
+      "Request a video",
+      "Loading your requests…"
+    ],
+    "controls": [
+      "Back",
+      "Request a video"
+    ]
+  },
+  {
+    "section": "Marketing",
+    "sub": "Meta ads",
+    "opened": true,
+    "from": "/app/marketing",
+    "path": "/app/marketing/ads",
+    "text": [
+      "Ads",
+      "Promote your posts on Facebook and Instagram",
+      "Before you can create ads",
+      "• Connect Meta first (Marketing → Meta) with a token that has the ads_management permission.",
+      "• Connect your Facebook page first (Marketing → Accounts): ads promote its posts.",
+      "• Publish a post on Facebook or Instagram from Any Business first: ads promote a published post.",
+      "Open the Meta connection",
+      "No ads yet",
+      "Ads run on Meta: you need the Meta connection with an ad account that has a payment method. Then pick a post you published on Facebook or Instagram, who should see it, and your budget.",
+      "Check the Meta connection"
+    ],
+    "controls": [
+      "Back",
+      "Open the Meta connection",
+      "Check the Meta connection"
+    ]
+  },
+  {
+    "section": "Marketing",
+    "sub": "Google Ads & YouTube",
+    "opened": true,
+    "from": "/app/marketing",
+    "path": "/app/marketing/google-ads",
+    "text": [
+      "Google Ads isn't connected yet",
+      "The Any Business team connects the company's Google account and chooses its Ads account. Send your Google details from Social accounts if you haven't yet.",
+      "Open Social accounts"
+    ],
+    "controls": [
+      "Back",
+      "Open Social accounts"
+    ]
+  },
+  {
+    "section": "Marketing",
+    "sub": "Results",
+    "opened": true,
+    "from": "/app/marketing",
+    "path": "/app/marketing/dashboard",
+    "text": [
+      "Marketing dashboard",
+      "Updated 9 Dec 2026, 10:33",
+      "Last 7 days",
+      "Last 28 days",
+      "Followers (all accounts)",
+      "—",
+      "Reach",
+      "People who saw your posts",
+      "Views",
+      "Engagement",
+      "Likes, comments, shares and saves",
+      "Posts published",
+      "From Any Business, in this period",
+      "WhatsApp conversations",
+      "No accounts connected yet",
+      "Connect your social media accounts and their followers, reach and engagement show up here.",
+      "Connect accounts"
+    ],
+    "controls": [
+      "Back",
+      "Last 7 days",
+      "Last 28 days",
+      "Followers (all accounts): —",
+      "Reach: —",
+      "Views: —",
+      "Engagement: —",
+      "Posts published: 0",
+      "WhatsApp conversations: Not connected",
+      "Connect accounts"
+    ]
+  },
+  {
+    "section": "Marketing",
+    "sub": "Scheduled & published",
+    "opened": true,
+    "from": "/app/marketing",
+    "path": "/app/marketing/schedule",
+    "text": [
+      "Times are in Qatar (GMT+3)",
+      "Upcoming",
+      "Published",
+      "Problems",
+      "Nothing scheduled",
+      "Plan posts ahead: they go out on time, even when your phone is off."
+    ],
+    "controls": [
+      "Back",
+      "Show the month",
+      "Upcoming",
+      "Published",
+      "Problems"
+    ]
+  },
+  {
+    "section": "Marketing",
+    "sub": "Requests to Any Business",
+    "opened": true,
+    "from": "/app/marketing",
+    "path": "/app/marketing/requests",
+    "text": [
+      "What you asked our team for, and where it stands",
+      "No requests yet",
+      "When you ask the Any Business team for something, you follow it here: every step, every message and the files they deliver.",
+      "Ask for something new",
+      "A marketing video",
+      "We make it from your photos",
+      "Give our team access to your Meta business",
+      "So we can run ads and set up WhatsApp for you",
+      "New social media accounts",
+      "We create and connect them for you"
+    ],
+    "controls": [
+      "Back",
+      "A marketing video",
+      "Give our team access to your Meta business",
+      "New social media accounts"
+    ]
+  }
+]

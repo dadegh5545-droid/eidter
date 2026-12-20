@@ -1,0 +1,111 @@
+﻿{
+    "website":  {
+                    "path":  "/app/website",
+                    "text":  [
+                                 "Website",
+                                 "Requests",
+                                 "Every connected account and your website, together and one by one",
+                                 "YOUR WEBSITE",
+                                 "Bookings",
+                                 "Connect Google Analytics to see your website\u0027s visitors here.",
+                                 "Website · 0 bookings",
+                                 "Your website",
+                                 "Visitors and bookings in the last 7 days",
+                                 "Google isn\u0027t connected for this company yet. The Any Business team connects it.",
+                                 "Bookings from the website",
+                                 "Website bookings",
+                                 "New requests, receipts and payments will show up here.",
+                                 "REQUESTS",
+                                 "New request",
+                                 "My requests",
+                                 "WEBSITE \u0026 ONLINE STORE",
+                                 "Build your website today",
+                                 "Tell us about your business and we design, host and launch your website or online store.",
+                                 "Get started",
+                                 "Your website, built and launched for you",
+                                 "My website",
+                                 "Your live website, its Meta Pixel, the booking form and results",
+                                 "Bookings sent from your website\u0027s form",
+                                 "WEBSITE PACKAGE",
+                                 "Build your website",
+                                 "A professional website, online store or web app — designed, hosted and launched for you.",
+                                 "Pay once your website is live",
+                                 "Share websites you like",
+                                 "Choose your domain",
+                                 "A website, an online store, or a web app",
+                                 "Company website (static)",
+                                 "Present your company, services, gallery and contact details. Fast, elegant and easy to find on Google.",
+                                 "We build it, host it, optimize it, change it when you need, and make sure customers can find you on Google.",
+                                 "Your domain",
+                                 "Google Search Console",
+                                 "We submit your site so Google can index it and show it in search.",
+                                 "Google Business Profile",
+                                 "Your company on Google Search and Maps, with your location.",
+                                 "All of this is included for QAR 2,000. Delivery is targeted 2 day(s) after we confirm your request; domain registration and Google verification can sometimes take longer, and we\u0027ll keep you updated."
+                             ],
+                    "controls":  [
+                                     {
+                                         "label":  "New request",
+                                         "tag":  "BUTTON"
+                                     },
+                                     {
+                                         "label":  "My requests",
+                                         "tag":  "BUTTON"
+                                     },
+                                     {
+                                         "label":  "Get started",
+                                         "tag":  "BUTTON"
+                                     },
+                                     {
+                                         "label":  "My website",
+                                         "tag":  "BUTTON"
+                                     },
+                                     {
+                                         "label":  "Bookings",
+                                         "tag":  "BUTTON"
+                                     },
+                                     {
+                                         "label":  "Build your website today",
+                                         "tag":  "BUTTON"
+                                     }
+                                 ]
+                },
+    "siteManagement":  {
+                           "path":  "/app/website/site",
+                           "text":  [
+                                        "My website",
+                                        "Connect your live website",
+                                        "See bookings",
+                                        "Bookings in 7 days",
+                                        "Bookings per day",
+                                        "Visitors (Meta Pixel)",
+                                        "Visitor numbers aren\u0027t available",
+                                        "Add your Meta Pixel ID in the website settings to see visits and events.",
+                                        "Website and Pixel",
+                                        "Website address",
+                                        "Meta Pixel ID",
+                                        "A number from Meta Events Manager. It counts visitors and what they do on your site.",
+                                        "Booking form",
+                                        "Put this form on your website. Every booking arrives here and in Contacts, with the page and the ad it came from.",
+                                        "How to add it to your website"
+                                    ],
+                           "controls":  [
+                                            {
+                                                "label":  "See bookings",
+                                                "tag":  "BUTTON"
+                                            },
+                                            {
+                                                "label":  "Website address",
+                                                "tag":  "INPUT"
+                                            },
+                                            {
+                                                "label":  "Meta Pixel ID",
+                                                "tag":  "INPUT"
+                                            },
+                                            {
+                                                "label":  "How to add it to your website",
+                                                "tag":  "BUTTON"
+                                            }
+                                        ]
+                       }
+}
