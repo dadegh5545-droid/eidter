@@ -1,0 +1,362 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 7
+	},
+	"params": {
+		"model": "C:/Users/DELL/AppData/Local/AIVideoEditor/models/ggml-large-v3-turbo-q8_0.bin",
+		"language": "ar",
+		"translate": false
+	},
+	"result": {
+		"language": "ar"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,050"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 50
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,050",
+				"to": "00:00:00,650"
+			},
+			"offsets": {
+				"from": 50,
+				"to": 650
+			},
+			"text": " ستة،"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,650",
+				"to": "00:00:01,170"
+			},
+			"offsets": {
+				"from": 650,
+				"to": 1170
+			},
+			"text": " اربط"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,170",
+				"to": "00:00:01,460"
+			},
+			"offsets": {
+				"from": 1170,
+				"to": 1460
+			},
+			"text": " في"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,460",
+				"to": "00:00:01,690"
+			},
+			"offsets": {
+				"from": 1460,
+				"to": 1690
+			},
+			"text": " أي"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,690",
+				"to": "00:00:02,490"
+			},
+			"offsets": {
+				"from": 1690,
+				"to": 2490
+			},
+			"text": " بزنس،"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,490",
+				"to": "00:00:02,860"
+			},
+			"offsets": {
+				"from": 2490,
+				"to": 2860
+			},
+			"text": " ارجع"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,860",
+				"to": "00:00:03,360"
+			},
+			"offsets": {
+				"from": 2860,
+				"to": 3360
+			},
+			"text": " لأني"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,360",
+				"to": "00:00:04,300"
+			},
+			"offsets": {
+				"from": 3360,
+				"to": 4300
+			},
+			"text": " بزنس،"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,300",
+				"to": "00:00:04,600"
+			},
+			"offsets": {
+				"from": 4300,
+				"to": 4600
+			},
+			"text": " ومن"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,600",
+				"to": "00:00:05,380"
+			},
+			"offsets": {
+				"from": 4600,
+				"to": 5380
+			},
+			"text": " التسويق"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,380",
+				"to": "00:00:05,680"
+			},
+			"offsets": {
+				"from": 5380,
+				"to": 5680
+			},
+			"text": " افتح"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,680",
+				"to": "00:00:06,010"
+			},
+			"offsets": {
+				"from": 5680,
+				"to": 6010
+			},
+			"text": " ربط"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,010",
+				"to": "00:00:06,400"
+			},
+			"offsets": {
+				"from": 6010,
+				"to": 6400
+			},
+			"text": " ميتة."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,980",
+				"to": "00:00:07,030"
+			},
+			"offsets": {
+				"from": 6980,
+				"to": 7030
+			},
+			"text": " السق،"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,030",
+				"to": "00:00:07,360"
+			},
+			"offsets": {
+				"from": 7030,
+				"to": 7360
+			},
+			"text": " رمز"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,360",
+				"to": "00:00:08,080"
+			},
+			"offsets": {
+				"from": 7360,
+				"to": 8080
+			},
+			"text": " مستخدم"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,080",
+				"to": "00:00:08,920"
+			},
+			"offsets": {
+				"from": 8080,
+				"to": 8920
+			},
+			"text": " النظام،"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,920",
+				"to": "00:00:09,760"
+			},
+			"offsets": {
+				"from": 8920,
+				"to": 9760
+			},
+			"text": " واكتب"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,760",
+				"to": "00:00:10,000"
+			},
+			"offsets": {
+				"from": 9760,
+				"to": 10000
+			},
+			"text": " معرف"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,000",
+				"to": "00:00:10,840"
+			},
+			"offsets": {
+				"from": 10000,
+				"to": 10840
+			},
+			"text": " التطبيق"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,840",
+				"to": "00:00:11,280"
+			},
+			"offsets": {
+				"from": 10840,
+				"to": 11280
+			},
+			"text": " وسر"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,280",
+				"to": "00:00:12,380"
+			},
+			"offsets": {
+				"from": 11280,
+				"to": 12380
+			},
+			"text": " التطبيق،"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,380",
+				"to": "00:00:12,790"
+			},
+			"offsets": {
+				"from": 12380,
+				"to": 12790
+			},
+			"text": " ومعرف"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,790",
+				"to": "00:00:13,460"
+			},
+			"offsets": {
+				"from": 12790,
+				"to": 13460
+			},
+			"text": " النشاط"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,460",
+				"to": "00:00:14,280"
+			},
+			"offsets": {
+				"from": 13460,
+				"to": 14280
+			},
+			"text": " التجاري،"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,280",
+				"to": "00:00:14,850"
+			},
+			"offsets": {
+				"from": 14280,
+				"to": 14850
+			},
+			"text": " وبعدها"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,850",
+				"to": "00:00:15,210"
+			},
+			"offsets": {
+				"from": 14850,
+				"to": 15210
+			},
+			"text": " يطلع"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,210",
+				"to": "00:00:15,390"
+			},
+			"offsets": {
+				"from": 15210,
+				"to": 15390
+			},
+			"text": " لك"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,390",
+				"to": "00:00:16,160"
+			},
+			"offsets": {
+				"from": 15390,
+				"to": 16160
+			},
+			"text": " متصل."
+		}
+	]
+}
