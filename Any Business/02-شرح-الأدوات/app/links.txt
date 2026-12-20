@@ -1,0 +1,80 @@
+https://main.d2j0gcz4dl8str.amplifyapp.com/links-and-buttons
+WORKSPACE
+
+Structured by modules for ERP + CRM scale.
+
+SuperAdmin
+Tenant: platform
+OVERVIEW
+
+Daily operations
+
+Dashboard
+KPI cards, activity feed, and operations snapshot.
+Audit Log
+Security and compliance timeline for privileged actions.
+CRM
+
+Customers and conversations
+
+Customers
+Unified customer records from WhatsApp, web, and CRM imports.
+Chat
+WhatsApp conversation inbox with real-time send and receive timeline.
+Links & Buttons
+Tenant-scoped publishing shortcuts and URL templates.
+META MARKETING
+
+Campaign and publishing workflows
+
+Campaigns
+Campaign planning, approval, and send orchestration.
+Content
+AI-assisted content briefs, templates, and publishing workflows.
+Schedules
+Plan platform-by-platform publishing with retries and automation.
+Social Accounts
+Connect Facebook, Instagram, TikTok, Twitter/X, and LinkedIn.
+Integrations
+Meta, WhatsApp, SES, analytics, and API connection health.
+ASSETS & WEB
+
+Media and acquisition
+
+Media Library
+Upload images and videos — reuse across posts and campaigns.
+Website
+Onboarding, forms, pixel tracking, and CAPI setup.
+ADMINISTRATION
+
+Roles and controls
+
+Settings
+Tenant profile, user management, role policies, and controls.
+Back to the app
+Team, roles & policies, website.
+
+Signed in as mastaisshakh
+
+SuperAdmin
+Sign out
+Links & Buttons
+
+Store platform shortcuts your team needs every day — from Facebook Page Manager to Canva brand kits.
+
+Templates
+0
+Enabled
+0
+Platforms covered
+0
+Last updated
+-
+No tenant-scoped templates yet. Create one to keep internal links private to this workspace.
+Links & Buttons
+
+Centralized shortcut links your team uses to publish, manage, and navigate platforms.
+
+Add Template
+
+No link templates yet. Add the first one.

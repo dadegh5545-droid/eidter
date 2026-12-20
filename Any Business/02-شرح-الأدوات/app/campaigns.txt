@@ -1,0 +1,119 @@
+https://main.d2j0gcz4dl8str.amplifyapp.com/campaigns
+WORKSPACE
+
+Structured by modules for ERP + CRM scale.
+
+SuperAdmin
+Tenant: platform
+OVERVIEW
+
+Daily operations
+
+Dashboard
+KPI cards, activity feed, and operations snapshot.
+Audit Log
+Security and compliance timeline for privileged actions.
+CRM
+
+Customers and conversations
+
+Customers
+Unified customer records from WhatsApp, web, and CRM imports.
+Chat
+WhatsApp conversation inbox with real-time send and receive timeline.
+Links & Buttons
+Tenant-scoped publishing shortcuts and URL templates.
+META MARKETING
+
+Campaign and publishing workflows
+
+Campaigns
+Campaign planning, approval, and send orchestration.
+Content
+AI-assisted content briefs, templates, and publishing workflows.
+Schedules
+Plan platform-by-platform publishing with retries and automation.
+Social Accounts
+Connect Facebook, Instagram, TikTok, Twitter/X, and LinkedIn.
+Integrations
+Meta, WhatsApp, SES, analytics, and API connection health.
+ASSETS & WEB
+
+Media and acquisition
+
+Media Library
+Upload images and videos — reuse across posts and campaigns.
+Website
+Onboarding, forms, pixel tracking, and CAPI setup.
+ADMINISTRATION
+
+Roles and controls
+
+Settings
+Tenant profile, user management, role policies, and controls.
+Back to the app
+Team, roles & policies, website.
+
+Signed in as mastaisshakh
+
+SuperAdmin
+Sign out
+Email campaigns
+
+Build bulk email campaigns from Meta leads, website captures, and CRM contacts, then send them through SES.
+
+REACHABLE EMAILS
+0
+META LEADS
+0
+WEBSITE CAPTURE
+0
+CONSENTED
+0
+Prepare email campaign
+
+Supported merge tags: {{name}}, {{email}}, {{source}}, {{campaign}}.
+
+Campaign name
+Subject
+Preview text
+From email
+Reply-to email
+Source
+All sources
+Meta
+Website
+CRM
+Campaign source
+All campaigns
+Consent filter
+All contacts
+Consented only
+Unknown consent
+HTML body
+Text fallback
+Save draft
+Save and send
+Reset form
+Refresh
+Audience preview
+
+0 recipients match the selected rules. Only the latest 150 are shown here.
+
+Recipient	Source	Campaign	Consent	Last seen
+Preview
+
+Rendered with your first available audience record.
+
+SUBJECT
+{{name}}, here is your next update
+Your next marketing touchpoint is ready.
+Campaign history
+
+Drafts and sent campaigns for this tenant.
+
+No email campaigns yet.
+
+Campaigns refreshed
+
+0 drafts and sends loaded.

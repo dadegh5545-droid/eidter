@@ -1,0 +1,189 @@
+https://main.d2j0gcz4dl8str.amplifyapp.com/social-accounts
+WORKSPACE
+
+Structured by modules for ERP + CRM scale.
+
+SuperAdmin
+Tenant: platform
+OVERVIEW
+
+Daily operations
+
+Dashboard
+KPI cards, activity feed, and operations snapshot.
+Audit Log
+Security and compliance timeline for privileged actions.
+CRM
+
+Customers and conversations
+
+Customers
+Unified customer records from WhatsApp, web, and CRM imports.
+Chat
+WhatsApp conversation inbox with real-time send and receive timeline.
+Links & Buttons
+Tenant-scoped publishing shortcuts and URL templates.
+META MARKETING
+
+Campaign and publishing workflows
+
+Campaigns
+Campaign planning, approval, and send orchestration.
+Content
+AI-assisted content briefs, templates, and publishing workflows.
+Schedules
+Plan platform-by-platform publishing with retries and automation.
+Social Accounts
+Connect Facebook, Instagram, TikTok, Twitter/X, and LinkedIn.
+Integrations
+Meta, WhatsApp, SES, analytics, and API connection health.
+ASSETS & WEB
+
+Media and acquisition
+
+Media Library
+Upload images and videos — reuse across posts and campaigns.
+Website
+Onboarding, forms, pixel tracking, and CAPI setup.
+ADMINISTRATION
+
+Roles and controls
+
+Settings
+Tenant profile, user management, role policies, and controls.
+Back to the app
+Team, roles & policies, website.
+
+Signed in as mastaisshakh
+
+SuperAdmin
+Sign out
+Social Accounts
+
+Configure each platform once, then publish with clear field-by-field validation and blocker messages.
+
+Refresh checks
+Quick Setup Guide
+
+Follow these official docs to collect exact IDs and tokens. For production, store tokens in AWS Secrets Manager (via integration secret ARN) instead of plain metadata.
+
+Facebook
+Setup guide
+Token guide
+Instagram
+Setup guide
+Token guide
+TikTok
+Setup guide
+Token guide
+Twitter / X
+Setup guide
+Token guide
+LinkedIn
+Setup guide
+Token guide
+Facebook
+
+Configure the page used for direct Facebook publishing.
+
+Not Configured
+No Meta social publishing integration found for facebook.
+Page ID*
+Where to find
+
+Page ID is required.
+
+Page Access Token*
+Where to find
+
+Access Token is required.
+
+Token expiry
+No expiry
+
+No token expiry set. Optional but recommended for proactive alerts.
+
+Save Facebook
+Instagram
+
+Configure the Instagram Business Account used for feed, reels, and stories.
+
+Not Configured
+No Meta social publishing integration found for instagram.
+Instagram Business Account ID*
+Where to find
+
+Instagram Business Account ID is required.
+
+Access Token*
+Where to find
+
+Access Token is required.
+
+Token expiry
+No expiry
+
+No token expiry set. Optional but recommended for proactive alerts.
+
+Save Instagram
+TikTok
+
+Configure the token used for direct TikTok video publishing.
+
+Not Configured
+TikTok is not configured yet.
+Access Token*
+Where to find
+
+Access Token is required.
+
+Token expiry
+No expiry
+
+No token expiry set. Optional but recommended for proactive alerts.
+
+Save TikTok
+Twitter / X
+
+Configure user-context OAuth token for direct X posting (app-only bearer tokens are not enough).
+
+Not Configured
+Twitter / X is not configured yet.
+OAuth User Access Token*
+Where to find
+
+Access Token is required.
+
+Token expiry
+No expiry
+
+No token expiry set. Optional but recommended for proactive alerts.
+
+Save Twitter / X
+LinkedIn
+
+Configure a LinkedIn token plus either a person URN or organization URN.
+
+Not Configured
+LinkedIn is not configured yet.
+Access Token*
+Where to find
+
+Access Token is required.
+
+Person URN
+Where to find
+
+Optional.
+
+Organization URN
+Where to find
+
+Optional.
+
+Token expiry
+No expiry
+
+No token expiry set. Optional but recommended for proactive alerts.
+
+Save LinkedIn

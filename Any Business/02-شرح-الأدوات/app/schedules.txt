@@ -1,0 +1,119 @@
+https://main.d2j0gcz4dl8str.amplifyapp.com/schedules
+WORKSPACE
+
+Structured by modules for ERP + CRM scale.
+
+SuperAdmin
+Tenant: platform
+OVERVIEW
+
+Daily operations
+
+Dashboard
+KPI cards, activity feed, and operations snapshot.
+Audit Log
+Security and compliance timeline for privileged actions.
+CRM
+
+Customers and conversations
+
+Customers
+Unified customer records from WhatsApp, web, and CRM imports.
+Chat
+WhatsApp conversation inbox with real-time send and receive timeline.
+Links & Buttons
+Tenant-scoped publishing shortcuts and URL templates.
+META MARKETING
+
+Campaign and publishing workflows
+
+Campaigns
+Campaign planning, approval, and send orchestration.
+Content
+AI-assisted content briefs, templates, and publishing workflows.
+Schedules
+Plan platform-by-platform publishing with retries and automation.
+Social Accounts
+Connect Facebook, Instagram, TikTok, Twitter/X, and LinkedIn.
+Integrations
+Meta, WhatsApp, SES, analytics, and API connection health.
+ASSETS & WEB
+
+Media and acquisition
+
+Media Library
+Upload images and videos — reuse across posts and campaigns.
+Website
+Onboarding, forms, pixel tracking, and CAPI setup.
+ADMINISTRATION
+
+Roles and controls
+
+Settings
+Tenant profile, user management, role policies, and controls.
+Back to the app
+Team, roles & policies, website.
+
+Signed in as mastaisshakh
+
+SuperAdmin
+Sign out
+Schedules
+
+Operational control for queued and in-flight social publishing by tenant and platform.
+
+Total scheduled
+0
+Due in next 6 hours
+0
+Published
+0
+Attention needed
+0
+Execution window
+
+No queued items are waiting for dispatch.
+
+Publishing Scheduler
+
+Create platform-specific schedules, retries, and auto-publishing from one control center.
+
+List
+Calendar
+Refresh
+Run Due Now
+Notification Health
+
+Total Sent
+
+0
+
+Total Failed
+
+0
+
+Sent (24h)
+
+0
+
+Failed (24h)
+
+0
+
+No notification failures logged.
+
+Facebook
+Instagram
+TikTok
+Snapchat
+Twitter / X
+LinkedIn
+YouTube
+New Instagram Schedule
+Text only
+Image
+Video
+Create Schedule
+Scheduled Queue (0)
+
+No schedules for this platform.

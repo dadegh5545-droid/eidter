@@ -1,0 +1,72 @@
+https://main.d2j0gcz4dl8str.amplifyapp.com/settings
+WORKSPACE
+
+Structured by modules for ERP + CRM scale.
+
+SuperAdmin
+Tenant: platform
+OVERVIEW
+
+Daily operations
+
+Dashboard
+KPI cards, activity feed, and operations snapshot.
+Audit Log
+Security and compliance timeline for privileged actions.
+CRM
+
+Customers and conversations
+
+Customers
+Unified customer records from WhatsApp, web, and CRM imports.
+Chat
+WhatsApp conversation inbox with real-time send and receive timeline.
+Links & Buttons
+Tenant-scoped publishing shortcuts and URL templates.
+META MARKETING
+
+Campaign and publishing workflows
+
+Campaigns
+Campaign planning, approval, and send orchestration.
+Content
+AI-assisted content briefs, templates, and publishing workflows.
+Schedules
+Plan platform-by-platform publishing with retries and automation.
+Social Accounts
+Connect Facebook, Instagram, TikTok, Twitter/X, and LinkedIn.
+Integrations
+Meta, WhatsApp, SES, analytics, and API connection health.
+ASSETS & WEB
+
+Media and acquisition
+
+Media Library
+Upload images and videos — reuse across posts and campaigns.
+Website
+Onboarding, forms, pixel tracking, and CAPI setup.
+ADMINISTRATION
+
+Roles and controls
+
+Settings
+Tenant profile, user management, role policies, and controls.
+Back to the app
+Team, roles & policies, website.
+
+Signed in as mastaisshakh
+
+SuperAdmin
+Sign out
+Roles, departments and team
+
+Who can see and do what is managed in the Any Business app, under Roles & policies and Team. Every page and action of this dashboard follows those settings.
+
+Open Roles & policies
+Notification Rules
+
+Get notified via webhook or email when scheduled posts fail or publish.
+
+No notification rules yet.
+
+Add First Rule

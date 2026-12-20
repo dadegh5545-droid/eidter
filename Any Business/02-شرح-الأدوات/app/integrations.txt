@@ -1,0 +1,181 @@
+https://main.d2j0gcz4dl8str.amplifyapp.com/integrations
+WORKSPACE
+
+Structured by modules for ERP + CRM scale.
+
+SuperAdmin
+Tenant: platform
+OVERVIEW
+
+Daily operations
+
+Dashboard
+KPI cards, activity feed, and operations snapshot.
+Audit Log
+Security and compliance timeline for privileged actions.
+CRM
+
+Customers and conversations
+
+Customers
+Unified customer records from WhatsApp, web, and CRM imports.
+Chat
+WhatsApp conversation inbox with real-time send and receive timeline.
+Links & Buttons
+Tenant-scoped publishing shortcuts and URL templates.
+META MARKETING
+
+Campaign and publishing workflows
+
+Campaigns
+Campaign planning, approval, and send orchestration.
+Content
+AI-assisted content briefs, templates, and publishing workflows.
+Schedules
+Plan platform-by-platform publishing with retries and automation.
+Social Accounts
+Connect Facebook, Instagram, TikTok, Twitter/X, and LinkedIn.
+Integrations
+Meta, WhatsApp, SES, analytics, and API connection health.
+ASSETS & WEB
+
+Media and acquisition
+
+Media Library
+Upload images and videos — reuse across posts and campaigns.
+Website
+Onboarding, forms, pixel tracking, and CAPI setup.
+ADMINISTRATION
+
+Roles and controls
+
+Settings
+Tenant profile, user management, role policies, and controls.
+Back to the app
+Team, roles & policies, website.
+
+Signed in as mastaisshakh
+
+SuperAdmin
+Sign out
+Integrations
+
+Manage channel connectivity, lead collection, webhook diagnostics, token expiry warnings, and retry controls per tenant.
+
+Lead platform
+Meta Leads
+TikTok Leads
+YouTube Leads
+Snapchat Leads
+X / Twitter Leads
+LinkedIn Leads
+Meta Connection
+
+Connect Facebook, Instagram, lead forms, and WhatsApp Business with secret references stored in AWS Secrets Manager.
+
+Connection mode
+Use existing Meta account
+Create new account through onboarding
+Display name
+Business Manager ID
+Meta App ID
+Ad Account ID
+Page ID*
+Instagram Business ID*
+WhatsApp Business ID
+WhatsApp Phone Number ID
+System User ID
+External Account ID
+Secrets Manager ARN*
+Token expiry
+Default campaign label
+Secret contract
+
+Save only a secret ARN here. The referenced secret should contain JSON like:
+
+{
+  "accessToken": "META_PERMANENT_ACCESS_TOKEN",
+  "webhookVerifyToken": "YOUR_META_VERIFY_TOKEN"
+}
+Where to get required credentials
+Facebook Page ID
+Instagram Business ID
+Meta Access Token
+Secrets Manager ARN
+Save connection
+Queue manual sync
+Refresh diagnostics
+Create account via OAuth
+Meta Leads
+
+Leads are categorized by source platform and keep email, phone, campaign, and service attribution for downstream CRM and ERP workflows.
+
+No Meta leads yet. Configure the connection and point Meta webhooks to the generated URL.
+Enterprise Verification Checklist
+
+Track Meta Business readiness for templates and bulk WhatsApp messaging.
+
+0/6 completed
+Business Manager ID is set
+Meta App ID is set
+Page and Instagram Business IDs are configured
+WhatsApp Business and Phone Number IDs are configured
+Secrets Manager ARN is configured
+Webhook endpoint is connected
+Publishing Health
+
+Live publishing checks for the same Facebook and Instagram fields used by the publisher.
+
+Auto-validated after the latest save: 13‏/11‏/2026، 4:57:54 م
+Facebook
+No Meta social publishing integration found for facebook.
+Not Configured
+Access Token
+Access Token is required.
+Page ID
+Page ID is required.
+Instagram
+No Meta social publishing integration found for instagram.
+Not Configured
+Access Token
+Access Token is required.
+Instagram Business Account ID
+Instagram Business Account ID is required.
+Connection Diagnostics
+
+Watch token expiry, webhook readiness, and health status per tenant connection.
+
+Connection state
+Not Configured
+Health
+Warning
+Last sync
+Idle
+Webhook
+Unconfigured
+Token expiry
+Not Set
+Webhook Endpoint
+
+Use this callback URL in the Meta app to stream lead events into the application.
+
+Webhook URL
+Save the Meta connection first to generate the webhook URL.
+
+Configure Meta Webhooks for the leadgen and messages fields and use the secret JSON'swebhookVerifyToken during verification.
+
+⚠️ Meta can only reach this URL when it is publicly accessible. For local development, expose your server with ngrok: run ngrok http 3000, then replace localhost:3000 with the ngrok HTTPS URL above before saving in the Meta dashboard.
+
+Test Webhook
+WhatsApp Outbound
+
+Send a message through WhatsApp Cloud API and persist it into the customer conversation timeline.
+
+Recipient (E.164)
+Message
+Send WhatsApp message
+Sync Jobs
+
+Retry failed lead imports and monitor queue health.
+
+No sync jobs yet.

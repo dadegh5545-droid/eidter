@@ -1,0 +1,127 @@
+https://main.d2j0gcz4dl8str.amplifyapp.com/content
+WORKSPACE
+
+Structured by modules for ERP + CRM scale.
+
+SuperAdmin
+Tenant: platform
+OVERVIEW
+
+Daily operations
+
+Dashboard
+KPI cards, activity feed, and operations snapshot.
+Audit Log
+Security and compliance timeline for privileged actions.
+CRM
+
+Customers and conversations
+
+Customers
+Unified customer records from WhatsApp, web, and CRM imports.
+Chat
+WhatsApp conversation inbox with real-time send and receive timeline.
+Links & Buttons
+Tenant-scoped publishing shortcuts and URL templates.
+META MARKETING
+
+Campaign and publishing workflows
+
+Campaigns
+Campaign planning, approval, and send orchestration.
+Content
+AI-assisted content briefs, templates, and publishing workflows.
+Schedules
+Plan platform-by-platform publishing with retries and automation.
+Social Accounts
+Connect Facebook, Instagram, TikTok, Twitter/X, and LinkedIn.
+Integrations
+Meta, WhatsApp, SES, analytics, and API connection health.
+ASSETS & WEB
+
+Media and acquisition
+
+Media Library
+Upload images and videos — reuse across posts and campaigns.
+Website
+Onboarding, forms, pixel tracking, and CAPI setup.
+ADMINISTRATION
+
+Roles and controls
+
+Settings
+Tenant profile, user management, role policies, and controls.
+Back to the app
+Team, roles & policies, website.
+
+Signed in as mastaisshakh
+
+SuperAdmin
+Sign out
+Content
+
+Compose and publish posts across Facebook, Instagram, TikTok, Snapchat, Twitter/X, LinkedIn, and YouTube from one place.
+
+Connected platforms
+0
+Recent posts
+0
+Published
+0
+Needs review
+0
+No post activity yet. Create your first post to start tracking multi-platform publishing history.
+Social Publisher
+Compose
+History
+
+PUBLISH TO
+
+Fb
+Facebook
+⚠
+Ig
+Instagram
+⚠
+Tk
+TikTok
+⚠
+Sc
+Snapchat
+𝕏
+Twitter / X
+⚠
+Li
+LinkedIn
+⚠
+Yt
+YouTube
+
+PLACEMENT / AUDIENCE
+
+Fb
+Facebook
+Feed
+Reels (video)
+Ig
+Instagram
+Feed (image)
+Reels (video)
+Story
+
+MEDIA
+
+Text only
+Image
+Video
+Upload
+
+⚠ Instagram requires a media URL for Feed / Reels.
+
+⚠ A media URL is required for API posting to Facebook / Instagram / TikTok.
+
+⚠ Facebook is not configured in Integrations → Meta.
+
+⚠ Instagram is not configured in Integrations → Meta.
+
+Publish Now

@@ -1,0 +1,88 @@
+https://main.d2j0gcz4dl8str.amplifyapp.com/chat
+WORKSPACE
+
+Structured by modules for ERP + CRM scale.
+
+SuperAdmin
+Tenant: platform
+OVERVIEW
+
+Daily operations
+
+Dashboard
+KPI cards, activity feed, and operations snapshot.
+Audit Log
+Security and compliance timeline for privileged actions.
+CRM
+
+Customers and conversations
+
+Customers
+Unified customer records from WhatsApp, web, and CRM imports.
+Chat
+WhatsApp conversation inbox with real-time send and receive timeline.
+Links & Buttons
+Tenant-scoped publishing shortcuts and URL templates.
+META MARKETING
+
+Campaign and publishing workflows
+
+Campaigns
+Campaign planning, approval, and send orchestration.
+Content
+AI-assisted content briefs, templates, and publishing workflows.
+Schedules
+Plan platform-by-platform publishing with retries and automation.
+Social Accounts
+Connect Facebook, Instagram, TikTok, Twitter/X, and LinkedIn.
+Integrations
+Meta, WhatsApp, SES, analytics, and API connection health.
+ASSETS & WEB
+
+Media and acquisition
+
+Media Library
+Upload images and videos — reuse across posts and campaigns.
+Website
+Onboarding, forms, pixel tracking, and CAPI setup.
+ADMINISTRATION
+
+Roles and controls
+
+Settings
+Tenant profile, user management, role policies, and controls.
+Back to the app
+Team, roles & policies, website.
+
+Signed in as mastaisshakh
+
+SuperAdmin
+Sign out
+Chat
+
+Handle WhatsApp conversations from your own inbox while messages continue syncing from Meta webhooks.
+
+Message Templates
+
+Build reusable approved templates for first-touch outreach and transactional WhatsApp flows.
+
+Open Templates
+Bulk Messaging
+
+Prepare audience-safe campaigns and send bulk WhatsApp messages using approved templates only.
+
+Open Bulk Messaging
+WhatsApp Inbox
+
+Live conversations from Meta webhook events
+
+Message Templates
+Bulk Messaging
+
+No WhatsApp conversations yet.
+
+Open Message Templates
+Open Bulk Messaging
+Start a conversation
+Select a conversation
+Choose a chat on the left to view and send messages.
