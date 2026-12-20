@@ -1,0 +1,1 @@
+window.HUD={"credits": [[0, 6.2, "Heavy Haul TV", 1168], [6.2, 10.8, "Jake Groves", 1168], [10.8, 17.2, "Justyn Lebron", 1168]], "items": [{"type": "title", "s": 0.0, "e": 17.2, "y": 215, "text": "3 قطط… وقفزة غلط 😹", "size": 62}, {"type": "steps", "x": 930, "y": 380, "e": 17.2, "at": [0.0, 6.2, 10.8]}]};
