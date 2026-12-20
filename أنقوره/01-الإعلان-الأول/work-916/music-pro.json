@@ -1,0 +1,84 @@
+{
+ "duration": 20,
+ "bpm": 120,
+ "dropAt": 2,
+ "reveal": [
+  12
+ ],
+ "finalAt": 16,
+ "stabAt": 19,
+ "bars": [
+  "Em",
+  "G",
+  "D",
+  "Em",
+  "C",
+  "G",
+  "C",
+  "D",
+  "G",
+  "G"
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "type": "thud",
+   "amp": 0.4
+  },
+  {
+   "t": 2,
+   "type": "thud",
+   "amp": 0.18
+  },
+  {
+   "t": 3.5,
+   "type": "whoosh",
+   "amp": 0.13
+  },
+  {
+   "t": 6,
+   "type": "whoosh",
+   "amp": 0.13
+  },
+  {
+   "t": 7,
+   "type": "thud",
+   "amp": 0.28
+  },
+  {
+   "t": 8.5,
+   "type": "shimmer",
+   "amp": 0.045
+  },
+  {
+   "t": 10.005,
+   "type": "shimmer",
+   "amp": 0.045
+  },
+  {
+   "t": 11,
+   "type": "whoosh",
+   "amp": 0.13
+  },
+  {
+   "t": 12,
+   "type": "whoosh",
+   "amp": 0.13
+  },
+  {
+   "t": 12.5,
+   "type": "thud",
+   "amp": 0.28
+  },
+  {
+   "t": 14,
+   "type": "whoosh",
+   "amp": 0.13
+  },
+  {
+   "t": 14.5,
+   "type": "thud",
+   "amp": 0.28
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "bpm": 120,
+ "fps": 24,
+ "note": "Bar = 2 s. 0-2 before (messy majlis) | 2-12 cleaning, cut every 2-3 beats | 12-14 the owner walks into the same majlis, now clean | 14-16 team | 16-20 end card (final hit on the downbeat).",
+ "shots": [
+  {
+   "i": 1,
+   "beats": 4
+  },
+  {
+   "i": 3,
+   "beats": 3
+  },
+  {
+   "i": 4,
+   "beats": 2
+  },
+  {
+   "i": 5,
+   "beats": 3
+  },
+  {
+   "i": 6,
+   "beats": 2
+  },
+  {
+   "i": 7,
+   "beats": 3
+  },
+  {
+   "i": 8,
+   "beats": 2
+  },
+  {
+   "i": 9,
+   "beats": 3
+  },
+  {
+   "i": 10,
+   "beats": 2
+  },
+  {
+   "i": 11,
+   "beats": 4,
+   "in": 0.2
+  },
+  {
+   "i": 13,
+   "beats": 4
+  }
+ ],
+ "end_card": {
+  "file": "C:/Users/DELL/AppData/Local/AIVideoEditor/studio/out/angora/endcard24.mp4",
+  "beats": 8
+ }
+}

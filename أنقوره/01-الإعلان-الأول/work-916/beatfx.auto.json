@@ -1,0 +1,266 @@
+{
+ "beats": "beats.json",
+ "cuts": [
+  2,
+  3.5,
+  4.5,
+  6,
+  7,
+  8.5,
+  9.5,
+  11,
+  12,
+  14,
+  16
+ ],
+ "events": [
+  {
+   "t": 0,
+   "fx": "textSlam",
+   "k": 0.942,
+   "seed": 11,
+   "text": "بعد العزيمة؟",
+   "dur": 1.9,
+   "sfx": "thud"
+  },
+  {
+   "t": 0,
+   "fx": "zoomPunch",
+   "k": 0.565,
+   "seed": 18,
+   "dur": 0.32,
+   "sfx": null
+  },
+  {
+   "t": 2,
+   "fx": "textSlam",
+   "k": 0.942,
+   "seed": 25,
+   "text": "خلّها علينا",
+   "dur": 1.4,
+   "sfx": "thud"
+  },
+  {
+   "t": 2,
+   "fx": "shake",
+   "k": 0.706,
+   "seed": 32,
+   "amt": 26,
+   "dur": 0.36,
+   "sfx": null
+  },
+  {
+   "t": 3.004,
+   "fx": "shake",
+   "k": 0.272,
+   "seed": 39,
+   "amt": 22,
+   "dur": 0.36,
+   "sfx": null
+  },
+  {
+   "t": 3.5,
+   "fx": "zoomPunch",
+   "k": 0.892,
+   "seed": 46,
+   "dur": 0.32,
+   "sfx": "thud"
+  },
+  {
+   "t": 4.003,
+   "fx": "shake",
+   "k": 0.884,
+   "seed": 53,
+   "dur": 0.36,
+   "sfx": null
+  },
+  {
+   "t": 4.5,
+   "fx": "flash",
+   "k": 0.617,
+   "seed": 60,
+   "dur": 0.2,
+   "sfx": null
+  },
+  {
+   "t": 5.001,
+   "fx": "shake",
+   "k": 0.265,
+   "seed": 67,
+   "amt": 22,
+   "dur": 0.36,
+   "sfx": null
+  },
+  {
+   "t": 5.501,
+   "fx": "zoomPunch",
+   "k": 0.886,
+   "seed": 74,
+   "dur": 0.32,
+   "sfx": "thud"
+  },
+  {
+   "t": 6,
+   "fx": "wipeCircle",
+   "k": 0.888,
+   "seed": 81,
+   "dur": 0.24,
+   "pre": 0.18,
+   "sfx": "whoosh"
+  },
+  {
+   "t": 7,
+   "fx": "textSlam",
+   "k": 0.893,
+   "seed": 88,
+   "text": "البيت يلمع",
+   "dur": 1.3,
+   "sfx": "thud"
+  },
+  {
+   "t": 7,
+   "fx": "zoomPunch",
+   "k": 0.67,
+   "seed": 95,
+   "dur": 0.32,
+   "sfx": "thud"
+  },
+  {
+   "t": 8.008,
+   "fx": "leak",
+   "k": 0.885,
+   "seed": 102,
+   "dur": 0.9,
+   "sfx": null
+  },
+  {
+   "t": 8.5,
+   "fx": "shake",
+   "k": 0.615,
+   "seed": 109,
+   "dur": 0.36,
+   "sfx": null
+  },
+  {
+   "t": 9.007,
+   "fx": "shake",
+   "k": 0.262,
+   "seed": 116,
+   "amt": 22,
+   "dur": 0.36,
+   "sfx": null
+  },
+  {
+   "t": 9.5,
+   "fx": "zoomPunch",
+   "k": 0.612,
+   "seed": 123,
+   "dur": 0.32,
+   "sfx": "thud"
+  },
+  {
+   "t": 10.005,
+   "fx": "flash",
+   "k": 0.88,
+   "seed": 130,
+   "dur": 0.2,
+   "sfx": null
+  },
+  {
+   "t": 11,
+   "fx": "zoomPunch",
+   "k": 0.892,
+   "seed": 137,
+   "dur": 0.32,
+   "sfx": "thud"
+  },
+  {
+   "t": 11.503,
+   "fx": "flash",
+   "k": 0.918,
+   "seed": 144,
+   "dur": 0.2,
+   "sfx": null
+  },
+  {
+   "t": 12,
+   "fx": "wipeDiag",
+   "k": 0.932,
+   "seed": 151,
+   "dur": 0.2,
+   "pre": 0.16,
+   "dir": -1,
+   "sfx": "whoosh"
+  },
+  {
+   "t": 12.501,
+   "fx": "textSlam",
+   "k": 0.937,
+   "seed": 158,
+   "text": "كأنه جديد",
+   "dur": 1.3,
+   "sfx": "thud"
+  },
+  {
+   "t": 12.501,
+   "fx": "zoomPunch",
+   "k": 0.562,
+   "seed": 165,
+   "dur": 0.32,
+   "sfx": null
+  },
+  {
+   "t": 13.001,
+   "fx": "shake",
+   "k": 0.28,
+   "seed": 172,
+   "amt": 22,
+   "dur": 0.36,
+   "sfx": null
+  },
+  {
+   "t": 13.5,
+   "fx": "leak",
+   "k": 0.911,
+   "seed": 179,
+   "dur": 0.9,
+   "sfx": null
+  },
+  {
+   "t": 14,
+   "fx": "whip",
+   "k": 0.893,
+   "seed": 186,
+   "dur": 0.16,
+   "pre": 0.14,
+   "dir": 1,
+   "sfx": "whoosh"
+  },
+  {
+   "t": 14.51,
+   "fx": "textSlam",
+   "k": 0.877,
+   "seed": 193,
+   "text": "أنقوره",
+   "dur": 1.4,
+   "sfx": "thud"
+  },
+  {
+   "t": 14.51,
+   "fx": "zoomPunch",
+   "k": 0.526,
+   "seed": 200,
+   "dur": 0.32,
+   "sfx": null
+  },
+  {
+   "t": 15.009,
+   "fx": "shake",
+   "k": 0.278,
+   "seed": 207,
+   "amt": 22,
+   "dur": 0.36,
+   "sfx": null
+  }
+ ]
+}
