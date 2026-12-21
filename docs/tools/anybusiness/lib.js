@@ -7,12 +7,15 @@ async function connect() {
   const b = await puppeteer.connect({ browserURL: 'http://127.0.0.1:9333', defaultViewport: null, targetFilter: t => t.type() === 'browser' || t.url().includes('amplifyapp.com') });
   const p = (await b.pages()).find(x => /amplifyapp\.com/.test(x.url()));
   if (!p) throw new Error('no-app-tab');
-  await p.bringToFront(); return { b, p };
+  await p.bringToFront();
+  // النافذة إذا مغطّاة أو الشاشة مقفولة، كروم يوقف رسم الصفحة (القوائم تطلع فاضية). محاكاة التركيز تخلّيها ترسم طول ما السكربت متصل.
+  try { const s = await p.target().createCDPSession(); await s.send('Emulation.setFocusEmulationEnabled', { enabled: true }); } catch (e) {}
+  return { b, p };
 }
 // يفتح صفحة الشركة من قائمة المالك باسمها بالضبط، ثم تبويب «المحتوى»
 async function openCompanyContent(p, name) {
   if (!/\/app\/owner\/companies$/.test(new URL(p.url()).pathname)) { await p.goto(BASE + '/app/owner/companies', { waitUntil: 'domcontentloaded', timeout: 40000 }); }
-  await p.waitForFunction(() => /انضمت في/.test(document.body.innerText || ''), { timeout: 30000 }); await sleep(800);
+  await p.waitForFunction(() => /انضمت في/.test(document.body.innerText || ''), { timeout: 90000 }); await sleep(800);
   const ok = await p.evaluate((name) => {
     const cards = [...document.querySelectorAll('button,[role="button"]')].filter(e => /انضمت في/.test(e.innerText || ''));
     const m = cards.filter(card => (card.innerText || '').split('\n').map(s => s.trim()).includes(name));

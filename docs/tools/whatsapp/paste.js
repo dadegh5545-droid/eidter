@@ -12,6 +12,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   const b = await puppeteer.connect({ browserURL: 'http://127.0.0.1:9333', defaultViewport: null });
   const p = (await b.pages()).find(x => x.url().startsWith('https://web.whatsapp.com'));
   await p.bringToFront();
+  try { const cs = await p.target().createCDPSession(); await cs.send('Emulation.setFocusEmulationEnabled', { enabled: true }); } catch (_) { }
   const title = await p.evaluate(() => { const t = document.querySelector('#main header span[title], #main header span[dir="auto"]'); return t ? (t.getAttribute('title') || t.textContent) : ''; });
   if (norm(title) !== norm(chat)) throw new Error('open chat is not the target: ' + norm(title).slice(0, 40));
   const box = await p.$('#main footer div[contenteditable="true"]');

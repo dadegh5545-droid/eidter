@@ -1,0 +1,14 @@
+// يقرأ الصفحة الحالية: النص والأزرار والحقول (بدون ضغط)، وياخذ صور بالتمرير
+//   node dump.js out_prefix [shots] [maxTextLines]
+const fs = require('fs'); const { connect, sleep, mask } = require('./lib.js');
+(async () => { const { b, p } = await connect(); const pre = process.argv[2] || 'dump'; const shots = +process.argv[3] || 1; const maxL = +process.argv[4] || 120;
+  const r = await p.evaluate(() => ({ url: location.pathname.replace(/[0-9a-f]{8}-[0-9a-f-]{27}/g, '‹id›').replace(/[0-9a-f]{32}/g, '‹id›') + location.search.replace(/[0-9a-f]{8}-[0-9a-f-]{27}/g, '‹id›').replace(/[0-9a-f]{32}/g, '‹id›').slice(0, 120),
+    text: (document.body.innerText || '').split('\n').map(s => s.trim()).filter(Boolean),
+    btn: [...document.querySelectorAll('button,[role="button"],a,[role="tab"],[role="link"],[role="menuitem"],[role="checkbox"],[role="radio"],[role="switch"]')].filter(e => e.offsetParent !== null).map(e => (e.getAttribute('role') || e.tagName).toLowerCase() + ':' + (e.getAttribute('aria-label') || e.innerText || '').trim().replace(/\s+/g, ' ').slice(0, 70) + (e.getAttribute('aria-checked') ? '[' + e.getAttribute('aria-checked') + ']' : '') + (e.getAttribute('aria-selected') === 'true' ? '[sel]' : '') + (e.disabled || e.getAttribute('aria-disabled') === 'true' ? '[off]' : '')).filter(s => !/:$/.test(s)),
+    inputs: [...document.querySelectorAll('input,textarea,select')].filter(e => e.offsetParent !== null).map(e => e.tagName.toLowerCase() + '|' + (e.type || '') + '|' + (e.getAttribute('aria-label') || e.placeholder || '').slice(0, 60) + '|len=' + (e.value || '').length),
+    dlg: document.querySelectorAll('[role="dialog"],[aria-modal="true"]').length }));
+  fs.writeFileSync(pre + '.json', JSON.stringify(r, null, 1));
+  console.log('URL', r.url, '| dialogs', r.dlg); console.log('TEXT', mask(JSON.stringify(r.text.slice(0, maxL)))); console.log('BTN', mask(JSON.stringify(r.btn.slice(0, 140)))); console.log('INPUTS', mask(JSON.stringify(r.inputs)));
+  const n = await p.evaluate(() => { const els = [...document.querySelectorAll('*')].filter(e => e.scrollHeight > e.clientHeight + 40 && /(auto|scroll)/.test(getComputedStyle(e).overflowY)); els.sort((a, b) => b.scrollHeight - a.scrollHeight); const e = els[0]; window.__sc = e || null; if (!e) return 1; window.__st = e.scrollTop; return Math.ceil(e.scrollHeight / (e.clientHeight * 0.9)); });
+  for (let i = 0; i < Math.min(n, shots); i++) { await p.evaluate((i) => { const e = window.__sc; if (e) e.scrollTop = i * e.clientHeight * 0.9; }, i); await sleep(1200); await p.screenshot({ path: `${pre}_${i + 1}.png` }); }
+  await p.evaluate(() => { if (window.__sc) window.__sc.scrollTop = window.__st || 0; }); console.log('scrollPages', n); b.disconnect(); })().catch(e => { console.error('ERR', e.message); process.exit(1); });

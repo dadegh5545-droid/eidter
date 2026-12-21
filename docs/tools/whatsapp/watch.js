@@ -49,7 +49,9 @@ async function snap(p) {
       b = await puppeteer.connect({ browserURL: 'http://127.0.0.1:9333', defaultViewport: null });
       const p = (await b.pages()).find(x => x.url().startsWith('https://web.whatsapp.com'));
       if (!p) { console.log(JSON.stringify({ event: 'no-whatsapp-tab' })); b.disconnect(); process.exit(0); }
-      const s = await snap(p);
+      // التبويب إذا بالخلفية أو النافذة مغطّاة، كروم يجمّده ويعلّق القراءة. محاكاة التركيز تصحّيه طول ما الاتصال مفتوح.
+      try { const cs = await p.target().createCDPSession(); await Promise.race([cs.send('Emulation.setFocusEmulationEnabled', { enabled: true }), sleep(5000)]); } catch (_) { }
+      const s = await Promise.race([snap(p), sleep(15000).then(() => { throw new Error('snap-timeout'); })]);
       const sent = new Set(jr('sent_ids.json', []));
       if (s.open) {
         if (seen.size === 0) s.rows.forEach(r => seen.add(r.id));                    // أول مرة ينفتح: اللي موجود = قديم

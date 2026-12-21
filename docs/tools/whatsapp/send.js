@@ -63,8 +63,8 @@ async function typeMulti(p, txt) { const L = txt.replace(/\\n/g, '\n').split('\n
         const rows = [...document.querySelectorAll('#main [role="row"]')]; const last = rows[rows.length - 1];
         if (!last) return 'none';
         const L = [...last.querySelectorAll('[aria-label]')].map(e => (e.getAttribute('aria-label') || '').trim());
-        if (L.some(l => /^(Sent|Delivered|Read)$/.test(l))) return 'sent';
-        if (L.some(l => /^Pending$/.test(l))) return 'pending';
+        if (L.some(l => /^(Sent|Delivered|Read)$/.test(l) || /تم الإرسال|تم إرسالها|تم التسليم|تم تسليمها|تمت قراءتها|تمت القراءة/.test(l))) return 'sent';
+        if (L.some(l => /^Pending$/.test(l) || /قيد الانتظار|في الانتظار/.test(l))) return 'pending';
         return 'uploading';
       });
       if (st === 'sent') { ok = true; break; }
