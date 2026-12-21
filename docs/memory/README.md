@@ -18,7 +18,7 @@
 | [`angora-cleaning-client.md`](angora-cleaning-client.md) | "عميل «أنقوره لخدمات تنظيف المباني» (الدوحة): ملفاته، الواتساب، الهوية، وإعلان المونتاج المنجز 2026-11-09" |
 | [`angora-new-ad-2026-11.md`](angora-new-ad-2026-11.md) | إعلان أنقوره الجديد (brief ملصوق 2026-11-11) — وين وقفنا، ترقيم الملفات الـ28، وملاحظاتها، والأسئلة المعلّقة |
 | [`any-business-client.md`](any-business-client.md) | موقع «Any Business» (دليل الأعمال في قطر) على Amplify — إعلان سوشال 9:16 بأداة ماجد (2026-11-13)؛ المجلد، والاختيارات، وما يُمنع عرضه |
-| [`app-content-library-request.md`](app-content-library-request.md) | طلب مصطفى 2026-12-21: كل فيديو ينحفظ داخل تطبيق Any Business بصفحة شركته؛ المستخدم قال «طبّقها»: الاعتماد خلص (27 في «جاهز»)، النشر ينتظر موافقته على النصوص، والحذف موقّف بكلام عبدالله |
+| [`app-content-library-request.md`](app-content-library-request.md) | طلب مصطفى 2026-12-21: كل فيديو ينحفظ داخل تطبيق Any Business بصفحة شركته؛ الاعتماد خلص (27 في «جاهز»)؛ انتشر 2026-12-21 ريل إنستغرام وفيسبوك لـ6 شركات والرادف فشل (ربط إنستغرام)؛ الحذف موقّف بكلام عبدالله |
 | [`chrome-hidden-window-rendering.md`](chrome-hidden-window-rendering.md) | كروم 9333 يوقف رسم الصفحة إذا نافذته مغطّاة أو الشاشة مقفولة؛ الحل `Emulation.setFocusEmulationEnabled` ببداية كل سكربت |
 | [`ask-before-visual-choices.md`](ask-before-visual-choices.md) | "في المونتاج: اسأل المستخدم قبل أي اختيار بصري ما حدده (خلفية، صور، أسلوب)، ولا تختار عنه ثم ترندر" |
 | [`avoid-claude-look.md`](avoid-claude-look.md) | المستخدم قال إن مؤثراتي صارت قديمة والناس تعرف إن الفيديو من Claude — غيّر الأسلوب البصري والصوتي عن قالبي المعتاد |
