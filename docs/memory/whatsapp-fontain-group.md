@@ -34,6 +34,7 @@ metadata:
 - `open2.js "<كلمة بحث>" "<الاسم بالضبط>"`: يفتح محادثة مو ظاهرة بالقائمة.
 - `media.js open <msg-id>` ثم `media.js grab <مجلد> <عدد>` ثم `media.js close`: ينزّل ألبوم فيديو من رسالة. يمر على القائمة ثم «تنزيل»، ويحط الملفات بالمجلد عن طريق `Browser.setDownloadBehavior`.
 - **إذا علّق puppeteer** (حتى shot.js): يكون كروم جمّد تبويب الواتساب لأنه بالخلفية. الحل `curl /json/activate/<id>` من `/json/list`.
+- **إذا كل التبويبات علّقت** (اللقطة تشتغل و`Runtime.evaluate` يعلّق، والواتساب «جارٍ الاتصال»): اقفل كروم 9333 بـ`Browser.close` وافتحه بنفس الأمر (`--user-data-dir=…\AnyBusiness-Video-Chrome --restore-last-session`). صارت 2026-12-21 بعد أسبوع تشغيل، والمستخدم قال «اغلاق المتصفح».
 - `watch.js` يقرأ الرسائل كل 20 ث ويطلع إذا وصل جديد.
 - واتساب الجديد: الرسائل `[role="row"]` وفيها `[data-id]` بدون true_/false_.
   - رسائلي الطالعة فيها aria-label «You:» و«Sent/Delivered/Read».
